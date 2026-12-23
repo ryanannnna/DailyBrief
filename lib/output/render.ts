@@ -27,10 +27,10 @@ const TEXTS_ZH = {
   siteTitle: "工业设计师每日简报",
   catTech: "工具与 GitHub",
   catFinance: "产业与市场",
-  catPolitics: "政策与解读",
-  catTrading: "市场行情",
+  catPolitics: "时政观察",
+  catTrading: "财经要点",
   catCommunity: "社区讨论",
-  subChinaPolicy: "国内政策与解读",
+  subChinaPolicy: "国内时政",
   subIndustry: "产业市场与企业",
   subDesignTools: "设计工具 / GitHub",
   subAiNews: "AI 媒体",
@@ -39,9 +39,10 @@ const TEXTS_ZH = {
   subBlogWeekly: "博客周刊",
   subCnCommunity: "中文社区",
   subOverseasCommunity: "海外社区",
-  subFinanceNews: "财经新闻",
+  subFinanceNews: "财经媒体",
+  subMacro: "财经新闻",
   subFinanceCommunity: "社区讨论",
-  subWorld: "国际要闻",
+  subWorld: "国外时政",
   subOverseasNews: "海外科技",
   subOverseas: "海外",
   emptySource: "该源今日无内容。",
@@ -54,6 +55,8 @@ const TEXTS_ZH = {
   tradingTodayFocus: "今日关注",
   tradingAllAssets: "全部资产",
   tradingRiskCaveat: "风险提示",
+  tradingNews: "财经新闻",
+  tradingNewsHint: "以国内为主，点击标题可跳转原文",
   tradingPlain: "大白话",
   tradingPlainLabel: "说白了",
   tradingGlossary: "指标怎么看（白话版）",
@@ -84,10 +87,10 @@ const TEXTS_EN: typeof TEXTS_ZH = {
   siteTitle: "Industrial Design Daily Brief",
   catTech: "Tools & GitHub",
   catFinance: "Industry & Market",
-  catPolitics: "Policy & Interpretation",
-  catTrading: "Markets",
+  catPolitics: "Politics Watch",
+  catTrading: "Finance Essentials",
   catCommunity: "Community",
-  subChinaPolicy: "China Policy",
+  subChinaPolicy: "China",
   subIndustry: "Industry & Companies",
   subDesignTools: "Design Tools / GitHub",
   subAiNews: "AI Media",
@@ -96,9 +99,10 @@ const TEXTS_EN: typeof TEXTS_ZH = {
   subBlogWeekly: "Blog Weekly",
   subCnCommunity: "Chinese Community",
   subOverseasCommunity: "Overseas Community",
-  subFinanceNews: "Finance News",
+  subFinanceNews: "Finance Media",
+  subMacro: "Finance News",
   subFinanceCommunity: "Community",
-  subWorld: "World News",
+  subWorld: "World",
   subOverseasNews: "Overseas Tech",
   subOverseas: "Overseas",
   emptySource: "No content from this source today.",
@@ -112,6 +116,8 @@ const TEXTS_EN: typeof TEXTS_ZH = {
   tradingTodayFocus: "Today's Focus",
   tradingAllAssets: "All Assets",
   tradingRiskCaveat: "Risk Disclaimer",
+  tradingNews: "Finance News",
+  tradingNewsHint: "China first — click a headline to open the source",
   tradingPlain: "In plain words",
   tradingPlainLabel: "Plainly put",
   tradingGlossary: "How to read the indicators (plain)",
@@ -188,8 +194,8 @@ const SUBCATEGORY_ORDER: Partial<Record<Category, string[]>> = {
   // zh mode keeps cn-community (V2EX / LinuxDo); en mode keeps
   // overseas-community (Hacker News / r/stocks).
   tech: ["design-tools", "github-trending", "trending-papers", "x-viral", "ai-news", "cn-community", "overseas-community"],
-  finance: ["industry", "news"],
-  politics: ["china-policy", "world"],
+  finance: ["macro", "industry", "news"],
+  politics: ["china", "world"],
 };
 
 const TECH_MAIN_SUBS = new Set([
@@ -202,6 +208,7 @@ const TECH_MAIN_SUBS = new Set([
 const TECH_COMMUNITY_SUBS = new Set(["cn-community", "overseas-community"]);
 
 const SUBCATEGORY_LABELS: Record<string, string> = {
+  china: STR.subChinaPolicy,
   "china-policy": STR.subChinaPolicy,
   industry: STR.subIndustry,
   "design-tools": STR.subDesignTools,
@@ -213,6 +220,7 @@ const SUBCATEGORY_LABELS: Record<string, string> = {
   "x-viral": STR.subXViral,
   "blog-weekly": STR.subBlogWeekly,
   news: STR.subFinanceNews,
+  macro: STR.subMacro,
   world: STR.subWorld,
 };
 
@@ -268,7 +276,7 @@ export const MERGED_SUBGROUP_LIMITS: Record<string, number> = {
   "tech:ai-news": 15,
   "finance:industry": 18,
   "finance:news": 12,
-  "politics:china-policy": 18,
+  "politics:china": 22,
   "politics:world": 12,
 };
 
@@ -574,9 +582,19 @@ export function renderHtml(
       (n, sg) => n + sg.sources.reduce((m, s) => m + s.items.length, 0),
       0,
     );
+  // 财经新闻（finance:macro）挪进「财经要点」面板展示，不再计入产业与市场
+  const macroSub = raw.finance.find((s) => s.id === "macro");
+  const macroItems = (macroSub?.sources ?? [])
+    .flatMap((sg) => sg.items)
+    .sort(
+      (a, b) => (b.publishedAt?.getTime() ?? 0) - (a.publishedAt?.getTime() ?? 0),
+    )
+    .slice(0, 8);
+  const nonMacroFinance = raw.finance.filter((s) => s.id !== "macro");
+
   const counts = {
     tech: sumItems(techMainSubs),
-    finance: sumItems(raw.finance),
+    finance: sumItems(nonMacroFinance),
     politics: sumItems(raw.politics),
     community: sumItems(techCommunitySubs),
   };
@@ -1240,6 +1258,39 @@ export function renderHtml(
   }
   .signal-age { opacity: 0.7; font-weight: 400; }
 
+  .trading-news-hint {
+    margin: -0.4rem 0 0.6rem;
+    font-size: 0.78rem;
+    color: var(--muted);
+  }
+  .trading-news-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-top: 1px solid var(--rule);
+  }
+  .trading-news-list li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.35rem 0.6rem;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .trading-news-list .news-title {
+    color: var(--fg);
+    font-size: 0.92rem;
+    line-height: 1.55;
+    text-decoration: none;
+    flex: 1 1 18rem;
+  }
+  .trading-news-list .news-title:hover { text-decoration: underline; }
+  .trading-news-list .news-meta {
+    font-size: 0.74rem;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
   .trading-risk {
     margin: 1.5rem 0 0;
     padding: 0.9rem 1.2rem;
@@ -1278,12 +1329,12 @@ export function renderHtml(
   <section class="panel active" data-panel="tech">
     ${renderRawCategoryPanel("tech", techMainSubs)}
   </section>
-  ${trading ? `<section class="panel" data-panel="trading">${renderTradingPanel(trading)}</section>` : ""}
+  ${trading ? `<section class="panel" data-panel="trading">${renderTradingPanel(trading, macroItems)}</section>` : ""}
   <section class="panel" data-panel="politics">
     ${renderRawCategoryPanel("politics", raw.politics)}
   </section>
   <section class="panel" data-panel="finance">
-    ${renderRawCategoryPanel("finance", raw.finance)}
+    ${renderRawCategoryPanel("finance", nonMacroFinance)}
   </section>
   ${techCommunitySubs.length > 0 ? `<section class="panel" data-panel="community">
     ${renderRawCategoryPanel("tech", techCommunitySubs)}
@@ -1500,7 +1551,10 @@ function renderCryptoWidgets(t: TradingSection): string {
   return `<div class="crypto-widgets">${items.join("")}</div>`;
 }
 
-function renderTradingPanel(trading: TradingSection): string {
+function renderTradingPanel(
+  trading: TradingSection,
+  macroItems: ArticleInput[] = [],
+): string {
   const tickers = trading.tickers;
   const groupCounts: Record<AssetGroup, number> = {
     "us-equity": 0,
@@ -1546,6 +1600,25 @@ function renderTradingPanel(trading: TradingSection): string {
       .map((item) => `<li>${escapeHtml(item)}</li>`)
       .join("")}</ul>
   </details>
+
+  ${
+    macroItems.length > 0
+      ? `<section class="trading-news">
+    <h2 class="category-title trading-section-title">${STR.tradingNews}</h2>
+    <p class="trading-news-hint">${STR.tradingNewsHint}</p>
+    <ul class="trading-news-list">
+      ${macroItems
+        .map(
+          (a) => `<li>
+        <a class="news-title" href="${escapeHtml(a.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.title)}</a>
+        <span class="news-meta">${escapeHtml(a.source)}${a.publishedAt ? ` · ${formatDate(a.publishedAt)}` : ""}</span>
+      </li>`,
+        )
+        .join("")}
+    </ul>
+  </section>`
+      : ""
+  }
 
   ${
     trading.watchlist.length > 0

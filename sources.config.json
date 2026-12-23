@@ -770,7 +770,7 @@
     "type": "scrape",
     "url": "https://m.chinadesign.cn/23/index.html",
     "category": "politics",
-    "subcategory": "china-policy",
+    "subcategory": "china",
     "lang": "zh",
     "enabled": true,
     "locales": [
@@ -874,7 +874,7 @@
     "type": "rss",
     "url": "http://www.people.com.cn/rss/politics.xml",
     "category": "politics",
-    "subcategory": "china-policy",
+    "subcategory": "china",
     "lang": "zh",
     "enabled": false,
     "locales": [
@@ -919,7 +919,7 @@
     "type": "rss",
     "url": "http://www.xinhuanet.com/politics/news_politics.xml",
     "category": "politics",
-    "subcategory": "china-policy",
+    "subcategory": "china",
     "lang": "zh",
     "enabled": false,
     "locales": [
@@ -964,7 +964,7 @@
     "type": "scrape",
     "url": "https://m.chinadesign.cn/25/index.html",
     "category": "politics",
-    "subcategory": "china-policy",
+    "subcategory": "china",
     "lang": "zh",
     "enabled": true,
     "locales": [
@@ -992,7 +992,7 @@
     "type": "api",
     "url": "https://www.miit.gov.cn/search-front-server/api/search/info",
     "category": "politics",
-    "subcategory": "china-policy",
+    "subcategory": "china",
     "lang": "zh",
     "enabled": true,
     "locales": [
@@ -1032,7 +1032,7 @@
     "type": "api",
     "url": "https://www.miit.gov.cn/search-front-server/api/search/info",
     "category": "politics",
-    "subcategory": "china-policy",
+    "subcategory": "china",
     "lang": "zh",
     "enabled": true,
     "locales": [
@@ -1072,7 +1072,7 @@
     "type": "api",
     "url": "https://sousuo.www.gov.cn/search-gov/data",
     "category": "politics",
-    "subcategory": "china-policy",
+    "subcategory": "china",
     "lang": "zh",
     "enabled": true,
     "locales": [
@@ -1088,7 +1088,7 @@
     "type": "api",
     "url": "https://sousuo.www.gov.cn/search-gov/data",
     "category": "politics",
-    "subcategory": "china-policy",
+    "subcategory": "china",
     "lang": "zh",
     "enabled": true,
     "locales": [
@@ -1097,5 +1097,75 @@
     "searchQuery": "制造业 标准",
     "fetchLimit": 20,
     "notes": "国务院政策文件库按「制造业 标准」检索，覆盖装备、消费品、轻工等与产品开发相关的部委文件。"
+  },
+  {
+    "id": "chinanews-china",
+    "name": "中新网·国内时政",
+    "type": "rss",
+    "url": "https://www.chinanews.com.cn/rss/china.xml",
+    "category": "politics",
+    "subcategory": "china",
+    "lang": "zh",
+    "enabled": true,
+    "locales": [
+      "zh"
+    ],
+    "fetchLimit": 30,
+    "notes": "国内综合时政，覆盖与设计无关的政务、地方、民生动态。"
+  },
+  {
+    "id": "chinanews-finance",
+    "name": "中新网·财经新闻",
+    "type": "rss",
+    "url": "https://www.chinanews.com.cn/rss/finance.xml",
+    "category": "finance",
+    "subcategory": "macro",
+    "lang": "zh",
+    "enabled": true,
+    "locales": [
+      "zh"
+    ],
+    "fetchLimit": 30,
+    "keywords": [
+      "中央经济工作会议",
+      "政府工作报告",
+      "国债",
+      "专项债",
+      "财政",
+      "货币政策",
+      "央行",
+      "降准",
+      "降息",
+      "统计",
+      "GDP",
+      "消费",
+      "投资",
+      "出口",
+      "就业",
+      "减税",
+      "税",
+      "以旧换新",
+      "物价",
+      "CPI",
+      "PMI",
+      "社会融资"
+    ],
+    "notes": "国内财经宏观：经济工作会议、政府工作报告、国债、财政货币、消费投资等。"
+  },
+  {
+    "id": "govcn-macro",
+    "name": "中国政府网·财经政策",
+    "type": "api",
+    "url": "https://sousuo.www.gov.cn/search-gov/data",
+    "category": "finance",
+    "subcategory": "macro",
+    "lang": "zh",
+    "enabled": true,
+    "locales": [
+      "zh"
+    ],
+    "searchQuery": "财政 货币 国债",
+    "fetchLimit": 20,
+    "notes": "国务院政策文件库检索财政、货币、国债相关文件与答记者问，取近 6 个月。"
   }
 ]

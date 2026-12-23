@@ -208,7 +208,7 @@ async function callOnce(userPayloadJson: string): Promise<DailyReport> {
           "  - daily_overview: **180-260 字**，按国内政策、产业市场、设计工具/GitHub 的顺序概括",
           "  - tech_briefs: **3-5 条**，优先 design-tools 与 AI 设计/开源工具",
           "  - finance_briefs: **4-6 条**，优先 industry 产业、市场与企业动态",
-          "  - politics_briefs: **4-5 条**，其中至少 3 条来自 china-policy 国内政策与权威解读（政策原文与解读要分条呈现）",
+          "  - politics_briefs: **4-5 条**，至少 3 条来自 china 国内时政（部委政策、标准、地方举措优先，政策原文与解读分条呈现；与设计无关但重要的国内要闻也可入选）",
           "  - editor_note: 40-90 字，给出工业设计师可执行的跟进建议",
           "  - keywords: 6-10 个关键词",
           "",
@@ -267,7 +267,7 @@ async function callOnce(userPayloadJson: string): Promise<DailyReport> {
  * Policy is the first thing the reader wants, but LLMs drift toward
  * whatever headline looks punchiest and sometimes return a single
  * politics item on a day with dozens of fresh policy hits. Top the
- * section back up to `floor` from unused china-policy candidates so the
+ * section back up to `floor` from unused domestic-politics candidates so the
  * brief never ships with a hollow policy block.
  */
 const DESIGN_RELEVANCE = [
@@ -312,7 +312,7 @@ function ensurePoliticsFloor(
   if (briefs.length >= floor) return briefs;
   const usedUrls = new Set(briefs.map((b) => b.url));
   const fillers = candidates
-    .filter((c) => c.subcategory === "china-policy" && !usedUrls.has(c.url))
+    .filter((c) => c.subcategory === "china" && !usedUrls.has(c.url))
     .map((c) => ({ c, score: designRelevance(c.title) }))
     // Relevance first, then the candidate's existing (recency-ordered) position.
     .sort((a, b) => b.score - a.score)
@@ -327,7 +327,7 @@ function ensurePoliticsFloor(
     }));
   if (fillers.length > 0) {
     console.log(
-      `[pipeline] politics_briefs had ${briefs.length}, backfilled ${fillers.length} china-policy item(s)`,
+      `[pipeline] politics_briefs had ${briefs.length}, backfilled ${fillers.length} domestic-politics item(s)`,
     );
   }
   return [...briefs, ...fillers];

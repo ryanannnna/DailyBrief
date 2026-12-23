@@ -24,7 +24,11 @@ export async function fetchSource(source: SourceDef): Promise<RawArticle[]> {
   if (source.id === "miit-policy" || source.id === "miit-reading") {
     return fetchMiitPolicy(source);
   }
-  if (source.id === "govcn-design-policy" || source.id === "govcn-mfg-policy") {
+  if (
+    source.id === "govcn-design-policy" ||
+    source.id === "govcn-mfg-policy" ||
+    source.id === "govcn-macro"
+  ) {
     return fetchGovCnPolicy(source);
   }
   if (

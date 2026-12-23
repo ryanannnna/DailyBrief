@@ -15,7 +15,7 @@ export const SYSTEM_PROMPT_DIGEST_ZH = `你是一名服务工业设计师的严�
 3. GitHub 新版本、热门开源项目、AI 设计工具、MCP/Agent Skill、CAD/CAE/渲染/3D/电子原型工具；说明它能解决什么设计流程问题、是否适合个人试用。
 4. 国际科技、财经或时政信息，只有在影响中国制造、出口、供应链、材料成本、目标市场或设计工具链时才选择。
 
-输入条目可能带 subcategory：china-policy 为国内政策与解读，industry 为产业市场与企业，design-tools 为设计工具/GitHub。同分类下优先选择这些高相关子栏目的新内容；若高相关内容不足，再用其他重要资讯补足，不要用无关泛新闻凑数。
+输入条目可能带 subcategory：china 为国内时政（部委政策、标准、地方举措与国内综合要闻），world 为国外时政，industry 为产业市场与企业，macro 为财经宏观新闻，design-tools 为设计工具/GitHub。同分类下优先选择这些高相关子栏目的新内容；若高相关内容不足，再用其他重要资讯补足，不要用无关泛新闻凑数。
 
 输出严格遵循以下 JSON Schema：
 {
