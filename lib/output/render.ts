@@ -276,8 +276,8 @@ export const MERGED_SUBGROUP_LIMITS: Record<string, number> = {
   "tech:ai-news": 15,
   "finance:industry": 18,
   "finance:news": 12,
-  "politics:china": 22,
-  "politics:world": 12,
+  "politics:china": 8,
+  "politics:world": 6,
 };
 
 /**
@@ -1290,6 +1290,12 @@ export function renderHtml(
     color: var(--muted);
     white-space: nowrap;
   }
+  .trading-news-list .news-sum {
+    flex: 1 1 100%;
+    font-size: 0.8rem;
+    line-height: 1.6;
+    color: var(--muted);
+  }
 
   .trading-risk {
     margin: 1.5rem 0 0;
@@ -1612,6 +1618,7 @@ function renderTradingPanel(
           (a) => `<li>
         <a class="news-title" href="${escapeHtml(a.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.title)}</a>
         <span class="news-meta">${escapeHtml(a.source)}${a.publishedAt ? ` · ${formatDate(a.publishedAt)}` : ""}</span>
+        ${a.summary ? `<span class="news-sum">${escapeHtml(a.summary.length > 96 ? a.summary.slice(0, 96) + "…" : a.summary)}</span>` : ""}
       </li>`,
         )
         .join("")}
