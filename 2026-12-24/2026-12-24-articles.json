@@ -6,33 +6,33 @@
       "title": "mlflow/mlflow",
       "url": "https://github.com/mlflow/mlflow",
       "excerpt": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "meta": "Python · ★ 29,400 · 🍴 6,794 · 📈 14 stars today",
+      "meta": "Python · ★ 29,404 · 🍴 6,796 · 📈 14 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "开源人工智能工程平台，覆盖 Agent、大语言模型与机器学习模型。支持团队调试、评估、监控和优化生产级 AI 应用，并管理实验与模型生命周期，适合 MLOps 工程师和数据科学团队使用。"
+      "summary": "开源 AI 工程平台，覆盖智能体、大语言模型与机器学习全生命周期，提供实验追踪、模型评估、部署监控与成本优化能力，适合各类团队的 AI 应用研发与生产运维场景。"
     },
     {
       "sourceId": "github-trending",
       "title": "pydantic/pydantic",
       "url": "https://github.com/pydantic/pydantic",
       "excerpt": "Data validation using Python type hints",
-      "meta": "Python · ★ 30,101 · 🍴 3,400 · 📈 32 stars today",
+      "meta": "Python · ★ 30,102 · 🍴 3,400 · 📈 32 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "基于 Python 类型注解的数据校验库，在运行时自动解析和验证输入数据，减少手写校验代码。广泛用于 FastAPI 等框架的数据模型定义、配置解析与 API 入参校验场景。"
+      "summary": "基于 Python 类型注解的数据校验库，通过类型提示自动解析和验证数据结构，减少手写校验逻辑，广泛用于配置解析、接口入参校验和序列化等后端开发场景。"
     },
     {
       "sourceId": "github-trending",
       "title": "apache/kafka",
       "url": "https://github.com/apache/kafka",
       "excerpt": "Apache Kafka - A distributed event streaming platform",
-      "meta": "Java · ★ 34,429 · 🍴 15,789 · 📈 11 stars today",
+      "meta": "Java · ★ 34,432 · 🍴 15,789 · 📈 11 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "Apache Kafka 是分布式事件流平台，提供高吞吐、可持久化的消息队列与流处理能力。常用于日志采集、数据管道、事件驱动架构和实时分析，服务于大数据与微服务团队。"
+      "summary": "Apache Kafka 是分布式事件流平台，提供高吞吐消息发布订阅、持久化日志存储与流处理能力，常用于实时数据管道、日志采集与事件驱动架构。"
     },
     {
       "sourceId": "github-trending",
@@ -43,128 +43,128 @@
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "声明式、高效且灵活的 JavaScript 界面开发库，采用细粒度响应式更新，避免虚拟 DOM 开销。适合追求高性能的 Web 前端开发者构建交互界面。"
+      "summary": "声明式、高效且灵活的 JavaScript UI 库，采用细粒度响应式机制直接更新 DOM，无需虚拟 DOM，适合追求高性能组件的 Web 应用开发。"
     },
     {
       "sourceId": "github-trending",
       "title": "sveltejs/svelte",
       "url": "https://github.com/sveltejs/svelte",
       "excerpt": "web development for the rest of us",
-      "meta": "JavaScript · ★ 90,218 · 🍴 5,479 · 📈 18 stars today",
+      "meta": "JavaScript · ★ 90,217 · 🍴 5,479 · 📈 18 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "前端框架，在构建阶段把组件编译为高效的原生 JavaScript 代码，运行时开销小。适合希望编写简洁组件、减少框架体积的前端开发团队，用于各类 Web 应用。"
+      "summary": "前端构建框架，在编译阶段将组件转换为原生 JavaScript，运行时体积小、性能好，降低 Web 开发门槛，适合中小型到大型交互应用开发。"
     },
     {
       "sourceId": "github-trending",
       "title": "golang/go",
       "url": "https://github.com/golang/go",
       "excerpt": "The Go programming language",
-      "meta": "Go · ★ 138,377 · 🍴 19,647 · 📈 45 stars today",
+      "meta": "Go · ★ 138,382 · 🍴 19,647 · 📈 45 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "Go 编程语言的官方实现，包含编译器与标准库。以简洁语法、内置并发（goroutine）和快速编译著称，广泛用于云原生服务、网络编程与命令行工具开发。"
+      "summary": "Go 编程语言官方仓库，主打简洁语法、内置并发与快速编译，生成静态二进制，广泛用于云原生、微服务和网络服务开发。"
     },
     {
       "sourceId": "github-trending",
       "title": "dmlc/xgboost",
       "url": "https://github.com/dmlc/xgboost",
       "excerpt": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
-      "meta": "C++ · ★ 29,147 · 🍴 9,044 · 📈 5 stars today",
+      "meta": "C++ · ★ 29,149 · 🍴 9,045 · 📈 5 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "可扩展、可移植的梯度提升树库（GBDT/GBRT/GBM），支持 Python、R、Java、Scala、C 等语言，可在单机、Hadoop、Spark、Dask、Flink 上运行。适合结构化数据的分类、回归与排序任务。"
+      "summary": "可扩展的分布式梯度提升树库，支持 Python、R、Java、Scala、C 等语言，可在单机、Hadoop、Spark、Dask、Flink 上运行，适用于结构化数据建模与特征工程。"
     },
     {
       "sourceId": "github-trending",
       "title": "vllm-project/vllm",
       "url": "https://github.com/vllm-project/vllm",
       "excerpt": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-      "meta": "Python · ★ 99,407 · 🍴 26,710 · 📈 55 stars today",
+      "meta": "Python · ★ 99,408 · 🍴 26,711 · 📈 55 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "高吞吐、内存高效的大语言模型推理与部署引擎，通过分页注意力等优化提升 GPU 利用率。常用于本地部署模型服务、批量推理与在线 API 供给，面向 LLM 应用开发者与运维团队。"
+      "summary": "面向大语言模型的高吞吐、显存高效推理与服务引擎，通过 PagedAttention 等优化提升批量推理效率，适合自建 LLM 服务的团队用于部署和压测。"
     },
     {
       "sourceId": "github-trending",
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
       "excerpt": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "meta": "TypeScript · ★ 215,102 · 🍴 61,961 · 📈 137 stars today",
+      "meta": "TypeScript · ★ 215,104 · 🍴 61,963 · 📈 137 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "基于 fair-code 的工作流自动化平台，原生支持 AI 能力，可将可视化搭建与自定义代码结合，提供 400+ 集成。支持自托管或云端，适合开发者和业务团队自动化数据处理与任务编排。"
+      "summary": "开源工作流自动化平台，支持可视化编排与自定义代码，内置 AI 能力并集成 400 多种服务，可自托管或云端部署，适合业务自动化与内部工具搭建。"
     },
     {
       "sourceId": "github-trending",
       "title": "electron/electron",
       "url": "https://github.com/electron/electron",
       "excerpt": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
-      "meta": "C++ · ★ 124,494 · 🍴 18,017 · 📈 43 stars today",
+      "meta": "C++ · ★ 124,497 · 🍴 18,018 · 📈 43 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "使用 JavaScript、HTML 和 CSS 构建跨平台桌面应用的框架，将 Chromium 与 Node.js 打包为单一运行时。广泛用于编辑器、IM 客户端等需要复用 Web 技术的桌面软件。"
+      "summary": "使用 JavaScript、HTML 和 CSS 构建跨平台桌面应用的框架，基于 Chromium 与 Node.js，常见于需要复用 Web 技术栈的桌面客户端开发。"
     },
     {
       "sourceId": "github-trending",
       "title": "eslint/eslint",
       "url": "https://github.com/eslint/eslint",
       "excerpt": "Find and fix problems in your JavaScript code.",
-      "meta": "JavaScript · ★ 27,766 · 🍴 5,239 · 📈 4 stars today",
+      "meta": "JavaScript · ★ 27,769 · 🍴 5,239 · 📈 4 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "JavaScript 代码静态检查工具，用于发现并修复代码中的问题，支持可插拔规则与自动修复。是前端团队保障代码规范与质量、接入 CI 流程的常用工具。"
+      "summary": "JavaScript 静态代码检查工具，用于发现并自动修复代码问题，通过可配置规则维护代码风格与质量，广泛集成到前端项目构建流程中。"
     },
     {
       "sourceId": "github-trending",
       "title": "ruvnet/RuView",
       "url": "https://github.com/ruvnet/RuView",
       "excerpt": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-      "meta": "Rust · ★ 110,029 · 🍴 14,176 · 📈 676 stars today",
+      "meta": "Rust · ★ 110,031 · 🍴 14,177 · 📈 676 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "利用普通 WiFi 信号实现实时空间感知、生命体征监测与人员存在检测，无需任何摄像头画面。适用于智能家居、安防与隐私敏感环境下的无接触监测。"
+      "summary": "将普通 WiFi 信号转化为实时空间感知、生命体征监测与存在检测能力，无需摄像头视频，适合隐私敏感场景下的室内感知与安防应用。"
     },
     {
       "sourceId": "github-trending",
       "title": "gohugoio/hugo",
       "url": "https://github.com/gohugoio/hugo",
       "excerpt": "The world’s fastest framework for building websites.",
-      "meta": "Go · ★ 90,845 · 🍴 8,493 · 📈 14 stars today",
+      "meta": "Go · ★ 90,846 · 🍴 8,493 · 📈 14 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "用 Go 编写的静态网站生成框架，以极快的构建速度著称。通过 Markdown 与模板生成页面，适合搭建博客、文档站和企业官网等静态站点。"
+      "summary": "用 Go 编写的静态网站生成框架，构建速度极快，适合个人博客、文档站点和内容型网站，支持模板与多语言内容管理。"
     },
     {
       "sourceId": "github-trending",
       "title": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "excerpt": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "meta": "Python · ★ 168,488 · 🍴 17,600 · 📈 1,255 stars today",
+      "meta": "Python · ★ 168,495 · 🍴 17,601 · 📈 1,255 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "面向多平台的 UI/UX 设计智能技能，为 AI 编程助手补充设计知识与规范。适合希望借助 AI 快速产出专业界面方案的设计师与开发者。"
+      "summary": "面向 AI 智能体的 UI/UX 设计技能，提供跨平台专业界面设计知识，帮助开发者在借助 AI 生成页面时提升视觉与交互质量。"
     },
     {
       "sourceId": "github-trending",
       "title": "mongodb/mongo",
       "url": "https://github.com/mongodb/mongo",
       "excerpt": "The MongoDB Database",
-      "meta": "C++ · ★ 28,768 · 🍴 5,879 · 📈 23 stars today",
+      "meta": "C++ · ★ 28,769 · 🍴 5,879 · 📈 23 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "MongoDB 数据库的官方源码，文档型 NoSQL 数据库，支持灵活的 JSON 类文档模型、索引与副本集分片架构。适用于需要快速迭代、强扩展性的应用后端。"
+      "summary": "MongoDB 文档数据库官方仓库，采用灵活的 JSON 风格文档模型，支持水平扩展与高可用部署，适合业务数据结构多变的应用场景。"
     },
     {
       "sourceId": "github-trending",
@@ -175,84 +175,84 @@
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "开源身份与访问管理（IAM）方案，提供单点登录、OAuth 2.0、OpenID Connect、SAML 与用户联邦能力。适合为现代应用与服务统一认证授权。"
+      "summary": "开源身份与访问管理平台，提供单点登录、OAuth2、OpenID Connect 与 SAML 等协议支持，适合为现代应用和服务统一管理用户身份与权限。"
     },
     {
       "sourceId": "github-trending",
       "title": "kalil0321/reverse-api-engineer",
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "excerpt": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "meta": "Python · ★ 8,546 · 🍴 852 · 📈 851 stars today",
+      "meta": "Python · ★ 8,553 · 🍴 852 · 📈 851 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "将任意网站逆向为带类型定义的 API 客户端，可配合 Claude Code、Codex、Cursor、OpenCode 使用。适合想快速抓取网页数据、复用网站接口的开发者。"
+      "summary": "将网站逆向为带类型定义的 API 客户端，可配合 Claude Code、Codex、Cursor 等编码助手使用，帮助开发者快速生成接口调用代码。"
     },
     {
       "sourceId": "github-trending",
       "title": "NVIDIA/NOCA",
       "url": "https://github.com/NVIDIA/NOCA",
       "excerpt": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "meta": "Python · ★ 11,124 · 🍴 920 · 📈 2,976 stars today",
+      "meta": "Python · ★ 11,128 · 🍴 922 · 📈 2,976 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "NVIDIA 开源计算机操作 Agent（NOCA），提供面向桌面、浏览器和终端工作流的自动化能力与命令行工具，在隔离目标机器上运行。适合任务自动化与 Agent 研究场景。"
+      "summary": "NVIDIA 开源的计算机使用智能体与命令行工具，面向桌面、浏览器和终端工作流，在隔离的目标机器上执行操作，适合自动化任务与智能体实验。"
     },
     {
       "sourceId": "github-trending",
       "title": "earendil-works/pi",
       "url": "https://github.com/earendil-works/pi",
       "excerpt": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "meta": "TypeScript · ★ 128,952 · 🍴 16,760 · 📈 534 stars today",
+      "meta": "TypeScript · ★ 128,953 · 🍴 16,760 · 📈 534 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "AI Agent 工具集，包含统一的大模型 API、Agent 循环、终端 UI 以及编码 Agent 命令行工具。适合构建自定义智能体与开发辅助工具的工程师。"
+      "summary": "AI 智能体工具包，提供统一的大模型接口、智能体循环、终端界面与编码智能体命令行工具，适合开发者构建和调试 AI 编码助手。"
     },
     {
       "sourceId": "github-trending",
       "title": "appwrite/appwrite",
       "url": "https://github.com/appwrite/appwrite",
       "excerpt": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
-      "meta": "TypeScript · ★ 59,198 · 🍴 5,940 · 📈 34 stars today",
+      "meta": "TypeScript · ★ 59,202 · 🍴 5,940 · 📈 34 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "面向开发者与 Agent 的开源云平台，集成认证、数据库、存储、函数、消息、托管、实时通信与 WAF 等能力。适合希望自建后端基础设施、快速交付应用的团队。"
+      "summary": "开源后端云平台，集成认证、数据库、存储、函数、消息、托管与实时通信等能力，适合开发者快速搭建应用后端与智能体服务。"
     },
     {
       "sourceId": "github-trending",
       "title": "alibaba/open-code-review",
       "url": "https://github.com/alibaba/open-code-review",
       "excerpt": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "meta": "Go · ★ 60,340 · 🍴 4,676 · 📈 419 stars today",
+      "meta": "Go · ★ 60,345 · 🍴 4,677 · 📈 419 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "阿里巴巴规模验证的代码评审工具，采用确定性流水线加 LLM Agent 的混合架构，支持精确到行的评论与多语言内置规则集。适合大型工程团队接入自动化代码审查。"
+      "summary": "阿里巴巴开源的代码评审工具，采用确定性流水线加 LLM 智能体的混合架构，支持行级精准评论与多语言规则集，适合大型团队保障代码质量。"
     },
     {
       "sourceId": "github-trending",
       "title": "mrdoob/three.js",
       "url": "https://github.com/mrdoob/three.js",
       "excerpt": "JavaScript 3D Library.",
-      "meta": "JavaScript · ★ 122,261 · 🍴 37,464 · 📈 149 stars today",
+      "meta": "JavaScript · ★ 122,263 · 🍴 37,464 · 📈 149 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "JavaScript 3D 图形库，基于 WebGL 封装场景、相机、光照与模型加载等能力。广泛用于网页 3D 展示、数据可视化、交互式体验与数字孪生项目。"
+      "summary": "JavaScript 三维图形库，基于 WebGL 简化 3D 场景、模型与动画开发，广泛用于网页可视化、交互展示与创意开发。"
     },
     {
       "sourceId": "github-trending",
       "title": "evanw/esbuild",
       "url": "https://github.com/evanw/esbuild",
       "excerpt": "An extremely fast bundler for the web",
-      "meta": "Go · ★ 40,298 · 🍴 1,445 · 📈 4 stars today",
+      "meta": "Go · ★ 40,300 · 🍴 1,445 · 📈 4 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "用 Go 编写的极速 Web 打包与压缩工具，支持 JavaScript、TypeScript、JSX 和 CSS。适合作为构建链底座或替代传统打包器，显著缩短前端构建时间。"
+      "summary": "用 Go 编写的极速前端打包工具，支持 JavaScript 与 TypeScript 编译打包，以构建速度快著称，常用于开发服务器和现代前端构建流程。"
     },
     {
       "sourceId": "freecad-releases",
@@ -768,7 +768,7 @@
       "sourceId": "v2ex-hot",
       "title": "trae 你怎么了，trae？​？​？",
       "url": "https://www.v2ex.com/t/1267051",
-      "excerpt": "17 回复 · 程序员 节点",
+      "excerpt": "18 回复 · 程序员 节点",
       "publishedAt": "2026-12-23T09:39:30.000Z",
       "category": "tech",
       "source": "V2EX",
@@ -1193,7 +1193,7 @@
       "category": "tech",
       "source": "OpenAI News",
       "subcategory": "ai-news",
-      "summary": "OpenAI发布更深入的预览，展示艺术家如何利用AI创作并精细化完全可编辑的动画。"
+      "summary": "OpenAI发布对艺术家如何使用AI创作并润色完全可编辑动画的更深层预览展示。"
     },
     {
       "sourceId": "openai-news",
@@ -1204,7 +1204,7 @@
       "category": "tech",
       "source": "OpenAI News",
       "subcategory": "ai-news",
-      "summary": "OpenAI推出搭载GPT-6.3 Astra的新版ChatGPT金融服务版，具备更强的金融推理能力、改进的金融搜索、公司筛选工具及更广泛的金融数据。"
+      "summary": "OpenAI面向金融服务领域推出新版ChatGPT，基于GPT-6.3 Astra，主打更强的金融推理、改进的金融搜索、公司筛选工具以及扩展的金融数据覆盖。"
     },
     {
       "sourceId": "openai-news",
@@ -1215,7 +1215,7 @@
       "category": "tech",
       "source": "OpenAI News",
       "subcategory": "ai-news",
-      "summary": "OpenAI发布安全案例方法的最新说明，介绍其如何用安全案例决定启动或暂停训练，并说明团队如何评估对齐、可控性与监控。"
+      "summary": "OpenAI说明其如何用安全论证判断何时启动或暂停训练任务，并介绍各团队对对对齐性、遏制与监控的评估方式。"
     },
     {
       "sourceId": "openai-news",
@@ -1226,7 +1226,7 @@
       "category": "tech",
       "source": "OpenAI News",
       "subcategory": "ai-news",
-      "summary": "OpenAI将在加拿大多伦多开设办公室并本地招聘，并介绍加拿大企业如何用AI管理库存和审阅财务文件。"
+      "summary": "OpenAI宣布在加拿大多伦多设立办公室并招聘本地人才，同时举例说明加拿大企业如何用AI进行库存管理与财务文档审阅。"
     },
     {
       "sourceId": "openai-news",
@@ -1497,7 +1497,7 @@
       "category": "tech",
       "source": "DeepMind Blog",
       "subcategory": "ai-news",
-      "summary": "谷歌DeepMind对其内置的安全监督智能体进行早期评估，该智能体用于为AI智能体提供实时安全监督。"
+      "summary": "谷歌DeepMind发布对内置安全监督智能体的早期评估，介绍为AI智能体提供实时安全监督的方案。"
     },
     {
       "sourceId": "deepmind-blog",
@@ -2099,7 +2099,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "针对桌面智能体依赖云端推理带来的隐私与成本问题，WorkX 提出隐私优先、低成本的 AI 助手，将部分模型下沉至本地设备处理桌面任务，并对复杂长时程任务设计协同推理机制。"
+      "summary": "针对桌面 Agent 依赖云端推理带来的隐私与成本问题，提出隐私优先、低成本的 AI 助手 WorkX。其核心思路是用端侧模型处理任务，但长时域复杂任务仍需更强推理，摘要未给出具体架构与量化结果。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2111,7 +2111,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "现有开源 computer-use agent 仍为轮次式且依赖重型推理，难以满足实时协作需求。MiniSkydive 探索基于全双工多模态模型的实时计算机操作与会话，面向桌面人机协作场景。"
+      "summary": "现有开源 computer-use agents 多为回合制且依赖重型推理，难以满足实时桌面协作需求。MiniSkydive 探索基于全双工多模态模型（如 MiniCPM-o 4.5）的开源实时 Agent，面向计算机使用与交互场景。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2123,7 +2123,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "SIMON 利用编码智能体的推理、工具调用与持续学习能力，实现人形机器人自改进动作合成：以可编辑代码生成高自由度全身动作，并对比运动学参考与物理仿真结果持续迭代优化。"
+      "summary": "SIMON 将编码 Agent 的推理、工具调用与持续学习用于人形机器人动作合成：用可编辑代码生成高自由度全身运动，并对比运动学参考与物理仿真结果，实现自我改进的 agentic 学习方法。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2135,7 +2135,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "AstraBrain-Agent 将基础模型与结构化运行时框架结合，使机器人可在执行动作的同时进行推理，支持并发人机交互与站立等角色任务，并从失败中恢复，无需任务专用重训练。"
+      "summary": "AstraBrain-Agent 面向实时 agentic 机器人，用基础模型加结构化运行时 harness 规划任务、调用技能并失败恢复，无需任务专用重训练。它支持并发的人机交互与持续执行，而非单回合、固定目标的物体操作。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2147,7 +2147,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "MoE 模型每 token 仅激活少量专家却需常驻全部路由专家，无法适配不同显存预算。Nested-MoE 从单个预训练 MoE 中学习跨内存预算的嵌套模型族，避免为各档位分别训练检查点。"
+      "summary": "MoE 虽每 token 只激活少量专家，却需常驻全部路由专家，单个检查点无法适配不同内存预算。Nested-MoE 从同一预训练 MoE 学习覆盖多档内存预算的模型族，避免为各档分别训练存储翻倍及宽度切片破坏预训练投影。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2159,7 +2159,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "LLM 自我评估常过度自信，而显式推理内容又可能干扰评估。该工作研究循环式 LLM（Looped LLM）在不生成显式推理文本的情况下增加计算，从而改善自我评估校准。"
+      "summary": "大模型自我评估常过度自信；显式推理虽有额外算力，其生成内容也可能干扰评估。论文提出用 Looping（循环计算）在不依赖推理文本的情况下提升 LLM 自我评估准确性，从而改善可信度。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2171,7 +2171,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "BeyondDRC 指出 LLM 生成的模拟 IC 版图即使通过 DRC、LVS、寄生提取与后仿真验证，仍可能因版图依赖与可靠性效应失效，并构建基准在压力测试中将其与人类专家对比。"
+      "summary": "BeyondDRC 针对 LLM 生成的模拟 IC 版图：仅通过 DRC、LVS、寄生参数提取与后仿 SPICE 的标准仍可能在版图相关效应与可靠性上失效。该工作提供压力测试基准，以人类专家为对照评估 Agent 版图。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2183,7 +2183,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "AlienLab 是评估 AI 智能体能否通过自主实验发现新科学定律的基准，包含 116 个由大学物理、化学、生物与地球科学实验构建的射线追踪 3D 实验室，每项三个实例。"
+      "summary": "AlienLab 是评估 AI Agent 能否通过自主实验发现新科学定律的基准，含 116 个基于大学物理、化学、生物与地球科学实验的射线追踪 3D 实验室，每类三个实例，强调视觉基础的反事实实验推理。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2195,7 +2195,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "AuroRUA 将视觉语言模型训练为开源 robot-use agent，提出结合适当运行框架与反思式微调（reflective fine-tuning）的训练方案，探索复现闭源 VLM 操作性能的开源配方。"
+      "summary": "AuroRUA 研究如何把开源 VLM 训练成 robot-use agent：提出合适 harness 与基于效果的反思式微调（reflective fine-tuning），将视觉语言模型转为可操作机器人的开源智能体，摘要未给出具体指标。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2207,7 +2207,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "ProxyEditor 面向时间编排、因果推理与参考引导结构迁移等困难视频编辑任务，学习任务无关的视频编辑方法，以编辑-局部可执行 3D 代理解耦时空规划与像素生成。"
+      "summary": "现有视频编辑器难处理需时间编排、因果推理或参考引导结构迁移的复杂编辑；端到端方法把时空规划与像素生成纠缠。ProxyEditor 学习任务无关视频编辑，借助编辑局部可执行 3D proxy 分离规划与渲染。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2219,7 +2219,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "聚焦移动操作中的全身协调问题，论文讨论身体运动如何决定手的可达性与施力范围、物理交互又如何约束身体运动，并系统梳理何时、如何协调以及协调目的。"
+      "summary": "聚焦移动操作中的全身协调：身体姿态决定手可达与施力范围，物理交互又约束身体运动（如抓门把的位置可能限制拉门空间）。论文探讨何时、如何及为何协调全身，构建统一的全身协调框架。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2231,7 +2231,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "针对多教师 on-policy 蒸馏（MOPD）在工业界广泛使用而学术研究滞后的现状，该工作构建基准，系统评测将领域专用教师 consolidate 到单一学生模型中的能力整合效果。"
+      "summary": "多教师 on-policy 蒸馏（MOPD）在工业后训练中用于把多个领域专家模型整合为单一学生，但学术研究滞后。本文建立 MOPD 基准，系统评测实践中的能力整合效果，推动该方向的研究标准化。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2243,7 +2243,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "研究去中心化 agent 群体（agent swarm）何时优于单个智能体，系统拆解通信、协调与协作等设计维度，分析并行探索、互相验证与累积协作的收益条件。"
+      "summary": "面向 agent swarms 通过并行探索、相互验证与累积协作扩展推理算力的思路，论文系统拆解通信、协调等设计选择，考察群体何时优于单个 Agent 以及哪些设计带来有效协作。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2255,7 +2255,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "在 kernel 优化中编码智能体常陷入局部最优。论文从自动内核优化出发，辨析递归自我改进中的「递归」含义，考察执行经验能否不仅改进目标内核，还改进指导未来搜索的优化器。"
+      "summary": "编码 Agent 在内核优化中常因连续修改仍围绕同一硬件瓶颈而陷入局部最优。本文从自动内核优化出发，探讨递归自我改进能否让执行经验不仅改进目标内核，也改进负责后续搜索的优化器。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2267,7 +2267,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "预训练视频扩散模型蕴含丰富运动先验，但低维、具身相关的机器人指令与其视觉表示缺乏对齐。Mira-Action 提出规范视觉动作图，将机器人运动表达为像素序列以用于机器人世界模型。"
+      "summary": "预训练视频扩散模型有丰富运动先验，但低维、特定本体的机器人命令难与其视觉表示对齐。Mira-Action 提出视觉动作表示，把机器人运动表达为像素序列形式的规范视觉动作图，用于机器人世界模型。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2279,7 +2279,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "考察管理者借助 LLM 做决策时，更好的提示词能否弥补信息缺失。研究发现相比提示技巧，情境上下文信息、模型选择对决策结果的影响权重更大。"
+      "summary": "检验更好提示能否弥补信息缺失：管理者向 LLM 咨询决策时，情境信息、提示技巧与模型选择各占多大权重尚不明确。研究发现情境上下文比提示技巧更能决定决策支持质量。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2291,7 +2291,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "RUA-Arena 是面向 robot-use agent 递归自我改进的基准，让基础模型搭配代码、技能与记忆构成的软件框架，通过物理试错迭代提升，并跨不同框架与系统做公平比较。"
+      "summary": "RUA-Arena 是评测 robot-use agent 递归自我改进的基准。现有机器人基准多比较固定 harness 下的模型或单系统内自改进，该工作让不同系统在通过物理试错迭代改进代码、技能与 memory 的 harness 下横向比较。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2303,7 +2303,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "长时程 LLM 智能体的外部记忆难以处理「范围完整查询」：遗漏查询所定义范围内的证据会改变答案。RepeatMem 提出范围感知检索，在候选漏检的覆盖率与全扫描成本之间取得平衡。"
+      "summary": "长时域 LLM Agent 依赖外部 memory，但省略查询范围内证据会改变正确答案。RepeatMem 提出 scope-aware 检索以应对 scope-complete 查询，在候选遗漏与检索成本之间取得平衡，摘要未给出量化结果。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2315,7 +2315,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "MedTrace 针对医学视觉语言模型 RLVR 中仅结果监督导致中间视觉推理未被验证的问题，构建步骤可验证的数据与强化学习方法，以监督诊断前的临床推理轨迹。"
+      "summary": "RLVR 已推进医疗视觉语言模型，但仅用结果监督会留下中间视觉推理未被验证。MedTrace 面向医疗图像推理提供可逐步骤验证的数据与强化学习，要求完整临床推理轨迹而非仅最终结论。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2327,7 +2327,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "PostTrainBench-Pro 评估 AI 智能体能否在受控算力下提升模型某一领域能力；区别于现有基准单次只针对一个任务、以挂钟时间计量算力且事后检测污染，该基准在统一算力预算下系统评测。"
+      "summary": "现有 Agent 后训练基准每次只优化单一 benchmark、以墙钟时间计算力且训练后才检测污染。PostTrainBench-Pro 在受控算力下评测 Agent 能否提升模型的领域级能力，并前置污染控制。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2448,7 +2448,7 @@
       "category": "tech",
       "source": "TLDR AI",
       "subcategory": "ai-news",
-      "summary": "TLDR AI当日摘要涵盖METR关于Anthropic的报告、Mistral Discovery、iPhone版Devin，以及智能体监督领域存在的缺口。"
+      "summary": "TLDR AI 12月23日内容涵盖：METR关于Anthropic的报告、Mistral Discovery、iPhone版Devin，以及智能体监管缺口等议题。"
     },
     {
       "sourceId": "tldr-ai",
@@ -2459,7 +2459,7 @@
       "category": "tech",
       "source": "TLDR AI",
       "subcategory": "ai-news",
-      "summary": "TLDR AI当日摘要涉及Opus 5.6、OpenAI Voyager与GPT-6.2 Cyber。"
+      "summary": "TLDR AI 12月22日内容涵盖：Opus 5.6、OpenAI Voyager与GPT-6.2 Cyber等AI模型与产品动态。"
     },
     {
       "sourceId": "tldr-ai",
@@ -2720,7 +2720,7 @@
       "category": "tech",
       "source": "Latent Space",
       "subcategory": "ai-news",
-      "summary": "Latent Space与OpenAI开发者体验负责人Vaibhav Srivastav对话，讨论智能体编程中的三种新型交互模式。"
+      "summary": "Latent Space对话OpenAI开发者体验负责人Vaibhav「VB」Srivastav，讨论智能体编程中的三种新交互模式：Persistent Mode、Skydive与Dots。"
     },
     {
       "sourceId": "latent-space",
@@ -2731,7 +2731,7 @@
       "category": "tech",
       "source": "Latent Space",
       "subcategory": "ai-news",
-      "summary": "2026年12月22日的AINews提到，一位创始人以2.5万美元出售其代码库；OpenHands最大客户之一有意收购整家公司，相关数据市场规模达1亿美元。"
+      "summary": "2026年12月22日：一位创始人以2.5万美元出售其代码库；OpenHands最大客户之一则有意收购整家公司。报道涉及企业数据约1亿美元的市场规模。"
     },
     {
       "sourceId": "latent-space",
@@ -2742,7 +2742,7 @@
       "category": "tech",
       "source": "Latent Space",
       "subcategory": "ai-news",
-      "summary": "2026年12月21日的AINews报道，Claude Opus 5.6与Sonnet 5.6在智能水平上达到SOTA，并将智能成本降低至十分之一；开发者对Anthropic预训练防护措施提出异议。"
+      "summary": "2026年12月21日：Anthropic发布Claude Opus 5.6与Sonnet 5.6，在智能水平上称达到SOTA，并将智能成本降低十倍；开发者对其预训练安全措施提出质疑，形成「#DeClaude」争议。"
     },
     {
       "sourceId": "latent-space",
@@ -2753,7 +2753,7 @@
       "category": "tech",
       "source": "Latent Space",
       "subcategory": "ai-news",
-      "summary": "Y Combinator的Jared Friedman谈YC如何为AI重塑自身：如今YC公司可在批次期间实现200万美元年度经常性收入，下一个大市场是为智能体而非人类构建产品。"
+      "summary": "Latent Space对话Y Combinator的Jared Friedman：YC创业公司如今可在孵化期内达到200万美元年经常性收入，并认为下一个大市场是为智能体而非为人构建产品。"
     },
     {
       "sourceId": "latent-space",
@@ -2914,7 +2914,7 @@
       "category": "tech",
       "source": "MIT Tech Review AI",
       "subcategory": "ai-news",
-      "summary": "《麻省理工科技评论》对其美墨边境死亡事件调查所依据的数据进行公开，供外界分析使用。该调查聚焦在先进监控技术覆盖之下，人员为何仍在边境地区死亡。"
+      "summary": "MIT科技评论公开其关于美墨边境移民死亡调查所用的数据，供其他研究者分析与二次开发。调查聚焦于在部署有先进监控技术的边境地带为何仍有人死亡，现开放相关数据集。"
     },
     {
       "sourceId": "mit-tech-review-ai",
@@ -2925,7 +2925,7 @@
       "category": "tech",
       "source": "MIT Tech Review AI",
       "subcategory": "ai-news",
-      "summary": "文章以阿曼多·拉米雷斯之子埃德森2022年9月徒步穿越美墨边境后身亡为例，指出联邦监控录像或能揭示死因与责任方，但圣迭戈县法医等地方调查人员并未获得这些录像。"
+      "summary": "美墨边境死亡者可获联邦监控录像佐证死因与责任，但地方调查人员无法查看。报道以2022年9月徒步越境的Edson Ramírez死亡案为例，其父Armando接到圣迭戈县验尸官办公室的尸检说明。"
     },
     {
       "sourceId": "mit-tech-review-ai",
@@ -2936,7 +2936,7 @@
       "category": "tech",
       "source": "MIT Tech Review AI",
       "subcategory": "ai-news",
-      "summary": "文章回顾首个自主科学机器人Adam（三条机械臂、离心机与AI大脑，曾在2000年代中期研究酵母），并围绕AI在科学中的作用回答5个根本性问题。"
+      "summary": "MIT科技评论回顾首个自主开展科研的机器人Adam——拥有三条机械臂、离心机与内置科学知识的AI大脑，并围绕AI之于科学提出并回答五个根本性问题。"
     },
     {
       "sourceId": "mit-tech-review-ai",
@@ -2947,7 +2947,7 @@
       "category": "tech",
       "source": "MIT Tech Review AI",
       "subcategory": "ai-news",
-      "summary": "文章称Anthropic上周四发布250多条未经验证的科学猜想，涵盖从鲨鱼基因到自身免疫疾病等议题，生物学家因此预感AI将带来冲击与清算。"
+      "summary": "MIT科技评论报道生物学家为何预感AI清算将至。文中提及Anthropic近期发布250多条未证实的科学猜想，涉及鲨鱼基因到自身免疫疾病等领域。"
     },
     {
       "sourceId": "mit-tech-review-ai",
@@ -3223,7 +3223,7 @@
       "sourceId": "huxiu-industry",
       "title": "“你写的文AI味太重了”",
       "url": "https://www.huxiu.com/article/4916331.html?f=rss",
-      "excerpt": "本文来自微信公众号： 新潮沉思录 ，作者：潮思 无论屏幕前的你如何看待目前AI对社会造成的影响，有一点应该没什么疑问，未来十年，AI将无可挽回地、永久性地重塑社会的生产、组织形态与日常生活。最近笔者打篇写三篇相关的文章，本篇第是一篇。标题读者们也看到了，这一篇聊的是AI创作让产权制度正在瓦解的问题。 这里预告一下，第二篇，笔者打算在力所能及的调研范围内，从当下产业链的具体形态与资本循环的实际过程入手谈谈AI带来的影响和合理的发展路径；第三篇则把目光投向未来，从AI语境下的各类加速主义切入，追问整个社会改革和前进的方向究竟何在。 这么说吧，第二篇想写的是AI这个冲击性因素的结构与动力，属于中观的",
+      "excerpt": "本文来自微信公众号： 新潮沉思录 ，作者：飞剑客，题图来自：AI生成 无论屏幕前的你如何看待目前AI对社会造成的影响，有一点应该没什么疑问，未来十年，AI将无可挽回地、永久性地重塑社会的生产、组织形态与日常生活。最近笔者打算写三篇相关的文章，本篇是第一篇。标题读者们也看到了，这一篇聊的是AI创作让产权制度正在瓦解的问题。 这里预告一下，第二篇，笔者打算在力所能及的调研范围内，从当下产业链的具体形态与资本循环的实际过程入手谈谈AI带来的影响和合理的发展路径；第三篇则把目光投向未来，从AI语境下的各类加速主义切入，追问整个社会改革和前进的方向究竟何在。 这么说吧，第二篇想写的是AI这个冲击性因素的",
       "publishedAt": "2026-12-23T23:29:48.000Z",
       "category": "finance",
       "source": "虎嗅·制造与消费筛选",
@@ -3371,6 +3371,16 @@
     },
     {
       "sourceId": "bloomberg-markets",
+      "title": "Latest Oil Market News and Analysis for Dec. 24",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
+      "excerpt": "Oil steadied — following a slump of almost 4% on Wednesday — as traders assessed threats to shipping in the Middle East.",
+      "publishedAt": "2026-12-23T23:10:41.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "subcategory": "news"
+    },
+    {
+      "sourceId": "bloomberg-markets",
       "title": "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
       "excerpt": "Asian stocks were poised for broad gains on Thursday after a rally in US tech shares and a six-month extension of the US-China trade truce outweighed concerns over tighter chip export curbs.",
@@ -3378,18 +3388,7 @@
       "category": "finance",
       "source": "Bloomberg Markets",
       "subcategory": "news",
-      "summary": "亚洲股市周四有望普遍上涨，此前美股科技股反弹，加之美中贸易休战延长六个月，抵消了市场对芯片出口限制收紧的担忧。"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "Latest Oil Market News and Analysis for Dec. 24",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
-      "excerpt": "Oil steadied — following a slump of more than 3% on Wednesday — as traders assessed threats to shipping in the Middle East.",
-      "publishedAt": "2026-12-23T23:10:41.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets",
-      "subcategory": "news",
-      "summary": "油价在前一交易日下跌逾3%后趋稳，交易员正评估中东航运受威胁的影响。"
+      "summary": "亚洲股市周四有望普遍上涨。美股科技股反弹，以及中美贸易休战延长六个月，缓解了市场对芯片出口限制收紧的担忧。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -3400,7 +3399,7 @@
       "category": "finance",
       "source": "Bloomberg Markets",
       "subcategory": "news",
-      "summary": "智利矿业监管机构要求英美资源集团旗下铜矿在实施确保安全运营的整改措施前持续停产，此举升级了政府对该环境危机事件的应对。该危机已污染为圣地亚哥供水的河流。"
+      "summary": "智利矿业监管机构要求英美资源集团旗下铜矿无限期停产，直至落实确保安全运营的整改措施。此举升级了政府对污染圣地亚哥供水水道环境危机的回应。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -3411,7 +3410,7 @@
       "category": "finance",
       "source": "Bloomberg Markets",
       "subcategory": "news",
-      "summary": "摩根士丹利私人财富顾问Kathy Entwistle表示股市正在重置，并预测标普500指数将在2027年底升至8700点。"
+      "summary": "摩根士丹利私人财富顾问凯西·恩特威斯尔表示，股市正在重置，并预测标普500指数到2027年底将升至8700点。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -3442,7 +3441,7 @@
       "category": "finance",
       "source": "Bloomberg Markets",
       "subcategory": "news",
-      "summary": "马萨诸塞州州长Maura Healey同意参与特朗普总统颇具争议的联邦学校选择计划，但将把该州的加入时间推迟至2028年。"
+      "summary": "马萨诸塞州州长莫拉·希利同意参与特朗普备受争议的联邦择校计划，但将该州加入时间推迟至2028年。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -3473,7 +3472,7 @@
       "category": "finance",
       "source": "Bloomberg Markets",
       "subcategory": "news",
-      "summary": "三菱日联金融集团预计，随着美联储被迫降息，美国两年期国债收益率将在明年年底降至3.75%。"
+      "summary": "三菱日联金融集团预测，由于美联储被迫降息，美国两年期国债收益率到2027年底将降至3.75%。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -3484,7 +3483,7 @@
       "category": "finance",
       "source": "Bloomberg Markets",
       "subcategory": "news",
-      "summary": "澳大利亚大型养老基金投资负责人表示，全球网络攻击激增将迫使企业加大数字防御投入，进而侵蚀企业盈利。"
+      "summary": "澳大利亚大型养老金投资负责人表示，全球网络攻击激增将迫使企业加大数字防御支出，进而拖累企业盈利。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -3515,7 +3514,7 @@
       "category": "finance",
       "source": "Bloomberg Markets",
       "subcategory": "news",
-      "summary": "彭博通讯文章称，一份关于Anthropic实际运作方式的报道令人震惊，并提出「这是否就是取胜的代价」。"
+      "summary": "彭博资讯文章关注一份揭露 Anthropic 内部如何实际运作的报告。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -3546,7 +3545,7 @@
       "category": "finance",
       "source": "Bloomberg Markets",
       "subcategory": "news",
-      "summary": "Pepper International首席执行官Carol Pepper表示，利率路径不确定是2027年投资者面临的最大风险之一，并谈及进一步加息及科技股回调的可能性。"
+      "summary": "Pepper International 首席执行官卡罗尔·佩珀认为市场将经历颠簸。她指出利率路径不确定是投资者进入2027年的最大风险之一，并讨论进一步加息与科技股回调的可能。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -3557,7 +3556,7 @@
       "category": "finance",
       "source": "Bloomberg Markets",
       "subcategory": "news",
-      "summary": "莱纳公司股价今年料创2008年以来最差表现，借贷成本高企和通胀令潜在购房者保持观望，住房市场复苏停滞。"
+      "summary": "莱纳公司（Lennar）股价料将创2008年以来最差年度表现。借贷成本高企和通胀使潜在购房者持续观望，住房市场复苏停滞。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -3567,8 +3566,7 @@
       "publishedAt": "2026-12-23T17:21:47.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
-      "subcategory": "news",
-      "summary": "俄罗斯汽油零售价涨幅为五周以来最慢，原因是乌克兰对俄炼油厂的袭击减少，使部分炼油厂得以恢复加工。"
+      "subcategory": "news"
     },
     {
       "sourceId": "wsj-markets",
@@ -3779,7 +3777,7 @@
       "category": "finance",
       "source": "Financial Times",
       "subcategory": "news",
-      "summary": "美国新屋销售降至四年来最低，这是高房贷利率冲击住房市场的最新迹象。"
+      "summary": "美国新屋销售降至四年低位，这是高房贷利率正在冲击住房市场的最新迹象。"
     },
     {
       "sourceId": "ft-companies",
@@ -4093,6 +4091,17 @@
     },
     {
       "sourceId": "bbc-business",
+      "title": "US-China trade truce extended by six months, Bessent says",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "publishedAt": "2026-12-23T23:38:51.000Z",
+      "category": "finance",
+      "source": "BBC Business",
+      "subcategory": "news",
+      "summary": "美国财长贝森特表示，中美贸易休战协议延长六个月。此举正值特朗普考虑收紧美国芯片限制之际，中方对此提出批评。"
+    },
+    {
+      "sourceId": "bbc-business",
       "title": "Pet owners given more information on vet costs as reforms kick in",
       "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
       "excerpt": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
@@ -4347,16 +4356,6 @@
       "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
       "excerpt": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
       "publishedAt": "2026-12-18T10:28:56.000Z",
-      "category": "finance",
-      "source": "BBC Business",
-      "subcategory": "news"
-    },
-    {
-      "sourceId": "bbc-business",
-      "title": "Amazon versus Walmart – the race for faster delivery",
-      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-      "excerpt": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-      "publishedAt": "2026-12-18T00:02:50.000Z",
       "category": "finance",
       "source": "BBC Business",
       "subcategory": "news"
@@ -5429,7 +5428,8 @@
       "publishedAt": "2026-12-23T23:35:36.000Z",
       "category": "politics",
       "source": "BBC World",
-      "subcategory": "world"
+      "subcategory": "world",
+      "summary": "圣诞节前最繁忙的出行日，美国遭遇恶劣天气。中西部大片地区发布暴风雪预警，南部面临山洪和龙卷风威胁。"
     },
     {
       "sourceId": "bbc-world",
@@ -5649,8 +5649,7 @@
       "publishedAt": "2026-12-23T23:00:48.000Z",
       "category": "politics",
       "source": "BBC World",
-      "subcategory": "world",
-      "summary": "孟加拉国前总理谢赫·哈西娜承诺回国，但她面临死刑判决，其表态正在国内引发分歧。"
+      "subcategory": "world"
     },
     {
       "sourceId": "bbc-world",
@@ -5660,8 +5659,7 @@
       "publishedAt": "2026-12-23T23:00:52.000Z",
       "category": "politics",
       "source": "BBC World",
-      "subcategory": "world",
-      "summary": "日本有独特的过圣诞节方式，包括节日灯光、草莓蛋糕，人们常常还会与伴侣约会。"
+      "subcategory": "world"
     },
     {
       "sourceId": "bbc-world",
@@ -5671,8 +5669,7 @@
       "publishedAt": "2026-12-23T22:54:43.000Z",
       "category": "politics",
       "source": "BBC World",
-      "subcategory": "world",
-      "summary": "一名印度儿科医生因公开对抗大型制药公司而成为公众人物，致力于拯救儿童。"
+      "subcategory": "world"
     },
     {
       "sourceId": "bbc-world",
@@ -5752,8 +5749,7 @@
       "publishedAt": "2026-12-23T22:46:32.000Z",
       "category": "politics",
       "source": "The Guardian",
-      "subcategory": "world",
-      "summary": "厄尔尼诺引发洪灾，玻利维亚拉巴斯以北一座金矿数十名矿工被困；巴拉圭宣布气候灾害，数万家庭流离失所。"
+      "subcategory": "world"
     },
     {
       "sourceId": "guardian-world",
@@ -5853,8 +5849,7 @@
       "publishedAt": "2026-12-23T22:12:05.000Z",
       "category": "politics",
       "source": "The Guardian",
-      "subcategory": "world",
-      "summary": "澳大利亚经历三轮高温后，悉尼迎来十余年来最凉爽的圣诞节；强风暴取代热浪，气象局对新南威尔士州沿海发布危险海浪预警，南部各州林火风险缓解。"
+      "subcategory": "world"
     },
     {
       "sourceId": "guardian-world",
@@ -6055,7 +6050,7 @@
       "category": "politics",
       "source": "NYT World",
       "subcategory": "world",
-      "summary": "在特朗普政府向古巴施压之际，古巴副总理奥斯卡·佩雷斯-奥利瓦承担核心角色，并被推举为潜在未来领导人。"
+      "summary": "特朗普政府持续对古巴施压之际，古巴副总理奥斯卡·佩雷斯-奥利瓦占据核心角色，并被推举为潜在未来领导人，被视为卡斯特罗家族的政治继承人之一。"
     },
     {
       "sourceId": "nyt-world",
@@ -6699,6 +6694,28 @@
     },
     {
       "sourceId": "aljazeera",
+      "title": "Myanmar to pause offensives over Christmas as air strikes continue",
+      "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
+      "excerpt": "President Min Aung Hlaing says offensives will stop from December 24 to 26. The opposition calls the move untrustworthy.",
+      "publishedAt": "2026-12-23T23:37:15.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "subcategory": "world",
+      "summary": "缅甸总统敏昂莱表示，政府军将于12月24日至26日暂停进攻，但空袭仍在继续。反对派称此举不可信。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+      "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
+      "excerpt": "General Assembly unanimously approves Pollard as caretaker UN chief while Security Council remains split on successor.",
+      "publishedAt": "2026-12-23T23:36:16.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "subcategory": "world",
+      "summary": "联合国大会一致批准凯瑟琳·波拉德出任临时联合国秘书长，在领导层僵局下代理履职；安理会仍对新任人选存在分歧。"
+    },
+    {
+      "sourceId": "aljazeera",
       "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
       "excerpt": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.",
@@ -6706,7 +6723,7 @@
       "category": "politics",
       "source": "Al Jazeera",
       "subcategory": "world",
-      "summary": "乌克兰总统泽连斯基谴责俄罗斯在商定的停火前发动导弹和无人机袭击。"
+      "summary": "乌克兰总统泽连斯基谴责俄罗斯在商定的圣诞节停火协议前发动导弹和无人机袭击。"
     },
     {
       "sourceId": "aljazeera",
@@ -6717,7 +6734,7 @@
       "category": "politics",
       "source": "Al Jazeera",
       "subcategory": "world",
-      "summary": "美国艺术家玛吉·艾琳在伯利恒隔离墙上绘制了一幅壁画，画中的婴儿耶稣戴着巴勒斯坦头巾。"
+      "summary": "美国艺术家玛吉·艾琳在伯利恒隔离墙上绘制壁画，画中婴儿耶稣佩戴巴勒斯坦头巾。"
     },
     {
       "sourceId": "aljazeera",
@@ -6727,8 +6744,7 @@
       "publishedAt": "2026-12-23T22:32:54.000Z",
       "category": "politics",
       "source": "Al Jazeera",
-      "subcategory": "world",
-      "summary": "智利因环境污染危机关闭一座大型铜矿，英美资源集团高管就该国「最大环境悲剧」面临法律审查。"
+      "subcategory": "world"
     },
     {
       "sourceId": "aljazeera",
@@ -6738,8 +6754,7 @@
       "publishedAt": "2026-12-23T21:54:24.000Z",
       "category": "politics",
       "source": "Al Jazeera",
-      "subcategory": "world",
-      "summary": "特朗普政府同意以2500万美元将美国红十字会历史总部大楼出售给一家私人基金会，民主党人对此提出质疑。"
+      "subcategory": "world"
     },
     {
       "sourceId": "aljazeera",
@@ -6749,8 +6764,7 @@
       "publishedAt": "2026-12-23T21:43:40.000Z",
       "category": "politics",
       "source": "Al Jazeera",
-      "subcategory": "world",
-      "summary": "韩国数千名学生举行抗议，反对政府推动罢免最高法院首席大法官。"
+      "subcategory": "world"
     },
     {
       "sourceId": "aljazeera",
@@ -6918,26 +6932,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss",
       "excerpt": "The SpaceX CEO's net worth now stands at about $930bn as global wealth inequality continues to rise.",
       "publishedAt": "2026-12-23T18:55:34.000Z",
-      "category": "politics",
-      "source": "Al Jazeera",
-      "subcategory": "world"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "US new home sales hit four-year low amid mortgage rate spike",
-      "url": "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss",
-      "excerpt": "There are regional disparities in US housing market as sales tumble in Northeast, West and South but rise in Midwest.",
-      "publishedAt": "2026-12-23T18:53:07.000Z",
-      "category": "politics",
-      "source": "Al Jazeera",
-      "subcategory": "world"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "IBU ban on Russian athletes remains in place after CAS ruling",
-      "url": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
-      "excerpt": "Russian biathlon federation fails in Court of Arbitration for Sport challenge over ban during war on Ukraine.",
-      "publishedAt": "2026-12-23T18:39:31.000Z",
       "category": "politics",
       "source": "Al Jazeera",
       "subcategory": "world"
@@ -7604,8 +7598,8 @@
     },
     {
       "sourceId": "miit-policy",
-      "title": "一图读懂《工业互联网与农机装备行业融合应用参考指南（2026年）》",
-      "url": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_87157e6d4b3246579ffecbbf9ea92819.html",
+      "title": "工业和信息化部办公厅关于印发《工业互联网与农机装备行业融合应用参考指南（2026年）》的通知",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_efb70c7e97844d9dbc21344b749d1b7e.html",
       "excerpt": "",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "category": "politics",
@@ -7614,8 +7608,8 @@
     },
     {
       "sourceId": "miit-policy",
-      "title": "工业和信息化部办公厅关于印发《工业互联网与农机装备行业融合应用参考指南（2026年）》的通知",
-      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_efb70c7e97844d9dbc21344b749d1b7e.html",
+      "title": "一图读懂《工业互联网与农机装备行业融合应用参考指南（2026年）》",
+      "url": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_87157e6d4b3246579ffecbbf9ea92819.html",
       "excerpt": "",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "category": "politics",
@@ -7774,8 +7768,8 @@
     },
     {
       "sourceId": "miit-reading",
-      "title": "《生物制造产业发展“十五五”规划》解读",
-      "url": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_6c3ce6dd8cbb44b58038396e3e262ccf.html",
+      "title": "《生物制造产业发展“十五五”规划》一图读懂",
+      "url": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_2932f84a34e9422ba57aa88e81912117.html",
       "excerpt": "",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "category": "politics",
@@ -7784,8 +7778,8 @@
     },
     {
       "sourceId": "miit-reading",
-      "title": "《生物制造产业发展“十五五”规划》一图读懂",
-      "url": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_2932f84a34e9422ba57aa88e81912117.html",
+      "title": "《生物制造产业发展“十五五”规划》解读",
+      "url": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_6c3ce6dd8cbb44b58038396e3e262ccf.html",
       "excerpt": "",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "category": "politics",
