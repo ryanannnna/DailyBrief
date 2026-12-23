@@ -281,7 +281,7 @@ function ensurePoliticsFloor(
       title: c.title,
       url: c.url,
       source: c.source,
-      summary: c.excerpt || c.title,
+      summary: c.excerpt || `据${c.source}最新发布，${c.title}。`,
       importance: 6,
     }));
   if (fillers.length > 0) {
@@ -290,6 +290,35 @@ function ensurePoliticsFloor(
     );
   }
   return [...briefs, ...fillers];
+}
+
+/**
+ * Briefs must point at a real candidate and appear once. DeepSeek
+ * occasionally re-uses one URL under a second, invented headline, or
+ * emits a plausible-looking URL that was never in the payload. Both
+ * break the reader's trust, so unknown URLs are dropped and repeats are
+ * collapsed to the higher-importance copy.
+ */
+function sanitizeBriefs(
+  briefs: BriefItem[],
+  candidates: Array<{ url: string }>,
+): BriefItem[] {
+  const known = new Set(candidates.map((c) => c.url.replace(/\/+$/, "")));
+  const byUrl = new Map<string, BriefItem>();
+  let unknown = 0;
+  for (const b of briefs) {
+    const key = (b.url ?? "").replace(/\/+$/, "");
+    if (!known.has(key)) {
+      unknown += 1;
+      continue;
+    }
+    const prev = byUrl.get(key);
+    if (!prev || (b.importance ?? 0) > (prev.importance ?? 0)) byUrl.set(key, b);
+  }
+  if (unknown > 0) {
+    console.log(`[pipeline] dropped ${unknown} brief(s) with URLs absent from candidates`);
+  }
+  return [...byUrl.values()];
 }
 
 export async function generateDailyReport(
@@ -351,6 +380,9 @@ export async function generateDailyReport(
 
   // Max subscription has no per-call token meter — we expose 0 for schema
   // compatibility; consumers should treat 0 as "metric not available".
+  report.tech_briefs = sanitizeBriefs(report.tech_briefs, userPayload);
+  report.finance_briefs = sanitizeBriefs(report.finance_briefs, userPayload);
+  report.politics_briefs = sanitizeBriefs(report.politics_briefs, userPayload);
   report.politics_briefs = ensurePoliticsFloor(report.politics_briefs, userPayload);
   return { report, tokensUsed: 0 };
 }

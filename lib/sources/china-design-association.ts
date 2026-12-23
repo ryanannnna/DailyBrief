@@ -49,7 +49,9 @@ export async function fetchChinaDesignAssociation(
       sourceId: source.id,
       title,
       url,
-      excerpt: source.notes ?? source.name,
+      // Column pages carry no per-item abstract; leave excerpt empty so the
+      // AI writes its own summary instead of echoing the column's boilerplate.
+      excerpt: "",
       publishedAt: dateText
         ? new Date(`${dateText}T00:00:00+08:00`)
         : undefined,
