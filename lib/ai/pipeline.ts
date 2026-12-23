@@ -48,10 +48,18 @@ export interface ArticleInput extends RawArticle {
 const PER_CATEGORY_LIMIT: Record<Category, number> = {
   tech: 30,
   finance: 28,
-  politics: 22,
+  politics: 28,
 };
 
-const MAX_AGE_DAYS = 14;
+/**
+ * 政策类内容保鲜期更长：部委文件与解读往往发布后数周才被行业引用，
+ * 而科技/产业新闻超过两周基本失效。
+ */
+const MAX_AGE_DAYS: Record<Category, number> = {
+  tech: 14,
+  finance: 14,
+  politics: 45,
+};
 
 const FALLBACK_BRIEF_LIMIT: Record<Category, number> = {
   tech: 5,
@@ -75,8 +83,9 @@ const FALLBACK_BRIEF_LIMIT: Record<Category, number> = {
 function selectRoundRobin(
   items: ArticleInput[],
   limit: number,
+  category: Category,
 ): ArticleInput[] {
-  const cutoff = Date.now() - MAX_AGE_DAYS * 86_400_000;
+  const cutoff = Date.now() - MAX_AGE_DAYS[category] * 86_400_000;
   const fresh = items.filter(
     (it) => !it.publishedAt || it.publishedAt.getTime() >= cutoff,
   );
@@ -129,6 +138,7 @@ export function buildFallbackDailyReport(
     selectRoundRobin(
       grouped[category],
       FALLBACK_BRIEF_LIMIT[category],
+      category,
     ).map((article) => {
       const summary =
         article.summary?.trim() ||
@@ -364,7 +374,7 @@ export async function generateDailyReport(
   for (const a of articles) grouped[a.category].push(a);
 
   const compact = (Object.keys(grouped) as Category[]).flatMap((c) =>
-    selectRoundRobin(grouped[c], PER_CATEGORY_LIMIT[c]),
+    selectRoundRobin(grouped[c], PER_CATEGORY_LIMIT[c], c),
   );
 
   const userPayload = compact.map((a, i) => ({

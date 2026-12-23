@@ -985,5 +985,117 @@
       "zh"
     ],
     "notes": "工业设计政策解读、领导讲话、行业研究与 AI+设计应用案例。"
+  },
+  {
+    "id": "miit-policy",
+    "name": "工信部·政策文件",
+    "type": "api",
+    "url": "https://www.miit.gov.cn/search-front-server/api/search/info",
+    "category": "politics",
+    "subcategory": "china-policy",
+    "lang": "zh",
+    "enabled": true,
+    "locales": [
+      "zh"
+    ],
+    "categoryCode": "57",
+    "fetchLimit": 20,
+    "keywords": [
+      "工业设计",
+      "设计",
+      "制造",
+      "装备",
+      "消费品",
+      "轻工",
+      "标准",
+      "智能",
+      "质量",
+      "知识产权",
+      "专利",
+      "中小",
+      "数字",
+      "绿色",
+      "材料",
+      "纺织",
+      "家具",
+      "医疗",
+      "汽车",
+      "机器人",
+      "工业互联网",
+      "产业"
+    ],
+    "notes": "工信部政策文件（部令、通知、指南、标准体系建设指南）。站内检索接口 cateid=57，按发布时间倒序。"
+  },
+  {
+    "id": "miit-reading",
+    "name": "工信部·政策解读",
+    "type": "api",
+    "url": "https://www.miit.gov.cn/search-front-server/api/search/info",
+    "category": "politics",
+    "subcategory": "china-policy",
+    "lang": "zh",
+    "enabled": true,
+    "locales": [
+      "zh"
+    ],
+    "categoryCode": "61",
+    "fetchLimit": 20,
+    "keywords": [
+      "工业设计",
+      "设计",
+      "制造",
+      "装备",
+      "消费品",
+      "轻工",
+      "标准",
+      "智能",
+      "质量",
+      "知识产权",
+      "专利",
+      "中小",
+      "数字",
+      "绿色",
+      "材料",
+      "纺织",
+      "家具",
+      "医疗",
+      "汽车",
+      "机器人",
+      "工业互联网",
+      "产业"
+    ],
+    "notes": "工信部政策解读（一图读懂、司局解读）。站内检索接口 cateid=61。"
+  },
+  {
+    "id": "govcn-design-policy",
+    "name": "中国政府网·工业设计政策",
+    "type": "api",
+    "url": "https://sousuo.www.gov.cn/search-gov/data",
+    "category": "politics",
+    "subcategory": "china-policy",
+    "lang": "zh",
+    "enabled": true,
+    "locales": [
+      "zh"
+    ],
+    "searchQuery": "工业设计",
+    "fetchLimit": 20,
+    "notes": "国务院政策文件库按「工业设计」检索，取近 6 个月国务院文件、部门文件与解读。"
+  },
+  {
+    "id": "govcn-mfg-policy",
+    "name": "中国政府网·制造业政策",
+    "type": "api",
+    "url": "https://sousuo.www.gov.cn/search-gov/data",
+    "category": "politics",
+    "subcategory": "china-policy",
+    "lang": "zh",
+    "enabled": true,
+    "locales": [
+      "zh"
+    ],
+    "searchQuery": "制造业 标准",
+    "fetchLimit": 20,
+    "notes": "国务院政策文件库按「制造业 标准」检索，覆盖装备、消费品、轻工等与产品开发相关的部委文件。"
   }
 ]

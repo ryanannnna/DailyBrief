@@ -26,12 +26,16 @@ export interface WatchlistPick {
     | "Bearish"
     | "Neutral";
   rationale: string;
+  /** 面向非金融读者的白话解释：这条技术读数意味着什么、和他有什么关系。 */
+  plain_note?: string;
 }
 
 export interface TradingCommentary {
   market_overview: string;
   watchlist: WatchlistPick[];
   risk_caveat: string;
+  /** 把市场总览翻译成不带术语的大白话，给看不懂指标的读者。 */
+  plain_overview?: string;
 }
 
 export interface TradingCommentaryInput {
@@ -54,8 +58,9 @@ const SYSTEM_PROMPT_ZH = `你是一名专业、克制、中性的中文技术指
 输出严格 JSON 对象（不要 markdown、不要任何前后缀），三个字段都**必填且非空**：
 {
   "market_overview": "<300-400 字段落，不能省略>",
+  "plain_overview": "<80-120 字，零术语白话版总览>",
   "watchlist": [
-    { "symbol": "<必须从输入精确复制>", "display_name": "<中文+(英文代码) 或 仅中文>", "stance": "偏上行" | "偏下行" | "中性", "rationale": "<80-150 字，必须引用具体技术指标数字>" },
+    { "symbol": "<必须从输入精确复制>", "display_name": "<中文+(英文代码) 或 仅中文>", "stance": "偏上行" | "偏下行" | "中性", "rationale": "<80-150 字，必须引用具体技术指标数字>", "plain_note": "<40-80 字白话解释，不含指标缩写>" },
     ...
   ],
   "risk_caveat": "<60-100 字，必须包含「过去走势不代表未来表现」与「仅供技术指标解读参考」>"
@@ -67,6 +72,12 @@ const SYSTEM_PROMPT_ZH = `你是一名专业、克制、中性的中文技术指
 - "stance" 是当前技术 setup 的方向标签——纯描述、纯客观——不是涨跌预测，不是行动建议。你只是在说"这只标的当前的指标状态偏上行 / 偏下行 / 中性"。
 - 如果你扫完 21 个 ticker 觉得"今天市场太平静、没有突出标的"，仍然要从中选出**技术信号最显著的 3 个**（例如 RSI 偏离 50 最远的、近 1 日涨跌幅最大的、最近触发金叉/死叉的），全部标 "中性" stance 完全合规。
 - 任何情况下**禁止返回空数组**。空 watchlist 不是更安全的选择，它就是错的。
+
+**关于「大白话」（本报告的核心读者是非金融从业者，例如工业设计师）**：
+- 除了 technical 字段，还必须给每个字段配一句**不带术语**的中文解释，让完全不懂指标的人也能看懂。
+- plain_overview：80-120 字，用日常生活比喻说清"今天市场大概是个什么心情"，不要出现金叉、死叉、RSI、MACD、支撑位等术语。
+- 每个 watchlist 条目额外输出 plain_note：40-80 字，说清"这意味着什么、普通人该怎么理解"，例如"这家公司最近订单和预期都在变好，但价格已经涨了不少"。禁止出现指标缩写。
+- 白话部分仍然**禁止**任何买卖建议、目标价、涨跌预测，只做状态翻译。
 
 **引号规则（重要！）**：JSON 字符串内的中文引用一律使用全角引号「」或""，**绝不**使用英文双引号——否则 JSON 解析失败。
 
@@ -87,7 +98,7 @@ Output STRICTLY a JSON object (no markdown, no prefix/suffix). All three fields 
 {
   "market_overview": "<300-400 word paragraph; do not skip>",
   "watchlist": [
-    { "symbol": "<copied exactly from input>", "display_name": "<readable name>", "stance": "Bullish" | "Bearish" | "Neutral", "rationale": "<80-150 words; must cite specific indicator numbers>" },
+    { "symbol": "<copied exactly from input>", "display_name": "<readable name>", "stance": "Bullish" | "Bearish" | "Neutral", "rationale": "<80-150 words; must cite specific indicator numbers>", "plain_note": "<30-60 words, plain English, no indicator jargon>" },
     ...
   ],
   "risk_caveat": "<60-100 words; must include 'past performance does not guarantee future results' and 'for technical-indicator interpretation only'>"
@@ -296,6 +307,10 @@ async function callOnce(
     market_overview: overview,
     watchlist: picks as WatchlistPick[],
     risk_caveat: parsed.risk_caveat ?? fallback.risk_caveat,
+    plain_overview:
+      parsed.plain_overview && parsed.plain_overview.length > 20
+        ? parsed.plain_overview
+        : undefined,
   };
 }
 

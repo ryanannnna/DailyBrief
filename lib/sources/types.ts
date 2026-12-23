@@ -51,6 +51,16 @@ export interface SourceDef {
    * Defaults to 30 for ordinary feeds and 100 when keywords are configured.
    */
   fetchLimit?: number;
+  /**
+   * 站内检索接口的分类编号（工信部 search-front-server 用 cateid）。
+   * 供 lib/sources/miit.ts 使用。
+   */
+  categoryCode?: string;
+  /**
+   * 站内检索接口的查询词（中国政府网 search-gov 用 q）。
+   * 供 lib/sources/govcn.ts 使用。
+   */
+  searchQuery?: string;
 }
 
 export interface RawArticle {

@@ -54,6 +54,11 @@ const TEXTS_ZH = {
   tradingTodayFocus: "今日关注",
   tradingAllAssets: "全部资产",
   tradingRiskCaveat: "风险提示",
+  tradingPlain: "大白话",
+  tradingPlainLabel: "说白了",
+  tradingGlossary: "指标怎么看（白话版）",
+  tradingGlossaryItems:
+    "金叉：短期均线超过长期均线，通常表示近期势头转强｜死叉：反过来，短期均线跌破长期均线｜RSI 超买：短期涨得太急，容易出现回踩｜RSI 超卖：短期跌得太狠，容易出现反弹｜MACD 红柱/绿柱：红柱表示上行动能在增加，绿柱表示下行动能在增加｜距 52 周高/低：现在的价格离过去一年最高价或最低价还有多远",
   widgetCryptoFearGreed: "加密恐慌贪婪",
   widgetCryptoCap: "加密总市值",
   widgetBtcDom: "BTC 主导率",
@@ -107,6 +112,11 @@ const TEXTS_EN: typeof TEXTS_ZH = {
   tradingTodayFocus: "Today's Focus",
   tradingAllAssets: "All Assets",
   tradingRiskCaveat: "Risk Disclaimer",
+  tradingPlain: "In plain words",
+  tradingPlainLabel: "Plainly put",
+  tradingGlossary: "How to read the indicators (plain)",
+  tradingGlossaryItems:
+    "Golden cross: short-term average rises above the long-term average — recent momentum is improving | Death cross: the opposite | RSI overbought: price ran up fast and may pull back | RSI oversold: price fell hard and may bounce | MACD bar: red/green bar shows whether upward or downward momentum is building | vs 52-week high/low: how far today's price sits from the past year's extremes",
   widgetCryptoFearGreed: "Crypto Fear/Greed",
   widgetCryptoCap: "Crypto Market Cap",
   widgetBtcDom: "BTC Dominance",
@@ -1053,6 +1063,47 @@ export function renderHtml(
   .trading-pick.stance-bull { border-left-color: #16a34a; }
   .trading-pick.stance-bear { border-left-color: #dc2626; }
   .trading-pick.stance-neutral { border-left-color: var(--muted); }
+  /* 白话解读：和专业指标描述在视觉上分层，读不懂指标的人先看这块 */
+  .plain-tag {
+    display: inline-block;
+    margin-right: 0.45rem;
+    padding: 0.05rem 0.4rem;
+    border-radius: 0.3rem;
+    background: var(--rule);
+    color: var(--fg-soft);
+    font-size: 0.68rem;
+    letter-spacing: 0.06em;
+    vertical-align: 0.08em;
+    white-space: nowrap;
+  }
+  .trading-plain-text,
+  .pick-plain {
+    margin: 0.55rem 0 0;
+    padding: 0.55rem 0.7rem;
+    border-radius: 0.4rem;
+    background: color-mix(in srgb, var(--rule) 55%, transparent);
+    font-size: 0.86rem;
+    line-height: 1.7;
+    color: var(--fg);
+  }
+  .trading-glossary {
+    margin: 0.9rem 0 0;
+    padding: 0.55rem 0.8rem;
+    border: 1px dashed var(--rule);
+    border-radius: 0.5rem;
+    font-size: 0.8rem;
+    color: var(--fg-soft);
+  }
+  .trading-glossary summary {
+    cursor: pointer;
+    letter-spacing: 0.04em;
+  }
+  .trading-glossary ul {
+    margin: 0.5rem 0 0;
+    padding-left: 1.1rem;
+    line-height: 1.7;
+  }
+  .trading-glossary li { margin-bottom: 0.25rem; }
   .pick-head {
     display: flex;
     align-items: center;
@@ -1358,6 +1409,7 @@ function renderPickCard(p: WatchlistPick): string {
       <span class="pick-stance pick-stance-${cls}">${stance}</span>
     </header>
     <p class="pick-rationale">${rationale}</p>
+    ${p.plain_note && p.plain_note.trim() ? `<p class="pick-plain"><span class="plain-tag">${STR.tradingPlainLabel}</span>${escapeHtml(p.plain_note.trim())}</p>` : ""}
   </article>`;
 }
 
@@ -1481,7 +1533,19 @@ function renderTradingPanel(trading: TradingSection): string {
   return `<section class="trading-overview-card">
     <span class="eyebrow">${STR.tradingMarketOverview}</span>
     <p class="overview-text trading-overview-text">${overview}</p>
+    ${
+      trading.plain_overview && trading.plain_overview.trim()
+        ? `<p class="trading-plain-text"><span class="plain-tag">${STR.tradingPlain}</span>${escapeHtml(trading.plain_overview.trim())}</p>`
+        : ""
+    }
   </section>
+
+  <details class="trading-glossary">
+    <summary>${STR.tradingGlossary}</summary>
+    <ul>${STR.tradingGlossaryItems.split("｜")
+      .map((item) => `<li>${escapeHtml(item)}</li>`)
+      .join("")}</ul>
+  </details>
 
   ${
     trading.watchlist.length > 0

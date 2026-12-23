@@ -1,9 +1,11 @@
 import { fetchAttentionVc } from "./attentionvc";
 import { fetchChinaDesignAssociation } from "./china-design-association";
 import { fetchGithubTrending } from "./github-trending";
+import { fetchGovCnPolicy } from "./govcn";
 import { fetchHackerNews } from "./hackernews";
 import { fetchHuggingfacePapers } from "./huggingface-papers";
 import { fetchLinuxDo } from "./linuxdo";
+import { fetchMiitPolicy } from "./miit";
 import { fetchRss } from "./rss";
 import { fetchV2ex } from "./v2ex";
 import type { RawArticle, SourceDef } from "./types";
@@ -19,6 +21,12 @@ export async function fetchSource(source: SourceDef): Promise<RawArticle[]> {
   if (source.id === "linuxdo") return fetchLinuxDo(source.id);
   if (source.id === "attentionvc-ai") return fetchAttentionVc(source.id);
   if (source.id === "huggingface-papers") return fetchHuggingfacePapers(source.id, source.keywords);
+  if (source.id === "miit-policy" || source.id === "miit-reading") {
+    return fetchMiitPolicy(source);
+  }
+  if (source.id === "govcn-design-policy" || source.id === "govcn-mfg-policy") {
+    return fetchGovCnPolicy(source);
+  }
   if (
     source.id === "cida-policy" ||
     source.id === "cida-industry" ||
