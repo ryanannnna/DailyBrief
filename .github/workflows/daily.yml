@@ -43,6 +43,11 @@ on:
     - cron: '7 * * * *'
     - cron: '37 * * * *'
   workflow_dispatch:
+  # Pushing to main only builds when the head commit asks for it with a
+  # [run-daily] marker, so config/content edits can be validated immediately
+  # without a manual click in the Actions tab.
+  push:
+    branches: [main]
 
 permissions:
   contents: write  # needed to push to gh-pages branch
@@ -65,6 +70,7 @@ jobs:
           REPORT_HOUR: ${{ vars.REPORT_HOUR }}
           REPORT_DAYS: ${{ vars.REPORT_DAYS }}
           EVENT_NAME: ${{ github.event_name }}
+          COMMIT_MSG: ${{ github.event.head_commit.message }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
@@ -73,6 +79,19 @@ jobs:
           if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
             echo "Manual trigger — bypassing time gate"
             echo "should-run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          # Push triggers only run when the head commit carries [run-daily];
+          # otherwise a config edit would burn a full LLM build unprompted.
+          if [ "$EVENT_NAME" = "push" ]; then
+            if printf '%s' "${COMMIT_MSG:-}" | head -n 1 | grep -q '\[run-daily\]'; then
+              echo "Push with [run-daily] marker — bypassing time gate"
+              echo "should-run=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "Push without [run-daily] marker — skipping"
+              echo "should-run=false" >> "$GITHUB_OUTPUT"
+            fi
             exit 0
           fi
 
