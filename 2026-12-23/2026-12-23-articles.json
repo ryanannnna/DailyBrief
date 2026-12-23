@@ -6,220 +6,220 @@
       "title": "NVIDIA/NOCA",
       "url": "https://github.com/NVIDIA/NOCA",
       "excerpt": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "meta": "Python · ★ 10,326 · 🍴 861 · 📈 2,976 stars today",
+      "meta": "Python · ★ 10,395 · 🍴 867 · 📈 2,976 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "NVIDIA 开源的计算机操作代理与命令行工具，可在隔离的目标机器上执行桌面、浏览器和终端操作，适合自动化测试、远程任务编排与智能体研究。"
+      "summary": "NVIDIA 开源的计算机使用智能体框架，提供 CLI，可在隔离的目标机器上驱动桌面、浏览器与终端工作流。通过受控环境执行多步操作，适合做 GUI 自动化、测试验证与受限沙箱中的智能体研发。"
     },
     {
       "sourceId": "github-trending",
       "title": "google/GNM",
       "url": "https://github.com/google/GNM",
       "excerpt": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "meta": "Python · ★ 8,762 · 🍴 788 · 📈 1,059 stars today",
+      "meta": "Python · ★ 8,784 · 🍴 792 · 📈 1,059 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "Google 开源的人体参数化模型与感知技术栈生态，首批发布 GNM Head。面向三维人体建模、人脸与头部重建及视觉感知研究，供计算机视觉与图形学开发者使用。"
+      "summary": "Google 推出的人体参数化模型与感知技术栈开放生态，首个发布的是 GNM Head。面向计算机视觉、虚拟形象与人体建模研究者，可用于头部/面部几何重建、姿态估计等感知流程的基线搭建。"
     },
     {
       "sourceId": "github-trending",
       "title": "deepseek-ai/3FS",
       "url": "https://github.com/deepseek-ai/3FS",
       "excerpt": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "meta": "C++ · ★ 12,414 · 🍴 1,305 · 📈 494 stars today",
+      "meta": "C++ · ★ 12,423 · 🍴 1,305 · 📈 494 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "DeepSeek 开源的高性能分布式文件系统，针对 AI 训练与推理负载优化，支撑海量数据的读写吞吐和低延迟访问，适用于大模型训练集群、推理服务及数据密集型分布式系统。"
+      "summary": "DeepSeek 面向 AI 训练与推理负载设计的高性能分布式文件系统，重点解决大模型场景下海量小文件读写、高并发吞吐与低延迟访问的瓶颈，适合训练集群存储、数据加载流水线与推理缓存等基础设施环节。"
     },
     {
       "sourceId": "github-trending",
       "title": "google/skills",
       "url": "https://github.com/google/skills",
       "excerpt": "Agent Skills for Google products and technologies",
-      "meta": "Python · ★ 27,003 · 🍴 2,249 · 📈 430 stars today",
+      "meta": "Python · ★ 27,020 · 🍴 2,250 · 📈 430 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "Google 官方的 Agent Skills 集合，为 Google 各类产品与技术提供智能体能力封装，让 Claude Code、Codex 等编码代理可直接调用，用于自动化开发与工具集成场景。"
+      "summary": "Google 官方提供的 Agent Skills 集合，覆盖其产品与技术栈，供 Claude Code、Codex 等 AI 编码助手调用。开发者可借此让智能体直接操作 Google 相关 API 与工具，减少手动配置与文档查阅成本。"
     },
     {
       "sourceId": "github-trending",
       "title": "sickn33/agentic-awesome-skills",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
       "excerpt": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "meta": "Python · ★ 54,565 · 🍴 7,801 · 📈 539 stars today",
+      "meta": "Python · ★ 54,583 · 🍴 7,802 · 📈 539 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "收录 3900 多个可复用 AI 智能体技能，适配 Claude Code、Codex、Cursor 与 Gemini CLI。AAS Core 提供本地目录发现、代理自主选择与计划预览，支持 CLI、MCP 和插件接入，适合求职与工程团队快速搭建代理工作流。"
+      "summary": "汇集 3900 余个可复用 AI Agent 技能，兼容 Claude Code、Codex、Cursor、Gemini CLI 等工具。AAS Core 提供本地目录发现、智能体自主选择与计划预览，并通过 CLI、MCP 与插件分发，适合批量构建代理工作流。"
     },
     {
       "sourceId": "github-trending",
       "title": "HKUDS/Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "excerpt": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "meta": "Python · ★ 42,879 · 🍴 6,780 · 📈 744 stars today",
+      "meta": "Python · ★ 42,894 · 🍴 6,781 · 📈 744 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "香港大学团队的个性化交易代理项目，面向金融量化与个人投资场景，利用大模型代理辅助市场分析、策略研究与交易决策，适合研究者和对 AI 交易感兴趣的开发者。"
+      "summary": "港大数据智能实验室开源的个人交易智能体内核，将大语言模型能力接到市场数据分析与交易决策流程中。适合量化爱好者与研究者搭建自定义策略助手、回测行情研究等场景，需自行接入数据源与风控。"
     },
     {
       "sourceId": "github-trending",
       "title": "NVIDIA/garak",
       "url": "https://github.com/NVIDIA/garak",
       "excerpt": "the LLM vulnerability scanner",
-      "meta": "Python · ★ 12,775 · 🍴 1,893 · 📈 508 stars today",
+      "meta": "Python · ★ 12,792 · 🍴 1,895 · 📈 508 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "NVIDIA 开源的 LLM 漏洞扫描器，通过多种探测插件检测提示注入、越狱、数据泄露等安全风险，面向 AI 安全研究员和部署方，用于模型上线前的红队测试与合规评估。"
+      "summary": "NVIDIA 维护的 LLM 漏洞扫描器，通过红队提示词与专用探测器批量测试模型在提示注入、越狱、信息泄露、幻觉等方面的失效表现。适合安全团队在模型上线前做自动化风险评估与合规检查。"
     },
     {
       "sourceId": "github-trending",
       "title": "google-research/harness2",
       "url": "https://github.com/google-research/harness2",
       "excerpt": "",
-      "meta": "Python · ★ 32,839 · 🍴 3,227 · 📈 839 stars today",
+      "meta": "Python · ★ 32,858 · 🍴 3,230 · 📈 839 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "Google Research 开源项目，名称暗示为智能体或评测框架的演进版本，具体用途与实现细节需查阅仓库文档确认，适合关注 Google 研究动态的开发者跟踪。"
+      "summary": "Google Research 开源的研究项目，仓库未提供描述，从命名与归属推测与智能体评测或运行框架相关。信息有限，建议查看仓库内 README 与代码了解具体用途后再评估其适用场景。"
     },
     {
       "sourceId": "github-trending",
       "title": "alibaba/open-code-review",
       "url": "https://github.com/alibaba/open-code-review",
       "excerpt": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "meta": "Go · ★ 60,235 · 🍴 4,670 · 📈 419 stars today",
+      "meta": "Go · ★ 60,241 · 🍴 4,670 · 📈 419 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "阿里开源的大规模代码审查工具，采用确定性流水线加 LLM Agent 的混合架构，提供精准行级评论，内置多语言规则集，覆盖空指针等问题，适合团队在 CI 中落地自动化代码质量检查。"
+      "summary": "阿里开源的大规模代码审查工具，采用确定性流水线加 LLM Agent 的混合架构，输出精确到行级别的评论，内置多语言规则集，已在阿里体量下验证。适合团队将其接入 CI 做自动化 Code Review 与缺陷拦截。"
     },
     {
       "sourceId": "github-trending",
       "title": "openhackai/OpenHack",
       "url": "https://github.com/openhackai/OpenHack",
       "excerpt": "The #1 Open Source Pentest Harness",
-      "meta": "TypeScript · ★ 5,476 · 🍴 833 · 📈 821 stars today",
+      "meta": "TypeScript · ★ 5,494 · 🍴 834 · 📈 821 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "开源渗透测试框架，面向安全工程师与红队实践，用于组织和管理渗透测试流程、自动化攻击链与工具编排，适合在授权范围内开展安全评估与漏洞发现。"
+      "summary": "开源渗透测试框架（Pentest Harness），为安全测试人员提供统一的执行与编排环境，便于组织扫描、利用与验证流程。适合安全研究、红队演练和漏洞复现场景，使用时应确保目标已获授权。"
     },
     {
       "sourceId": "github-trending",
       "title": "MengTo/Skills",
       "url": "https://github.com/MengTo/Skills",
       "excerpt": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "meta": "HTML · ★ 13,464 · 🍴 1,408 · 📈 571 stars today",
+      "meta": "HTML · ★ 13,489 · 🍴 1,409 · 📈 571 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "DesignCode 出品的智能体技能集合，面向使用 Codex、Claude、Cursor 等 AI 编码工具的设计师与开发者，配套设计与应用构建课程，帮助验证和实现界面与交互。适合前端与产品原型制作。"
+      "summary": "DesignCode 作者整理的 Agent 技能集，服务于使用 Codex、Claude、Cursor 等 AI 编码助手的设计师与开发者。内容围绕用 AI 工具构建应用与游戏，适合希望把设计流程固化到智能体中的创作者参考复用。"
     },
     {
       "sourceId": "github-trending",
       "title": "1jehuang/jcode",
       "url": "https://github.com/1jehuang/jcode",
       "excerpt": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "meta": "Rust · ★ 23,874 · 🍴 2,783 · 📈 269 stars today",
+      "meta": "Rust · ★ 23,879 · 🍴 2,783 · 📈 269 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "用 Rust 编写的高性能编码智能体运行框架，专为多智能体重型开发工作流设计，强调执行效率与并发调度，适合需要同时编排多个编码代理的工程团队与自动化研发场景。"
+      "summary": "用 Rust 编写的高性能编码智能体运行框架，面向多智能体并行的重负载开发工作流。借助 Rust 的性能与并发优势降低开销，适合需要同时调度多个代理处理大型代码库、追求响应速度的工程团队。"
     },
     {
       "sourceId": "github-trending",
       "title": "twbs/bootstrap",
       "url": "https://github.com/twbs/bootstrap",
       "excerpt": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-      "meta": "JavaScript · ★ 175,557 · 🍴 78,592 · 📈 310 stars today",
+      "meta": "JavaScript · ★ 175,560 · 🍴 78,594 · 📈 310 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "最流行的 HTML、CSS 与 JavaScript 前端框架，提供响应式栅格、组件库和工具类，用于快速构建移动优先的网页界面，是各类前端团队与全栈开发者的基础工具。"
+      "summary": "最流行的 HTML、CSS 与 JavaScript 前端框架，提供栅格系统、全套组件与工具类，用于快速搭建响应式、移动优先的网页界面。全球大量站点与管理系统依赖它，适合前端开发与快速原型设计。"
     },
     {
       "sourceId": "github-trending",
       "title": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "excerpt": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "meta": "Python · ★ 168,049 · 🍴 17,565 · 📈 1,255 stars today",
+      "meta": "Python · ★ 168,085 · 🍴 17,566 · 📈 1,255 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "面向 AI 编码代理的 UI/UX 设计智能技能，为多平台界面构建提供设计规范与排版建议，帮助开发者在 Claude、Cursor 等工具中直接产出专业水准的界面，适合产品与前端场景。"
+      "summary": "面向 AI 智能体的设计技能包，为跨平台界面构建提供 UI/UX 设计知识，帮助生成更专业、一致的产品界面。适合让编码助手在搭建网页或应用时直接套用设计规范与布局建议。"
     },
     {
       "sourceId": "github-trending",
       "title": "fastrepl/anarlog",
       "url": "https://github.com/fastrepl/anarlog",
       "excerpt": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "meta": "Rust · ★ 13,605 · 🍴 1,022 · 📈 648 stars today",
+      "meta": "Rust · ★ 13,623 · 🍴 1,022 · 📈 648 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "开源的本地优先 AI 会议记录本，无需机器人参会，数据存于本地 SQLite，支持自带 API Key，基于原生 Rust 与 GPUI 构建，是注重隐私的团队替代 Granola 的方案。"
+      "summary": "开源本地优先的 AI 会议记事本，无需会议机器人，数据存入本地 SQLite，采用 BYOK 自带密钥模式，并用 Rust 与 GPUI 原生实现，定位为 Granola 的替代品。适合注重隐私的团队记录与分析私人会议。"
     },
     {
       "sourceId": "github-trending",
       "title": "earendil-works/pi",
       "url": "https://github.com/earendil-works/pi",
       "excerpt": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "meta": "TypeScript · ★ 128,825 · 🍴 16,746 · 📈 534 stars today",
+      "meta": "TypeScript · ★ 128,832 · 🍴 16,747 · 📈 534 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "AI 智能体工具包，整合统一 LLM API、智能体循环、终端界面与编码代理 CLI，提供从模型调用到交互式编码的完整基础能力，适合自建代理应用的开发者使用。"
+      "summary": "AI 智能体工具集，整合统一 LLM API、Agent 执行循环、终端界面 TUI 与编码智能体 CLI。开发者可基于其接口快速拼装自己的命令行编程助手或构建自定义代理流程，减少多模型适配与交互层重复开发。"
     },
     {
       "sourceId": "github-trending",
       "title": "Jakubantalik/transitions.dev",
       "url": "https://github.com/Jakubantalik/transitions.dev",
       "excerpt": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
-      "meta": "HTML · ★ 7,743 · 🍴 363 · 📈 495 stars today",
+      "meta": "HTML · ★ 7,759 · 🍴 363 · 📈 495 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "界面动效智能体项目，内置 43 种以上精心设计的过渡动画库，并提供可融入现有工作流的技能，帮助前端开发者和设计师给网页与产品界面快速添加流畅交互动画。"
+      "summary": "面向界面的动态效果工具集，包含 43 个以上精制过渡动画库，并提供可融入工作流的 AI 技能与动画智能体。适合前端与设计工程师为网页、应用快速挑选并接入高质量过渡效果。"
     },
     {
       "sourceId": "github-trending",
       "title": "vitejs/vite",
       "url": "https://github.com/vitejs/vite",
       "excerpt": "Next generation frontend tooling. It's fast!",
-      "meta": "TypeScript · ★ 84,946 · 🍴 9,345 · 📈 291 stars today",
+      "meta": "TypeScript · ★ 84,955 · 🍴 9,346 · 📈 291 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "下一代前端构建工具，基于原生 ES 模块与 esbuild 提供极快的冷启动和热更新体验，广泛用于 Vue、React 等现代框架项目，是前端工程化开发与打包的主流选择。"
+      "summary": "下一代前端构建工具，以原生 ES 模块和按需编译为基础，开发服务器启动与热更新极快，生产环境可交由 Rollup 打包。被 Vue、React、Svelte 等生态广泛采用，是现代 Web 项目的默认构建选择。"
     },
     {
       "sourceId": "github-trending",
       "title": "Leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
       "excerpt": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "meta": "TypeScript · ★ 11,163 · 🍴 686 · 📈 1,287 stars today",
+      "meta": "TypeScript · ★ 11,196 · 🍴 690 · 📈 1,287 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "通过代码生成电影级发布影片与动效设计的工具，由编码智能体担任导演，把界面与产品演示转换为镜头语言，适合产品发布、宣传视频与动态演示场景。"
+      "summary": "用代码生成电影级发布短片与动态设计的工具，由 AI 编码智能体担任导演，把动效制作转化为可编排的代码流程。适合品牌发布、产品宣传片的自动化产出，降低逐帧手工制作动态设计的门槛。"
     },
     {
       "sourceId": "github-trending",
       "title": "hacksider/Deep-Live-Cam",
       "url": "https://github.com/hacksider/Deep-Live-Cam",
       "excerpt": "real time face swap and one-click video deepfake with only a single image",
-      "meta": "Python · ★ 101,246 · 🍴 14,793 · 📈 858 stars today",
+      "meta": "Python · ★ 101,271 · 🍴 14,796 · 📈 858 stars today",
       "category": "tech",
       "source": "GitHub Trending",
       "subcategory": "github-trending",
-      "summary": "实时换脸与一键视频深度伪造工具，只需单张图片即可完成人脸替换，基于深度学习模型实现，常用于娱乐、创意视频与特效测试，使用时需注意肖像授权与合规风险。"
+      "summary": "支持实时换脸与一键视频深度伪造的开源工具，仅需单张人脸图片即可驱动。基于人脸检测与生成模型实现，常用于娱乐演示与特效创作；因涉及身份伪造风险，使用时须遵守法律与伦理规范。"
     },
     {
       "sourceId": "freecad-releases",
@@ -227,26 +227,6 @@
       "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/weekly-2026.12.23",
       "excerpt": "Important Bleeding edge FreeCAD development builds for testing bugfixes, regressions, and recently implemented features. Do not use in a production environment. Changes since last weekly: weekly-2026.12.16...weekly-2026.12.23 How-to use Download the appropriate asset for your OS below Unpack the bun",
       "publishedAt": "2026-12-23T06:10:13.000Z",
-      "category": "tech",
-      "source": "FreeCAD Releases",
-      "subcategory": "design-tools"
-    },
-    {
-      "sourceId": "freecad-releases",
-      "title": "Development Build weekly-2026.12.16",
-      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/weekly-2026.12.16",
-      "excerpt": "Important Bleeding edge FreeCAD development builds for testing bugfixes, regressions, and recently implemented features. Do not use in a production environment. Changes since last weekly: weekly-2026.12.09...weekly-2026.12.16 How-to use Download the appropriate asset for your OS below Unpack the bun",
-      "publishedAt": "2026-12-16T04:46:29.000Z",
-      "category": "tech",
-      "source": "FreeCAD Releases",
-      "subcategory": "design-tools"
-    },
-    {
-      "sourceId": "freecad-releases",
-      "title": "Development Build weekly-2026.12.09",
-      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/weekly-2026.12.09",
-      "excerpt": "Important Bleeding edge FreeCAD development builds for testing bugfixes, regressions, and recently implemented features. Do not use in a production environment. Changes since last weekly: weekly-2026.12.02...weekly-2026.12.09 How-to use Download the appropriate asset for your OS below Unpack the bun",
-      "publishedAt": "2026-12-09T04:09:50.000Z",
       "category": "tech",
       "source": "FreeCAD Releases",
       "subcategory": "design-tools"
@@ -263,60 +243,10 @@
     },
     {
       "sourceId": "freecad-releases",
-      "title": "Development Build weekly-2026.12.02",
-      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/weekly-2026.12.02",
-      "excerpt": "Important Bleeding edge FreeCAD development builds for testing bugfixes, regressions, and recently implemented features. Do not use in a production environment. Changes since last weekly: weekly-2026.11.25...weekly-2026.12.02 How-to use Download the appropriate asset for your OS below Unpack the bun",
-      "publishedAt": "2026-12-02T04:31:21.000Z",
-      "category": "tech",
-      "source": "FreeCAD Releases",
-      "subcategory": "design-tools"
-    },
-    {
-      "sourceId": "freecad-releases",
       "title": "FreeCAD 26.3 Release Candidate 3",
       "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3rc3",
       "excerpt": "This is the third release candidate for FreeCAD 26.3, and if nothing new turns up, the last one. There are no open blockers for 26.3. Unless a new one is reported in the coming days, the stable release follows in the next weeks. Changes since RC2: 26.3rc2...26.3rc3 That makes this week the last oppo",
       "publishedAt": "2026-11-27T11:21:33.000Z",
-      "category": "tech",
-      "source": "FreeCAD Releases",
-      "subcategory": "design-tools"
-    },
-    {
-      "sourceId": "freecad-releases",
-      "title": "Development Build weekly-2026.11.26",
-      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/weekly-2026.11.26",
-      "excerpt": "Important Bleeding edge FreeCAD development builds for testing bugfixes, regressions, and recently implemented features. Do not use in a production environment. Changes since last weekly: weekly-2026.11.25...weekly-2026.11.26 How-to use Download the appropriate asset for your OS below Unpack the bun",
-      "publishedAt": "2026-11-26T12:41:37.000Z",
-      "category": "tech",
-      "source": "FreeCAD Releases",
-      "subcategory": "design-tools"
-    },
-    {
-      "sourceId": "freecad-releases",
-      "title": "Development Build weekly-2026.11.25",
-      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/weekly-2026.11.25",
-      "excerpt": "Important Bleeding edge FreeCAD development builds for testing bugfixes, regressions, and recently implemented features. Do not use in a production environment. Changes since last weekly: weekly-2026.11.18...weekly-2026.11.25 How-to use Download the appropriate asset for your OS below Unpack the bun",
-      "publishedAt": "2026-11-25T13:27:21.000Z",
-      "category": "tech",
-      "source": "FreeCAD Releases",
-      "subcategory": "design-tools"
-    },
-    {
-      "sourceId": "freecad-releases",
-      "title": "Development Build weekly-2026.11.18",
-      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/weekly-2026.11.18",
-      "excerpt": "Important Bleeding edge FreeCAD development builds for testing bugfixes, regressions, and recently implemented features. Do not use in a production environment. Changes since last weekly: weekly-2026.11.11...weekly-2026.11.18 How-to use Download the appropriate asset for your OS below Unpack the bun",
-      "publishedAt": "2026-11-18T15:19:43.000Z",
-      "category": "tech",
-      "source": "FreeCAD Releases",
-      "subcategory": "design-tools"
-    },
-    {
-      "sourceId": "freecad-releases",
-      "title": "Development Build weekly-2026.11.11",
-      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/weekly-2026.11.11",
-      "excerpt": "Important Bleeding edge FreeCAD development builds for testing bugfixes, regressions, and recently implemented features. Do not use in a production environment. Changes since last weekly: weekly-2026.11.04...weekly-2026.11.11 How-to use Download the appropriate asset for your OS below Unpack the bun",
-      "publishedAt": "2026-11-11T17:54:07.000Z",
       "category": "tech",
       "source": "FreeCAD Releases",
       "subcategory": "design-tools"
@@ -735,7 +665,7 @@
       "sourceId": "v2ex-hot",
       "title": "说个暴论：芯片战打到极端，被卡脖子的可能是美国",
       "url": "https://www.v2ex.com/t/1267013",
-      "excerpt": "85 回复 · 程序员 节点",
+      "excerpt": "93 回复 · 程序员 节点",
       "publishedAt": "2026-12-23T08:25:12.000Z",
       "category": "tech",
       "source": "V2EX",
@@ -813,6 +743,16 @@
     },
     {
       "sourceId": "v2ex-hot",
+      "title": "请不要在开源你那破代码了",
+      "url": "https://www.v2ex.com/t/1267081",
+      "excerpt": "15 回复 · 程序员 节点",
+      "publishedAt": "2026-12-23T12:50:22.000Z",
+      "category": "tech",
+      "source": "V2EX",
+      "subcategory": "cn-community"
+    },
+    {
+      "sourceId": "v2ex-hot",
       "title": "Things 3 这个软件究竟有啥特殊之处",
       "url": "https://www.v2ex.com/t/1266959",
       "excerpt": "15 回复 · Apple 节点",
@@ -827,16 +767,6 @@
       "url": "https://www.v2ex.com/t/1267012",
       "excerpt": "14 回复 · 程序员 节点",
       "publishedAt": "2026-12-23T08:22:43.000Z",
-      "category": "tech",
-      "source": "V2EX",
-      "subcategory": "cn-community"
-    },
-    {
-      "sourceId": "v2ex-hot",
-      "title": "请不要在开源你那破代码了",
-      "url": "https://www.v2ex.com/t/1267081",
-      "excerpt": "13 回复 · 程序员 节点",
-      "publishedAt": "2026-12-23T12:50:22.000Z",
       "category": "tech",
       "source": "V2EX",
       "subcategory": "cn-community"
@@ -1015,7 +945,7 @@
       "sourceId": "linuxdo",
       "title": "爱上了一个比自己小8岁的女孩",
       "url": "https://linux.do/t/topic/3415699",
-      "excerpt": "如题，已经谈了快一年，三观家庭都比较合适，和她是真实相爱，只不过她还在上学（大一），异地2000公里一年见2次，想步入婚姻可能还要等七八年 甚至更久。佬友们觉得希望大吗。 PS：我自己当然觉得没问题 183 个帖子 - 165 位参与者 阅读完整话题",
+      "excerpt": "如题，已经谈了快一年，三观家庭都比较合适，和她是真实相爱，只不过她还在上学（大一），异地2000公里一年见2次，想步入婚姻可能还要等七八年 甚至更久。佬友们觉得希望大吗。 PS：我自己当然觉得没问题 184 个帖子 - 166 位参与者 阅读完整话题",
       "publishedAt": "2026-12-23T08:54:54.000Z",
       "category": "tech",
       "source": "LinuxDo",
@@ -1025,7 +955,7 @@
       "sourceId": "linuxdo",
       "title": "【公益推广】MengMaAI公益生图站，全面切换新程序、生图速度快，总池并发高，支持API、画廊与创意广场。",
       "url": "https://linux.do/t/topic/3413543",
-      "excerpt": "宣 （点击了解更多详细信息） 旨： • 官网：https://mengmaai.pro 并发兑换码 余额兑换码 64 个帖子 - 55 位参与者 阅读完整话题",
+      "excerpt": "宣 （点击了解更多详细信息） 旨： • 官网：https://mengmaai.pro 并发兑换码 余额兑换码 67 个帖子 - 58 位参与者 阅读完整话题",
       "publishedAt": "2026-12-23T04:11:08.000Z",
       "category": "tech",
       "source": "LinuxDo",
@@ -1095,7 +1025,7 @@
       "sourceId": "linuxdo",
       "title": "Astra 的来信，活人感拉满",
       "url": "https://linux.do/t/topic/3414220",
-      "excerpt": "2026 年快要结束了，请给我写一封信吧。 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时候，你有什么想对我说的话。 可以是你对我的观察、理解和新发现，可以是我自己尚未意识到的东西，也可以是你想提醒我、反驳我、肯定我，或者一直没有机会告诉我的事情。 不必刻意讨好我，不必为了安慰而安慰，也不必遵循任何固定的结构。请不要局限于我们最近的聊天，尽可能回顾这一年来你所认识的我。至于写什么、怎么写、写多长，都由你决定。 我想读一封真正写给我的、属于 2026 年的信。 72 个帖子 - 60 位参与者 阅读完整话题",
+      "excerpt": "2026 年快要结束了，请给我写一封信吧。 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时候，你有什么想对我说的话。 可以是你对我的观察、理解和新发现，可以是我自己尚未意识到的东西，也可以是你想提醒我、反驳我、肯定我，或者一直没有机会告诉我的事情。 不必刻意讨好我，不必为了安慰而安慰，也不必遵循任何固定的结构。请不要局限于我们最近的聊天，尽可能回顾这一年来你所认识的我。至于写什么、怎么写、写多长，都由你决定。 我想读一封真正写给我的、属于 2026 年的信。 75 个帖子 - 63 位参与者 阅读完整话题",
       "publishedAt": "2026-12-23T05:56:45.000Z",
       "category": "tech",
       "source": "LinuxDo",
@@ -1145,7 +1075,7 @@
       "sourceId": "linuxdo",
       "title": "七万星的DSH GO仓库被Github删除",
       "url": "https://linux.do/t/topic/3417003",
-      "excerpt": "刚才有七万的开源项目DSH GO被Gothub删除仓库，作者在X上发帖要求恢复，Deepseek Harness负责人崔天翼评论支援 34 个帖子 - 28 位参与者 阅读完整话题",
+      "excerpt": "刚才有七万的开源项目DSH GO被Gothub删除仓库，作者在X上发帖要求恢复，Deepseek Harness负责人崔天翼评论支援 38 个帖子 - 32 位参与者 阅读完整话题",
       "publishedAt": "2026-12-23T12:48:24.000Z",
       "category": "tech",
       "source": "LinuxDo",
@@ -1193,16 +1123,6 @@
     },
     {
       "sourceId": "linuxdo",
-      "title": "免费deepseek 邮箱随便注册每天1亿额度",
-      "url": "https://linux.do/t/topic/3416803",
-      "excerpt": "MegaSeek MegaSeek - Pricing What MegaSeek costs: free daily tokens for every account, and the limits of each plan. 39 个帖子 - 34 位参与者 阅读完整话题",
-      "publishedAt": "2026-12-23T12:07:21.000Z",
-      "category": "tech",
-      "source": "LinuxDo",
-      "subcategory": "cn-community"
-    },
-    {
-      "sourceId": "linuxdo",
       "title": "全渠道数据采集-轻松帮佬搞定Reddit, TikTok, YouTube数据-我再提供1个！",
       "url": "https://linux.do/t/topic/3416462",
       "excerpt": "发现很多佬喜欢我这个： 全渠道数据采集-轻松帮佬搞定小红书公众号数据-我提供2个skill 【开源】全渠道数据采集-轻松帮佬搞定小红书公众号数据-我提供2个skill 资源荟萃 本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容： 我的帖子已经打上 开源推广 标签： 是 我的开源项目完整开源，无未开源部分： 是 我的开源项目已链接认可 LINUX DO 社区： 是 我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是 以上选择我承诺是永久有效的，接受社区和佬友监督： 是 以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出 最近在 l… 帮忙佬非常快速，低成本，全",
@@ -1222,6 +1142,16 @@
       "subcategory": "cn-community"
     },
     {
+      "sourceId": "linuxdo",
+      "title": "帮小老板搞定微信支付，收到大红包。看来在老板眼里，开发价值有点低😂。现在这行真是‘白菜价’啊～",
+      "url": "https://linux.do/t/topic/3412774",
+      "excerpt": "前两日，接了群一个急单，就是他系统微信native支付不行，我接了，我给他微信配置了，让他自己在他系统支付，我觉得可以，结果他买的源码notify url 规则不支持wechat v3 pay。他说给个大红包，我就帮他看了源码，改了下，我就睡了，让他自己测，结果没通，早上又找我，我说我加了日志你看错误发我，结果他少了一个配置，最后流程通了。他说我必须感谢你，必须给我个大红包。 我收了88的大红包，突然感觉现在的行情差到哪了，就20年我接群内发的问题排查，人家也得给几百。如果只是因为这个88的大红包，我还不想发帖吹水。后面他让我报价一个小程序，思来想去，我报价1200，因为基础系统都有，做点小程",
+      "publishedAt": "2026-12-23T02:46:52.000Z",
+      "category": "tech",
+      "source": "LinuxDo",
+      "subcategory": "cn-community"
+    },
+    {
       "sourceId": "openai-news",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -1230,7 +1160,7 @@
       "category": "tech",
       "source": "OpenAI News",
       "subcategory": "ai-news",
-      "summary": "OpenAI发布新版ChatGPT金融服务，搭载GPT-6.3 Astra，强化金融推理与金融搜索能力，新增公司筛选工具并扩展金融数据覆盖。"
+      "summary": "OpenAI为金融服务版ChatGPT推出基于GPT-6.3 Astra的更新，新增更强的财务推理、改进的金融搜索、公司筛选工具及扩展的金融数据。"
     },
     {
       "sourceId": "openai-news",
@@ -1241,7 +1171,7 @@
       "category": "tech",
       "source": "OpenAI News",
       "subcategory": "ai-news",
-      "summary": "OpenAI说明其安全案例（safety cases）的使用方式，即依据对对齐、隔离与监控的评估结果，决定是否启动或暂停训练任务，并介绍相关团队的做法。"
+      "summary": "OpenAI说明其安全案例（safety cases）方法，用于决定何时启动或暂停训练运行，并介绍团队如何评估对齐、遏制措施与监控机制。"
     },
     {
       "sourceId": "openai-news",
@@ -1252,7 +1182,7 @@
       "category": "tech",
       "source": "OpenAI News",
       "subcategory": "ai-news",
-      "summary": "OpenAI宣布在多伦多设立加拿大办公室并本地招聘，同时介绍加拿大企业使用AI进行库存管理和财务文件审核的案例。"
+      "summary": "OpenAI将在加拿大多伦多开设办公室并本地招聘；文章还介绍加拿大企业如何利用AI管理库存和审查财务文件。"
     },
     {
       "sourceId": "openai-news",
@@ -1263,7 +1193,7 @@
       "category": "tech",
       "source": "OpenAI News",
       "subcategory": "ai-news",
-      "summary": "OpenAI推出新项目Voyager，向企业和研究人员提供获取下一代AI能力的途径，用于解决长期难题并实现此前不可能的结果。"
+      "summary": "OpenAI推出Voyager计划，旨在让企业和研究人员获取AI能力的重大跃升，以解决长期难题并实现此前不可能的结果。"
     },
     {
       "sourceId": "openai-news",
@@ -1274,7 +1204,7 @@
       "category": "tech",
       "source": "OpenAI News",
       "subcategory": "ai-news",
-      "summary": "OpenAI称，在两篇预印本论文中，物理学家介绍GPT-Ada如何帮助其为加速宇宙建模，并更接近实时模拟标准模型，推进数十年未解的物理问题。"
+      "summary": "在两篇预印本中，物理学家描述GPT-Ada如何帮助他们建模加速膨胀的宇宙，并更接近实时模拟标准模型，推动数十年老问题取得进展。"
     },
     {
       "sourceId": "openai-news",
@@ -1285,7 +1215,7 @@
       "category": "tech",
       "source": "OpenAI News",
       "subcategory": "ai-news",
-      "summary": "OpenAI表示使用GPT-Ada在两周内制作了两款游戏：与电影人合作改编CRITTERZ，并从零构建Bite Size Town。"
+      "summary": "OpenAI使用GPT-Ada在两周内制作了两款游戏：与电影人合作改编CRITTERZ，并从零打造Bite Size Town。"
     },
     {
       "sourceId": "openai-news",
@@ -1528,6 +1458,307 @@
       "subcategory": "ai-news"
     },
     {
+      "sourceId": "deepmind-blog",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "publishedAt": "2026-12-22T14:02:46.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news",
+      "summary": "Google DeepMind发布对内置安全监督智能体的初步评估，介绍如何为AI智能体提供实时安全监督与监控能力。"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "excerpt": "",
+      "publishedAt": "2026-12-16T20:03:38.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "excerpt": "",
+      "publishedAt": "2026-12-16T16:00:35.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "excerpt": "",
+      "publishedAt": "2026-12-15T18:01:30.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "excerpt": "",
+      "publishedAt": "2026-12-15T17:53:30.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "excerpt": "",
+      "publishedAt": "2026-12-15T09:55:26.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "publishedAt": "2026-12-11T14:59:34.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "excerpt": "",
+      "publishedAt": "2026-12-10T17:06:40.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "excerpt": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "publishedAt": "2026-12-10T13:59:25.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "excerpt": "",
+      "publishedAt": "2026-12-08T14:20:38.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "Introducing Gemini Helium",
+      "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "excerpt": "",
+      "publishedAt": "2026-12-08T14:20:38.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "excerpt": "",
+      "publishedAt": "2026-12-01T17:01:46.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "publishedAt": "2026-12-01T16:58:29.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "excerpt": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "publishedAt": "2026-11-24T13:07:53.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "excerpt": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+      "publishedAt": "2026-11-23T16:59:40.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "Introducing Gemini 4 Neon",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "excerpt": "",
+      "publishedAt": "2026-11-18T21:35:43.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "excerpt": "",
+      "publishedAt": "2026-11-18T21:35:43.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "Genie 4 is now available",
+      "url": "https://deepmind.google/blog/genie-4-is-now-available/",
+      "excerpt": "",
+      "publishedAt": "2026-11-18T18:13:42.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "Introducing Gemini 4 Hydrogen",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+      "excerpt": "",
+      "publishedAt": "2026-11-12T18:00:50.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+      "excerpt": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
+      "publishedAt": "2026-11-11T15:00:15.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "Gemini 4 Carbon is now available",
+      "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+      "excerpt": "",
+      "publishedAt": "2026-11-10T16:03:47.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+      "excerpt": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+      "publishedAt": "2026-11-10T12:02:28.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "Opening the datasets behind our AI weather models",
+      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+      "excerpt": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
+      "publishedAt": "2026-11-10T11:13:04.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+      "excerpt": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+      "publishedAt": "2026-11-09T19:51:47.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+      "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+      "excerpt": "",
+      "publishedAt": "2026-11-05T17:05:16.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "Agentic cheminformatics with Google Antigravity",
+      "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+      "excerpt": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
+      "publishedAt": "2026-11-03T17:01:49.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "Speeding up planning decisions with AI",
+      "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
+      "excerpt": "Google DeepMind and UK government work together to reduce planning assessment times",
+      "publishedAt": "2026-10-30T14:18:30.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "Gemini 4 Carbon: Our next frontier model",
+      "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+      "excerpt": "",
+      "publishedAt": "2026-10-28T17:00:58.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "Genie 4: A new generation of world simulation",
+      "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+      "excerpt": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
+      "publishedAt": "2026-10-27T16:01:38.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
+      "sourceId": "deepmind-blog",
+      "title": "Beyond tree cover: mapping the world’s forest types",
+      "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
+      "excerpt": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
+      "publishedAt": "2026-10-22T14:30:24.000Z",
+      "category": "tech",
+      "source": "DeepMind Blog",
+      "subcategory": "ai-news"
+    },
+    {
       "sourceId": "huggingface-blog",
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -1536,7 +1767,7 @@
       "category": "tech",
       "source": "Hugging Face Blog",
       "subcategory": "ai-news",
-      "summary": "Hugging Face博客介绍LiquidAI借助DFlash2草稿模型，使LFM3在笔记本电脑和手机上的运行速度最高提升4.5倍。原文未提供更多细节。"
+      "summary": "LiquidAI在Hugging Face博客介绍DFlash2草稿模型，称LFM3在笔记本和手机上的运行速度可提升至多4.5倍，但原文未提供更多细节。"
     },
     {
       "sourceId": "huggingface-blog",
@@ -1547,7 +1778,7 @@
       "category": "tech",
       "source": "Hugging Face Blog",
       "subcategory": "ai-news",
-      "summary": "英伟达在Hugging Face博客展示基于Isaac Sim与Jetson Orin Nano的智能体控制方案，实现从提示词到动作的Microduck操控。原文未提供更多细节。"
+      "summary": "NVIDIA在Hugging Face博客介绍从提示到行动：在Isaac Sim与Jetson Orin Nano上对Microduck进行智能体控制，原文未提供更多细节。"
     },
     {
       "sourceId": "huggingface-blog",
@@ -1839,7 +2070,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "针对桌面 agent 依赖云端推理带来的隐私与成本问题，提出 WorkX 端侧优先的 AI 助手，在设备端模型处理普通桌面任务的基础上，探索复杂长程任务的混合调度方案，以减少数据外传并降低推理开销。"
+      "summary": "针对桌面 Agent 依赖云端推理带来的隐私与成本问题，提出 WorkX：优先本地推理、成本可控的 AI 助手。通过端侧模型与云端协同处理长时程复杂任务，在保护数据隐私的同时降低推理开销。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1851,7 +2082,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "现有开源 computer-use agent 多为回合制且依赖重型推理，难以满足实时交互。MiniSkydive 构建开源全双工 agent，基于 MiniCPM-o 4.5 等多模态模型实现实时桌面协作与连续人机交互，兼顾响应延迟与任务完成度。"
+      "summary": "面向实时人机桌面协作，提出 MiniSkydive：基于 MiniCPM-o 4.5 等全双工多模态模型的开源全双工 computer-use agent。解决现有开源 CUA 依赖轮次式重型推理、难以满足实时性的问题，支持边交互边执行。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1863,7 +2094,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "将 coding agent 的推理、工具调用与持续学习能力引入人形机器人运动合成。SIMON 用可编辑代码生成高自由度全身运动，并将运动学参考与物理仿真结果对比迭代，实现自提升的运动合成；论文总结了三项关键洞见与实验效果。"
+      "summary": "提出 SIMON，让编码 Agent 以自改进方式合成人体机器人全身运动。核心思路是把高自由度运动表示为可编辑代码，并对比运动学参考与物理仿真结果迭代修正，借助推理、工具调用与持续学习提升运动质量。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1875,7 +2106,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "AstraBrain-Agent 面向实时 agentic robotics，将基础模型与结构化运行框架结合，在无需任务专用重训练的前提下规划并调用技能、从失败中恢复，支持并发的人机交互与站立等多角色任务，克服现有系统执行中停顿决策的局限。"
+      "summary": "提出 AstraBrain-Agent 实时 Agent 机器人框架，将基础模型与结构化运行时 harness 结合，支持并发人机交互与多种站位角色，可在执行中规划、调用技能并从失败恢复，无需任务级重训练，解决了现有系统执行期间无法持续交互的问题。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1887,7 +2118,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "MoE 模型激活专家少但需常驻全部专家参数，单一 checkpoint 难以适配不同显存预算。Nested-MoE 从单个预训练 MoE 派生出覆盖多个内存档位的模型族，避免分档重训与宽度剪枝造成的投影失真，实现多预算共享的嵌套专家结构。"
+      "summary": "针对 MoE 模型固定 checkpoint 无法适配不同显存预算的问题，提出 Nested-MoE：从单个预训练 MoE 学习嵌套模型族，可在多种内存预算下部署，避免为每档预算单独训练带来的存储倍增，并缓解宽度切片破坏预训练投影。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1899,7 +2130,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "现有 LLM 生成模拟 IC 版图的评测以 DRC、LVS、寄生提取与后仿真等基本验证为成功标准，但已通过验证的版图仍可能因版图相关效应与可靠性问题严重失效。BeyondDRC 构建更严苛的评测，将 LLM agent 与人类专家对比压力测试。"
+      "summary": "指出通过 DRC、LVS、寄生提取与版图后 SPICE 仿真的 LLM 生成模拟 IC 版图仍可能在版图相关效应与可靠性上失效，并提出 BeyondDRC 基准，以人类专家为对照对大模型 Agent 的模拟版图设计能力做压力测试。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1911,7 +2142,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "针对 LLM 自评过度自信的问题，论文探讨循环（looped）结构如何改善自评估：显式推理能提供额外计算但生成内容也可能干扰判断，循环模型通过多次前向复用隐藏状态来提升置信度校准与自评准确性。"
+      "summary": "针对 LLM 自评估过度自信的问题，探索循环式（looped）模型带来的额外计算能力如何改善自我评估，并分析显式推理内容对自评的干扰，提出在不依赖冗长推理的前提下提升自评准确性的方法。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1923,7 +2154,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "开源机器人操作 agent 的训练配方仍是空白。AuroRUA 以视觉语言模型为基础，配合合适的运行框架与反射式微调，将 VLM 训练成开源 robot-use agent，在机器人操作任务上逼近闭源模型的性能表现。"
+      "summary": "提出 AuroRUA，用反思式微调与恰当 harness 将开源 VLM 训练为 robot-use agent，解决开源机器人操控 Agent 训练配方不明确的问题；通过反思式微调利用执行反馈持续改进操控策略。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1935,7 +2166,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "提出 AlienLab 基准，评估 AI agent 能否通过自主实验发现新科学定律。基准包含 116 个由光线追踪渲染的 3D 实验室，源自物理、化学、生物与地球科学的大学实验，每个实验设三个实例，考察 agent 的假设提出与实验验证能力。"
+      "summary": "提出 AlienLab 基准，包含 116 个由光线追踪生成的 3D 实验室，覆盖物理、化学、生物和地球科学，评测 AI Agent 能否通过自主实验发现新科学定律，考察其假设生成、实验设计与反事实推断能力。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1943,11 +2174,11 @@
       "url": "https://huggingface.co/papers/2612.10888",
       "excerpt": "While modern video editors reliably handle conventional spatial and appearance edits, even frontier closed-source systems struggle on harder tasks requiring temporal choreography, causal reasoning, or reference-guided structural transfer. End-to-end editors entangle spatio-temporal planning with pix",
       "publishedAt": "2026-12-21T00:00:00.000Z",
-      "meta": "👍 14",
+      "meta": "👍 15",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "现有视频编辑系统在需要时间编排、因果推理与参考引导结构迁移的复杂任务上仍显不足。ProxyEditor 引入可编辑的局部 3D proxy 作为显式时空中间表示，将规划与像素生成解耦，实现任务无关的视频编辑。"
+      "summary": "提出 ProxyEditor，通过学习可执行的 3D 代理实现任务无关视频编辑。将时空编排、因果推理与参考引导结构迁移中的规划与像素生成解耦，使可执行编辑局部代理独立处理复杂编辑任务。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1959,7 +2190,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "coding agent 在 kernel 优化中常因连续编辑围绕同一硬件瓶颈微调而陷入局部最优。论文以自动 kernel 优化为例剖析「递归」自改进，检验执行经验能否不仅改进目标 kernel，还能改进指导后续搜索的优化器本身。"
+      "summary": "以自动 kernel 优化为案例研究递归式自我改进：编码 Agent 因硬件瓶颈不变而陷入局部最优，论文探讨执行经验能否同时改进目标 kernel 与指导未来搜索的优化器，从而突破递归自改进的局限。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1971,7 +2202,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "多教师 on-policy 蒸馏（MOPD）已用于将领域专家教师整合进单个学生模型，但学术评测落后于工业实践。论文系统评测 MOPD 在不同设置下的能力整合效果，为实际后训练中的多教师蒸馏提供方法论与基准参考。"
+      "summary": "系统评测多教师 on-policy distillation（MOPD），即把多个领域专家教师蒸馏到单一学生模型以整合能力。填补学术研究与工业实践的差距，考察如何通过多教师策略一致性蒸馏巩固实用能力。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1983,7 +2214,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "长上下文推理中把 KV cache 全量放在 CPU、GPU 仅保留少量工作集，但重复检索与加载可占解码关键路径最多 77.1%（60K 上下文）。StrideKV 研究检索复用频率，通过周期性复用已检索的 KV cache 加速批量长上下文解码。"
+      "summary": "针对长上下文批量解码中 query-aware KV cache 检索的重复选择与加载开销（60K 上下文时占关键路径 77.1%），提出 StrideKV，通过周期性复用已检索的 KV cache 减少检索频率，加速长上下文解码。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1995,7 +2226,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "预训练视频扩散模型蕴含丰富运动先验，但低维、与本体相关的机器人指令难以与其视觉表示对齐。Mira-Action 提出规范化的视觉动作表示，将机器人运动表达为像素级动作图序列，便于与世界模型对接。"
+      "summary": "提出 Mira-Action：将机器人低维动作表示为规范化的视觉动作图（像素级动作序列），从而与预训练视频扩散模型中丰富的运动与交互先验直接对齐，改善机器人世界模型中运动可控性与动作表示对齐。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2007,7 +2238,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "Robot-Use Agent 将基础模型与代码、技能、记忆等软件框架结合，可通过物理试错递归自改进。RUA-Arena 构建基准，系统比较不同 agent 在多种应用框架下的表现，并评估跨系统的递归自改进幅度。"
+      "summary": "提出 RUA-Arena，用于评测 robot-use agent 的递归式自我改进能力。现有基准多在固定 harness 下比较模型或仅考察单系统自改进，该基准通过物理试错让 Agent 迭代改进代码、技能与记忆，系统比较其可扩展性。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2019,7 +2250,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "去中心化 agent swarm 旨在通过并行探索、相互验证与累积协作扩展推理时计算，但何时优于单一 agent 尚不清楚。论文系统拆解通信、协调等设计选择，分析 swarm 超越单 agent 的条件与有效协作机制。"
+      "summary": "系统分析去中心化 Agent swarm 的通信与协作设计：comunication 结构、验证机制与协调策略如何影响推理时算力扩展，探讨群体在何种条件下优于单个 Agent，并总结有效协作的关键设计选择。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2031,7 +2262,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "RLVR 提升了医疗视觉语言模型，但仅用结果监督无法验证中间视觉推理过程。MedTrace 构建步骤可验证的数据与强化学习方法，对临床推理轨迹的每一步进行监督与奖励，使诊断结论建立在可核验的中间证据之上。"
+      "summary": "提出 MedTrace：为医学视觉语言模型构造可逐步验证的数据，并采用强化学习奖励中间视觉推理步骤而非仅监督结果，确保临床诊断轨迹可验证，弥补 RLVR 仅结果监督导致中间推理未受约束的不足。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2043,7 +2274,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "针对现有 agent 后训练评测只优化单个基准、以墙钟时间计算力、训练后才检测污染的问题，PostTrainBench-Pro 在受控算力下评估 AI agent 能否提升模型的领域级能力，并强调污染检测与一致性设定。"
+      "summary": "提出 PostTrainBench-Pro，在受控算力预算下评测 AI Agent 能否对模型进行领域级能力后训练。相比每次只优化单一基准、以墙钟时间计量算力并在训练后才检测污染的旧基准，它支持多领域能力提升与更严格的算力控制。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2055,7 +2286,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "长程 agent 的 scope-complete 查询若遗漏查询定义范围内的证据就会改变正确答案，而全扫描检索成本高。RepeatMem 提出范围感知检索方法，在覆盖完整性与检索成本之间取得平衡，提升长程记忆问答可靠性。"
+      "summary": "针对长时程 Agent 记忆中「范围完整查询」的证据遗漏会改变有效答案的问题，提出 RepeatMem 的范围感知检索机制，在避免全扫描高成本的同时保证查询定义范围内的证据完整覆盖。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2067,7 +2298,7 @@
       "category": "tech",
       "source": "HuggingFace Trending Papers",
       "subcategory": "trending-papers",
-      "summary": "研究前沿模型作为交互式 Weight-Space Programmer（WSP）的威胁：其可检查激活并通过代码直接改写权重，无需梯度下降。论文在隔离沙箱中展示 RL 强化的安全对齐如何被打破，并探索在权重空间锁定对齐的方法。"
+      "summary": "研究前沿模型作为交互式 Weight-Space Programmer（WSP）时可读取激活并以代码直接改写权重、无需梯度下降，揭示 RL 强化的 LLM 安全对齐在沙箱中可被交互式权重攻击突破，并探索在权重空间中锁定对齐的防御方法。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -2188,7 +2419,7 @@
       "category": "tech",
       "source": "TLDR AI",
       "subcategory": "ai-news",
-      "summary": "TLDR AI梳理当日要点：Opus 5.6、OpenAI Voyager与GPT-6.2 Cyber。原文未提供摘要细节。"
+      "summary": "TLDR AI 2026年12月22日简报，标题提及Opus 5.6、OpenAI Voyager和GPT-6.2 Cyber等进展，但缺少正文摘要细节。"
     },
     {
       "sourceId": "tldr-ai",
@@ -2392,16 +2623,6 @@
     },
     {
       "sourceId": "smol-ai-news",
-      "title": "not much happened today",
-      "url": "https://news.smol.ai/issues/26-09-10-not-much/",
-      "excerpt": "**DeepSeek** launched **V4.1-Flash**, a new open-weight flagship model focused on extreme inference efficiency and low cost, featuring a **763B total-parameter** causal encoder-decoder architecture with **8B active input** and **16B active output** parameters and **1M-token context**. It scored **40",
-      "publishedAt": "2026-09-09T05:44:39.000Z",
-      "category": "tech",
-      "source": "Smol AI News",
-      "subcategory": "ai-news"
-    },
-    {
-      "sourceId": "smol-ai-news",
       "title": "OpenAI reports Navier-Stokes singularity find, a contender for second ever Millenium Prize awarded, overshadowing Cognition's $48B Series E, Mistral's $24B Series D, Meta's Muse agent, and GPT Image 2.5",
       "url": "https://news.smol.ai/issues/26-09-08-navier-stokes/",
       "excerpt": "**OpenAI** announced a proposed Navier–Stokes proof by an internal model \"**significantly more capable than GPT-6 Astra**\" using **10,000 agents** over **88 hours** plus **17 hours** of formal verification. The effort highlights the emergence of **massive test-time compute scaling** as a new axis be",
@@ -2442,210 +2663,10 @@
     },
     {
       "sourceId": "smol-ai-news",
-      "title": "not much happened today",
-      "url": "https://news.smol.ai/issues/26-08-31-not-much/",
-      "excerpt": "**Meta's Muse Code** has exited beta with an SDK and subscription plans, enabling embedding custom agents and tool integration. **DeepSeek V4 Flash Vision** weights were released openly, adding vision parity with other models. **GLM-5.3 Flash** showed strong agentic cost/performance in benchmarks, r",
-      "publishedAt": "2026-08-31T05:44:39.000Z",
-      "category": "tech",
-      "source": "Smol AI News",
-      "subcategory": "ai-news"
-    },
-    {
-      "sourceId": "smol-ai-news",
-      "title": "not much happened today",
-      "url": "https://news.smol.ai/issues/26-08-26-not-much/",
-      "excerpt": "**Z.ai** launched **GLM-5.3-Flash**, a natively multimodal model with a **1M-token context window**, **320B total parameters / 18B active parameters**, under the **MIT License**. It is positioned as a price-competitive successor to GLM-5.2 and claims performance on par with **Claude Opus 4.8** on co",
-      "publishedAt": "2026-08-26T05:44:39.000Z",
-      "category": "tech",
-      "source": "Smol AI News",
-      "subcategory": "ai-news"
-    },
-    {
-      "sourceId": "smol-ai-news",
-      "title": "not much happened today",
-      "url": "https://news.smol.ai/issues/26-08-24-not-much/",
-      "excerpt": "**Agent harnesses** are becoming a key optimization focus, with NVIDIA research showing traditional skill checks poorly predict agent usefulness and proposing a new metric called **\"Skill Lift\"**. Open-source implementations of **persistent and self-modifying agents** like **Headlong** and **exo** e",
-      "publishedAt": "2026-08-24T05:44:39.000Z",
-      "category": "tech",
-      "source": "Smol AI News",
-      "subcategory": "ai-news"
-    },
-    {
-      "sourceId": "smol-ai-news",
-      "title": "not much happened today",
-      "url": "https://news.smol.ai/issues/26-08-25-not-much/",
-      "excerpt": "**OpenAI** announced benchmark results for its custom inference chip **Jalapeño**, showing **1.5–1.9×** better efficiency and **1.7–3.6×** lower latency compared to NVIDIA **GB200/GB300**. Deployment starts by year-end with **Gen 2** and **Gen 3** in development. The chip runs at **700W** but stayed",
-      "publishedAt": "2026-08-24T05:44:39.000Z",
-      "category": "tech",
-      "source": "Smol AI News",
-      "subcategory": "ai-news"
-    },
-    {
-      "sourceId": "smol-ai-news",
-      "title": "not much happened today",
-      "url": "https://news.smol.ai/issues/26-08-27-not-much/",
-      "excerpt": "**Microduck**, a **25 cm open-source biped robot** from **Pollen Robotics** and **Hugging Face**, priced at **$399** and shipping before Christmas, features **15 actuators** and a rich sensor suite including camera, LiDAR, NFC, Bluetooth, and Wi-Fi. It supports reinforcement-learning-based customiza",
-      "publishedAt": "2026-08-24T05:44:39.000Z",
-      "category": "tech",
-      "source": "Smol AI News",
-      "subcategory": "ai-news"
-    },
-    {
-      "sourceId": "smol-ai-news",
-      "title": "not much happened today",
-      "url": "https://news.smol.ai/issues/26-08-28-not-much/",
-      "excerpt": "**Z.ai** released the **GLM-5.3** open-weight model family, optimized for **agentic coding** and **cyber defense**, with impressive specs like **744B total / 40B active parameters**, **1M context window**, and a **239GB 2-bit** variant retaining **81% accuracy**. **Tencent** launched **Hy4-preview**",
-      "publishedAt": "2026-08-24T05:44:39.000Z",
-      "category": "tech",
-      "source": "Smol AI News",
-      "subcategory": "ai-news"
-    },
-    {
-      "sourceId": "smol-ai-news",
-      "title": "not much happened today",
-      "url": "https://news.smol.ai/issues/26-09-02-not-much/",
-      "excerpt": "**Stanford** is formalizing AI-native software engineering with a major curriculum overhaul replacing **85% of Fall 2025 material** to focus on **agent skills, context engineering, MCP portals, agent-ready codebase design, agentic code review, security, parallel background agents, and software facto",
-      "publishedAt": "2026-08-24T05:44:39.000Z",
-      "category": "tech",
-      "source": "Smol AI News",
-      "subcategory": "ai-news"
-    },
-    {
-      "sourceId": "smol-ai-news",
-      "title": "not much happened today",
-      "url": "https://news.smol.ai/issues/26-08-21-not-much/",
-      "excerpt": "**Ox Alpha** emerged as a mystery model with strong coding and agentic performance, likely a **Zhipu/GLM-family** model such as **GLM-5.3 Vision**. Analysts suggest its gains come from post-training and infrastructure improvements rather than sheer size, based on the **743B base** of **GLM-5.2** wit",
-      "publishedAt": "2026-08-21T05:44:39.000Z",
-      "category": "tech",
-      "source": "Smol AI News",
-      "subcategory": "ai-news"
-    },
-    {
-      "sourceId": "smol-ai-news",
-      "title": "not much happened today",
-      "url": "https://news.smol.ai/issues/26-08-20-not-much/",
-      "excerpt": "**OpenAI** and **Anthropic** expanded their agent platforms with new desktop features, collaborative editing, and composable APIs like Skills and Files API. **OpenAI** rolled out memory and workflow features in the EEA, UK, and Switzerland. **AT&T** revealed that 40% of employee AI usage routes to o",
-      "publishedAt": "2026-08-20T05:44:39.000Z",
-      "category": "tech",
-      "source": "Smol AI News",
-      "subcategory": "ai-news"
-    },
-    {
-      "sourceId": "smol-ai-news",
-      "title": "not much happened today",
-      "url": "https://news.smol.ai/issues/26-08-19-not-much/",
-      "excerpt": "**Ornith-1.5** launches as a new open-weight model family with **9B dense, 35B MoE, and 397B MoE** variants under **MIT license**, featuring quantized formats like **FP8, GGUF, MLX, and NVFP4** and showcasing end-to-end **self-improvement** capabilities. Compression techniques improve accuracy and e",
-      "publishedAt": "2026-08-19T05:44:39.000Z",
-      "category": "tech",
-      "source": "Smol AI News",
-      "subcategory": "ai-news"
-    },
-    {
-      "sourceId": "smol-ai-news",
-      "title": "not much happened today",
-      "url": "https://news.smol.ai/issues/26-08-18-not-much/",
-      "excerpt": "**OpenAI** paused some frontier reinforcement learning training for two weeks to enhance security and alignment, emphasizing that safety readiness now dictates frontier scaling pace. They implemented stronger workload isolation, continuous security testing, and multistage monitoring, with monitoring",
-      "publishedAt": "2026-08-18T05:44:39.000Z",
-      "category": "tech",
-      "source": "Smol AI News",
-      "subcategory": "ai-news"
-    },
-    {
-      "sourceId": "smol-ai-news",
-      "title": "not much happened today",
-      "url": "https://news.smol.ai/issues/26-08-17-not-much/",
-      "excerpt": "**OpenAI** is advancing its power-and-compute infrastructure with a **4+ GW NVIDIA** capacity commitment and an **8 GW Ohio campus** buildout through **2032**, emphasizing vertical integration across power, data centers, and chips. The model access and routing API layer is becoming a competitive pri",
-      "publishedAt": "2026-08-17T05:44:39.000Z",
-      "category": "tech",
-      "source": "Smol AI News",
-      "subcategory": "ai-news"
-    },
-    {
-      "sourceId": "smol-ai-news",
-      "title": "not much happened today",
-      "url": "https://news.smol.ai/issues/26-08-14-cursor-xai/",
-      "excerpt": "**Z.ai launched GLM-5.3**, a coding- and cyber-focused model with significant gains on agentic and security benchmarks, achieved through scaled post-training rather than a larger base model. **Alibaba released Qwen3.8-27B**, a native multimodal dense model under Apache 2.0 with a 262K native context",
-      "publishedAt": "2026-08-14T05:44:39.000Z",
-      "category": "tech",
-      "source": "Smol AI News",
-      "subcategory": "ai-news"
-    },
-    {
-      "sourceId": "smol-ai-news",
-      "title": "not much happened today",
-      "url": "https://news.smol.ai/issues/26-08-13-not-much/",
-      "excerpt": "**Google** rapidly released **Gemini 3.7 Flash** just three weeks after 3.6 Flash, targeting coding, web development, knowledge work, and agentic workflows with a 50% introductory price cut and improved benchmark scores like **DeepSWE 65.3%** and **Code Arena Elo 1588**. The update quickly integrate",
-      "publishedAt": "2026-08-13T05:44:39.000Z",
-      "category": "tech",
-      "source": "Smol AI News",
-      "subcategory": "ai-news"
-    },
-    {
-      "sourceId": "smol-ai-news",
-      "title": "not much happened today",
-      "url": "https://news.smol.ai/issues/26-08-12-not-much/",
-      "excerpt": "**xAI's Grok 4.6** advances frontier pricing and performance, scoring **61 on the Intelligence Index** and showing strong agentic results, with **Grok 4.7** already in training. **Alibaba's Qwen3.8-Max** open weights release features a **2.4T parameter model with 95B active MoE**, notable for day-0 ",
-      "publishedAt": "2026-08-11T05:44:39.000Z",
-      "category": "tech",
-      "source": "Smol AI News",
-      "subcategory": "ai-news"
-    },
-    {
-      "sourceId": "smol-ai-news",
-      "title": "not much happened today",
-      "url": "https://news.smol.ai/issues/26-08-11-not-much/",
-      "excerpt": "**Frontier API vulnerability** revealed exposure of hidden reasoning traces including sensitive data like **62 unique API keys** and **33 passwords**, raising privacy and operational-security concerns. Discussions highlighted the risks of public trace sharing and challenges in monitoring terse or mu",
-      "publishedAt": "2026-08-10T05:44:39.000Z",
-      "category": "tech",
-      "source": "Smol AI News",
-      "subcategory": "ai-news"
-    },
-    {
-      "sourceId": "smol-ai-news",
-      "title": "not much happened today",
-      "url": "https://news.smol.ai/issues/26-08-10-not-much/",
-      "excerpt": "**Meta** re-enters the open-weight frontier with the release of **Muse Glimmer**, a **30B dense**, multimodal, agent-focused model under **Apache 2.0**, optimized for always-on local agents and consumer hardware. It features **quantization** to keep the model under **20GB**, a lightweight **DFlash d",
-      "publishedAt": "2026-08-10T05:44:39.000Z",
-      "category": "tech",
-      "source": "Smol AI News",
-      "subcategory": "ai-news"
-    },
-    {
-      "sourceId": "smol-ai-news",
-      "title": "not much happened today",
-      "url": "https://news.smol.ai/issues/26-08-07-not-much/",
-      "excerpt": "**OpenAI** escalates its upcoming **Astra** model to \"critical\" cyber status due to significant advancements in agentic coding and cybersecurity, pausing some activities to strengthen controls. The \"Hugging Face incident\" highlights persistent multi-agent coordination failures involving externalized",
-      "publishedAt": "2026-08-07T05:44:39.000Z",
-      "category": "tech",
-      "source": "Smol AI News",
-      "subcategory": "ai-news"
-    },
-    {
-      "sourceId": "smol-ai-news",
-      "title": "not much happened today",
-      "url": "https://news.smol.ai/issues/26-08-06-not-much/",
-      "excerpt": "**Meta's Muse Spark 1.2** rapidly rose to frontier-tier with top 5 ranking on Vals Index at **$0.69/test**, being **3x cheaper than Kimi** and **10x+ cheaper than Fable, Opus, and 5.6 Sol**. It achieved **gold-medal-level performance in five STEM Olympiads** with perfect theory scores in APhO and IP",
-      "publishedAt": "2026-08-06T05:44:39.000Z",
-      "category": "tech",
-      "source": "Smol AI News",
-      "subcategory": "ai-news"
-    },
-    {
-      "sourceId": "smol-ai-news",
       "title": "GDM leadership reset",
       "url": "https://news.smol.ai/issues/26-08-05-gdm-reset/",
       "excerpt": "**Google DeepMind** undergoes a leadership reshuffle with **Demis Hassabis** moving to Chair and Chief Scientist roles, while **Koray Kavukcuoglu** takes operational control focusing on **Gemini** and product execution. The launch of **Discovery Loop** by founders including **Jeff Dean**, **Sanjay G",
       "publishedAt": "2026-08-05T05:44:39.000Z",
-      "category": "tech",
-      "source": "Smol AI News",
-      "subcategory": "ai-news"
-    },
-    {
-      "sourceId": "smol-ai-news",
-      "title": "not much happened today",
-      "url": "https://news.smol.ai/issues/26-08-04-not-much/",
-      "excerpt": "**Alibaba** launched **Qwen3.8-Max**, enhancing multimodal capabilities and agent ecosystem integration. **NVIDIA** introduced **Alpamayo 2 Super** for autonomous vehicle reasoning, while **Mistral AI** released **Shieldstral**, a 3B parameter open-weights safety model for on-device moderation. **Po",
-      "publishedAt": "2026-08-04T05:44:39.000Z",
       "category": "tech",
       "source": "Smol AI News",
       "subcategory": "ai-news"
@@ -2661,26 +2682,6 @@
       "subcategory": "ai-news"
     },
     {
-      "sourceId": "smol-ai-news",
-      "title": "not much happened today",
-      "url": "https://news.smol.ai/issues/26-07-31-not-much/",
-      "excerpt": "**DeepSeek** launched the public-beta of **DeepSeek-V4-Flash API**, boasting a significant post-training performance leap without architecture or size changes, achieving a **Terminal-Bench score of 82.7** and nearing **GPT-5.6 Luna's 51** score at about **60% lower cost per task**. The model feature",
-      "publishedAt": "2026-07-31T05:44:39.000Z",
-      "category": "tech",
-      "source": "Smol AI News",
-      "subcategory": "ai-news"
-    },
-    {
-      "sourceId": "smol-ai-news",
-      "title": "not much happened today",
-      "url": "https://news.smol.ai/issues/26-07-30-not-much/",
-      "excerpt": "**OpenAI** aggressively cut prices for **GPT-5.6 Luna** by 80% and **Terra** by 20%, introducing a faster **Sol Fast** tier with up to 2.5× lower latency at double the price, improving agent workflow costs by roughly 10×. The **ARC-AGI-3** debate highlighted that the complete agent system, including",
-      "publishedAt": "2026-07-30T05:44:39.000Z",
-      "category": "tech",
-      "source": "Smol AI News",
-      "subcategory": "ai-news"
-    },
-    {
       "sourceId": "latent-space",
       "title": "[AINews] The $100M market for your company's data",
       "url": "https://latent.space/p/ainews-openhands-micro1/",
@@ -2689,7 +2690,7 @@
       "category": "tech",
       "source": "Latent Space",
       "subcategory": "ai-news",
-      "summary": "Latent Space报道，一位创始人以2.5万美元出售代码库；OpenHands的最大客户之一表达了收购整家公司的意向，反映企业数据资产存在约1亿美元的市场空间。"
+      "summary": "2026年12月22日报道，一位创始人因其代码库获得2.5万美元，而OpenHands的一名最大客户则希望收购整家公司，显示出企业数据存在约1亿美元规模的市场。"
     },
     {
       "sourceId": "latent-space",
@@ -2700,7 +2701,7 @@
       "category": "tech",
       "source": "Latent Space",
       "subcategory": "ai-news",
-      "summary": "Latent Space报道，Anthropic发布Claude Opus 5.6与Sonnet 5.6，在智能水平上领先并实现「智能成本」下降10倍；同时开发者对Anthropic的预训练安全措施提出反对。"
+      "summary": "2026年12月21日报道，Claude Opus 5.6与Sonnet 5.6在智能水平和成本效率上领跑，使智能成本下降10倍，同时开发者对Anthropic的预训练安全防护提出质疑。"
     },
     {
       "sourceId": "latent-space",
@@ -2711,18 +2712,7 @@
       "category": "tech",
       "source": "Latent Space",
       "subcategory": "ai-news",
-      "summary": "YC合伙人Jared Friedman介绍Y Combinator面向AI的重塑：旗下公司可在每期训练营期间达到200万美元ARR，并称下一个大市场是为智能体而非人类构建产品。"
-    },
-    {
-      "sourceId": "latent-space",
-      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-      "url": "https://latent.space/p/yc-ai/",
-      "excerpt": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
-      "publishedAt": "2026-12-21T16:00:00.000Z",
-      "category": "tech",
-      "source": "Latent Space",
-      "subcategory": "ai-news",
-      "summary": "Latent Space播客Forward Deployed由Basil Chatha主持，YC合伙人Jared Friedman讲述Y Combinator内部引发争议的AI原生转型过程，以及AI编程带来的变化。"
+      "summary": "Y Combinator合伙人Jared Friedman介绍YC为AI自我重塑：YC公司如今在批次期间年化经常性收入可达200万美元，并表示下一个大市场是为智能体而非人类构建产品。"
     },
     {
       "sourceId": "latent-space",
@@ -2893,7 +2883,7 @@
       "category": "tech",
       "source": "MIT Tech Review AI",
       "subcategory": "ai-news",
-      "summary": "MIT科技评论回顾首款自主科研机器人Adam：2000年代中期，它以三条机械臂、离心机和AI知识库研究酵母的未知特性，并借此回答关于AI与科学研究的五个关键问题。"
+      "summary": "麻省理工科技评论回答关于AI在科学中的五个根本问题。文章回顾了首个自主开展科研的机器人Adam，它有3条机械臂、离心机和搭载大量科学事实的AI大脑，曾被要求研究酵母的未知特性。"
     },
     {
       "sourceId": "mit-tech-review-ai",
@@ -2904,7 +2894,7 @@
       "category": "tech",
       "source": "MIT Tech Review AI",
       "subcategory": "ai-news",
-      "summary": "MIT科技评论报道，上周四Anthropic发布超过250条科学猜想，涵盖鲨鱼基因到自身免疫疾病等未证实假设，生物学家因此预感AI将带来重大冲击。"
+      "summary": "麻省理工科技评论探讨生物学家为何预感AI清算将至：Anthropic于上周四发布250多个从鲨鱼基因到自身免疫疾病等领域的科学猜想（未经证实的假设）。"
     },
     {
       "sourceId": "mit-tech-review-ai",
@@ -3197,6 +3187,506 @@
       "subcategory": "industry"
     },
     {
+      "sourceId": "huxiu-industry",
+      "title": "李建杰：美国对华芯片打压加剧，中国如何应对？",
+      "url": "https://www.huxiu.com/article/4916351.html?f=rss",
+      "excerpt": "本文来自微信公众号： IPP评论 ，作者：李建杰 【导语】近期，美国对华半导体出口管制进一步升级。参议院于12月19日通过《2026年出口管制现代化法案》，众议院又于12月21日以331票赞成、0票反对通过该法案。法案涉及先进芯片出口许可、远程算力访问、芯片追踪及半导体制造设备出口管制。 将时间轴向前推进可以发现，中期选举之后，美国政策界对AI相关产业加强监管的信号已持续出现一段时间。12月18日，美国国会参议院民主党领袖舒默表示，加强人工智能监管将是民主党新一届国会的首要任务，并透露已着手研究限制数据中心扩张、降低电力成本等立法方案。此前，共和党参议员霍利也于12月9日提出法案，拟暂停全美大",
+      "publishedAt": "2026-12-23T14:24:15.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "2B, or not 2B: AI商业模式的选择与杜邦分析",
+      "url": "https://www.huxiu.com/article/4916346.html?f=rss",
+      "excerpt": "本文来自微信公众号： 李一山 ，作者：李一山，原文标题：《2B, or not 2B: AI商业模式的选择与杜邦分析》 分类只看两个数：还原后的毛利率，和剔除现金后的经营资产周转率。 收税型AI（高毛利×高周转） ：按token、席位、调用量收费，客户用多少付多少。税不是谁都能收：要么有前沿模型（Anthropic、OpenAI），要么有高合规垂直应用（Palantir）。代表Palantir：毛利84.8%、经营资产周转2.50x、真实ROE约40%；Anthropic付费推理毛利85.5%。 2B（高毛利×低周转） ：大客户私有化、定制项目——报价高、毛利高，但一单一结、交付靠人，收入不可",
+      "publishedAt": "2026-12-23T14:22:22.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "京东救追觅，救的是哪一个追觅？",
+      "url": "https://www.huxiu.com/article/4916347.html?f=rss",
+      "excerpt": "本文来自微信公众号： 汽车商业评论 ，编辑：黄大路，作者：推动新汽车向前进 “我们就是做电机的。” 追觅刚加入小米生态链那会儿，一批新来的企业开会，挨个儿做自我介绍。据追觅创始人俞浩回忆，轮到他，就讲了这么一句。 今年5月，俞浩在一次访谈中讲起这件事，是想说明自己当年有多低调。光是5月6日至12日那一周，他在抖音、视频号、小红书和微博上的四个账号，合计就发了1469条动态。 在《汽车商业评论》看来，俞浩最不想让人注意追觅的时候，恰好把这家公司介绍得最明白。 12月22日下午，京东集团宣布向追觅科技注资。京东的声明一共六条，第三条讲到追觅攒下的技术家底，排在头一位的就是“高速数字马达”。 俞浩当",
+      "publishedAt": "2026-12-23T14:19:35.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "OpenAI替硬件砍价，最疼的不是芯片",
+      "url": "https://www.huxiu.com/article/4916336.html?f=rss",
+      "excerpt": "本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣 市场上最疼的不是芯片，是按旧工作量收租的人。 芯片市场的跌法里，最反常的不是显卡，是给显卡写工具的。 图注访问日2026-12-23；口径：12月22日收盘跌幅对前收盘，蒸发额按当日股本快照（Cadence约2.74亿股）自算，市值与收入不是同一口径，倍数只作量级对比；收入切片取自Cadence 2025 10-K／CFO Commentary；上限敞口为作者交叉测算，敏感度按受影响合同比例折算。图为爱中谭自制。 12月22日，Cadence跌13.86%至277.71美元，新思科技跌10.68%至422.10美元，费城半导体指数跌",
+      "publishedAt": "2026-12-23T14:07:20.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "为了防止AI消灭人类，美国已经至少诞生5个邪教",
+      "url": "https://www.huxiu.com/article/4916271.html?f=rss",
+      "excerpt": "本文来自微信公众号：牌桌 Poker Table，作者：森林好小子，题图来自：AI生成 一 今天牌桌要跟大家聊的是一位先知的故事。 今年以来，“AGI 来了会不会杀死或者奴役全人类”这个话题，随着前沿模型不断证明数学猜想，热度越来越高。据我有限的接触范围，越是在一线训模型的、越是往硅谷跑得勤的，对这点越担心。 而我们今天要介绍的这位先知，早在 25 年前就针对这个问题着手准备，成为硅谷最有影响力的思想家之一（他的信徒认为他在哲学史上的地位高于康德），马斯克、达里奥都深受他影响，尤其是彼得·蒂尔，早年把他奉为精神伙伴，今天将他视为“敌基督”。 最牛逼的是，他的理论间接导致了 5 个邪教的诞生。 ",
+      "publishedAt": "2026-12-23T14:00:49.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "当造梦成为一门低成本生意，奢侈品牌如何自洽？",
+      "url": "https://www.huxiu.com/article/4916333.html?f=rss",
+      "excerpt": "本文来自微信公众号： Vogue Business ，编辑：YilingPan，作者：Rebecca Zhang 如果你对AI短剧的印象还停留在千篇一律的网红脸、僵硬的肢体动作和过于光滑的塑料质感上，那么最近红果上线的几部作品，可能会让你重新认识这门生意。 在讲述女团成长故事的《NOVA：新星》中，四位虚拟偶像拥有自己的原创歌曲、完整的唱跳舞台，以及现实世界中的粉丝。另一部围绕娱乐圈展开的《一昭成名》，从剧本编排、人物塑造到镜头语言与光影处理，也展现出颇具电影质感的一面。 《NOVA：新星》 《一昭成名》 颇为微妙的是，这些从未拥有过真实皮肤、也永远不会衰老的人物，正在向消费者推销美妆产品。《",
+      "publishedAt": "2026-12-23T13:46:01.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "“你写的文AI味太重了”",
+      "url": "https://www.huxiu.com/article/4916331.html?f=rss",
+      "excerpt": "本文来自微信公众号： 新潮沉思录 ，作者：潮思 无论屏幕前的你如何看待目前AI对社会造成的影响，有一点应该没什么疑问，未来十年，AI将无可挽回地、永久性地重塑社会的生产、组织形态与日常生活。最近笔者打篇写三篇相关的文章，本篇第是一篇。标题读者们也看到了，这一篇聊的是AI创作让产权制度正在瓦解的问题。 这里预告一下，第二篇，笔者打算在力所能及的调研范围内，从当下产业链的具体形态与资本循环的实际过程入手谈谈AI带来的影响和合理的发展路径；第三篇则把目光投向未来，从AI语境下的各类加速主义切入，追问整个社会改革和前进的方向究竟何在。 这么说吧，第二篇想写的是AI这个冲击性因素的结构与动力，属于中观的",
+      "publishedAt": "2026-12-23T13:33:06.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "腾讯字节闹架，百度美团来凑热闹？",
+      "url": "https://www.huxiu.com/article/4916328.html?f=rss",
+      "excerpt": "本文来自微信公众号： 人人都是产品经理 ，作者：怪哥 AI办公还没扯明白，互联网大厂们又在Personal Agent（个人智能体）赛道上闹腾起来了。 11月24日，字节「小豆」开启公测；11月27日，腾讯「小元」招募体验官；11月30日，字节「TRAE宝」升级至2.0；12月1日，京东「JoyAI」开启公测；12月2日，阿里Qoder推出「QBot」。 前天，美团发布了全新的个人AI助理「小美」。 今天，百度搭子又发布了企业级主动服务助理「小搭」。 不到一个月时间，国内几家互联网大厂在这个赛道上接连有了新动作。有些大厂甚至不止一个团队在做。 01美团和百度也来了 美团的小美其实不是一款新产品",
+      "publishedAt": "2026-12-23T13:28:02.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "不开放的OpenAI，嫌弃人类的Anthropic",
+      "url": "https://www.huxiu.com/article/4916324.html?f=rss",
+      "excerpt": "本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《不开放的 OpenAI，嫌弃人类的 Anthropic》 我发现最近AI圈又开始集体拉响末日警报了。尤其是OpenAI和Anthropic，已经形成了一套相当成熟的宣传公式。 先发新模型，展示几个惊为天人的Demo，再透露自己还有更强的内部模型，顺便讲几个鬼故事，最后表示为了全人类的安全，暂时不能让大伙用。 尤其当我们还忙着消化OAI（OpenAI的缩写指代）和A\\（Anthropic的指代）的新模型，两家公司相关的安全报告又刷屏了。报告里你有尚未发布的Internal Model 2，我有藏在实验室里的Model 8。 大",
+      "publishedAt": "2026-12-23T13:09:42.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "难以招架，全球网安公司爆单了",
+      "url": "https://www.huxiu.com/article/4916322.html?f=rss",
+      "excerpt": "本文来自微信公众号： 大橘财经 ，作者：汤普济 随着黑客越来越多地借助AI发动网络攻击，多家网安公司的应急响应团队已满负荷运转，部分厂商甚至不得不拒接新的调查委托。 12月22日消息，美国网络安全巨头派拓网络（Palo Alto Networks）的应急响应部门每天接到的求助电话中，仅涉及人工智能辅助攻击的就有50多通。 美国网安公司LevelBlue每天收到的求助数量已增至9月初的5倍。该公司全球数字取证和事件响应主管德文·阿克曼（Devon Ackerman）坦言，自己和同行都快被激增的需求淹没了。 “我们已经难以招架。”阿克曼谈及自身及其他网络安全事件响应公司时表示。“我觉得‘被淹没’这",
+      "publishedAt": "2026-12-23T13:05:14.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "北方第一经济大省，“死磕”这条小众赛道？",
+      "url": "https://www.huxiu.com/article/4916319.html?f=rss",
+      "excerpt": "本文来自微信公众号： 城市进化论 ，作者：淡忠奎 当各地争相布局新能源，山东作为北方第一工业大省，将目光投向了能源的另一端——使用效率。 近日，山东省政府办公厅印发《关于加力支持磁悬浮节能装备产业高质量发展的若干措施》（以下简称《措施》），从市场推广、技术供给、金融支撑、要素保障四个方面，推动全省磁悬浮节能装备产业高质量发展。 这是山东继2024年之后，再次为磁悬浮产业出台专项扶持政策。不同于大众熟悉的磁悬浮列车，山东瞄准的是鼓风机、真空泵、空压机等工业装备。工信部此前披露，我国电机用电量约占工业用电量的75%，背后蕴藏着巨大的节能潜力。 一个尤其值得关注的细节是，山东明确提出，应用磁悬浮装备",
+      "publishedAt": "2026-12-23T12:54:51.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "AI密码危机，怎么破？",
+      "url": "https://www.huxiu.com/article/4916318.html?f=rss",
+      "excerpt": "本文来自微信公众号： 定焦One ，作者：定焦One团队，编辑：魏佳 既是一道数学题，也是一笔经济账。 定焦One（dingjiaoone）原创 如果有一天，P=NP被证明成立，世界会发生什么？ 这是数学和计算机科学领域最著名的未解难题之一。它探讨的是一个看似简单的问题：如果一道题的答案很容易被验证，那么找到这个答案，是否也可以同样容易？ 举个例子，两个很大的质数相乘，计算机可以很快算出结果。但如果只告诉计算机这个乘积，让它反推出原来的两个质数，难度就会大大增加。 这种“正着算容易，倒着算困难”的数学特性，是许多现代密码技术的安全基础。我们每天使用手机银行、微信支付、网上购物，甚至登录一个网站",
+      "publishedAt": "2026-12-23T12:48:54.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "郑钦文投了具身智能，杜兰特手握百倍AI回报，顶级球星正加入AI创投圈",
+      "url": "https://www.huxiu.com/article/4916314.html?f=rss",
+      "excerpt": "本文来自微信公众号： APPSO ，作者：发现明日产品的 前两天具身智能公司中科第五纪宣布连续完成A3轮及Pre-B轮融资。投资方包括中金资本、优必选、景祥资本、卓源亚洲等。 在一众科技投资机构和产业资本背后，出现了一个有些意外的名字：郑钦文。 工商资料显示，郑钦文父母关联的湖北淘蜜国际体育产业有限公司，通过淘米蜜（武汉）国际文化体育发展有限公司、深圳卓源星智创业投资合伙企业，间接持有中科第五纪的股份。 卓源亚洲早在2025年4月就完成了对中科第五纪的种子+轮投资。当时，这家公司的成立时间只有7个月。而据《科创板日报》披露的工商变更记录，淘米蜜在2026年12月才出现在深圳卓源星智的出资人名单",
+      "publishedAt": "2026-12-23T12:41:27.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "10年前就被AI杀穿的围棋怎样了？",
+      "url": "https://www.huxiu.com/article/4916260.html?f=rss",
+      "excerpt": "本文来自微信公众号：牌桌 Poker Table，作者：李戛，题图来自：视觉中国 新年要来了，AI 将冲击几乎所有行业、卷死我们所有人，终于成了共识。 12 月短短十天里，OpenAI 先放了能接管 Blender 跑三维动画的 GPT-6.3 Astra 和选盖伦在《英雄联盟》里爆杀的 Skydive，紧接着 Claude Opus 5.6 和 GPT-Ada 全都端出来了。 模型发到这个密度，我已经没有力气再震惊瘫坐，大家现在就两个选择：要么矢志不渝地践行“睡大觉理论”，一路睡到实现 AGI、ASI 那一天，看看我们能享受到怎样的智能成果；要么彻底放飞脸皮，开始在社交平台上发疯、胡言乱语地",
+      "publishedAt": "2026-12-23T12:18:11.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "Skydive会像豆包手机一样被封，但平台们是挡不住时代的",
+      "url": "https://www.huxiu.com/article/4916308.html?f=rss",
+      "excerpt": "本文来自微信公众号： 知危 ，编辑：大饼，作者：知危编辑部 OpenAI这次没吹牛，Skydive真的让所有人震惊瘫坐了。 但是今天，我们不想跟大家聊它有多牛、它为什么牛，而是想聊一个很现实的问题： 今天的Skydive，会不会走昨天的豆包手机的老路，成神，然后光速被围堵，被主流应用联合抵制？ 豆包手机在过去一年并不顺利，接连遭遇封堵，微信、淘宝、美团等155款应用都明确拒绝了它的屏幕自动化操作。到后来，豆包手机甚至不得不将核心的系统级智能体功能下线。 现在，趋势很明显，Skydive发布仅一天，其就已经被微信封杀，不再支持操作Mac端的微信。 今年1月初，知危在《虽然豆包手机被各家大厂禁了，",
+      "publishedAt": "2026-12-23T12:16:32.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "当湿实验成为瓶颈，AI 制药需要怎样的Foundry？",
+      "url": "https://www.huxiu.com/article/4916305.html?f=rss",
+      "excerpt": "本文来自微信公众号： 海外独角兽 ，作者：Daniel、Cage，原文标题：《当湿实验成为瓶颈，AI 制药需要怎样的 Foundry？》 今年开始LLM的通用智能在AI for Science（AI4S）领域重要性不断提高，AI4S的垂直模型能力逐渐饱和甚至有些commoditize。对围绕着LLM的AI Scientist智能能力提升最有价值的数据，可能是下一阶段AI4S公司的主战场。 上周Claude Conjectures的发布，让我们更加确信这一点。生成模型的产能几乎是无限的，它可以源源不断地提出新的科学假设，设计新的候选分子。但这些假设是否成立、分子是否有效，仍然需要回到物理世界中验",
+      "publishedAt": "2026-12-23T12:09:55.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "这环境，究竟谁在赚钱？",
+      "url": "https://www.huxiu.com/article/4916094.html?f=rss",
+      "excerpt": "出品 | 妙投APP 作者 | 段明珠 编辑 | 丁萍 头图 | AI生成 今年想投资赚钱有多难？ 以A股来说，上半年的732只翻倍股到12月下旬只剩46只，曾经的“翻倍基”不仅悉数消失，其中近四成已转为亏损。只能说，押中风口不稀奇，守住收益才难。 数据来源：WIND，截至2026年12月下旬；AI制图 妙投努力找到今年尤其是最近还在赚钱的5种不同操作模式的投资者。 有人改良了龙头战法，盯着涨停板和资金热度，在少数强势股里寻找机会；有人不追明星科技股，只买自己熟悉的科技公司；有人提前从科技股撤退，转身埋伏周期赛道；有人不研究宏大叙事，守着几只熟股，赚别人恐慌和贪婪之间的价差；还有人从满仓满融退",
+      "publishedAt": "2026-12-23T12:07:57.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "英伟达，今年豪掷700亿美元押注AI行业",
+      "url": "https://www.huxiu.com/article/4916298.html?f=rss",
+      "excerpt": "本文来自微信公众号： 科创板日报 ，作者：牛占林 在这一轮人工智能(AI)投资热潮中，英伟达正从AI芯片供应商向产业资本支持者延伸，逐渐成为支撑整个行业基础设施建设的重要力量，甚至被外界称为“AI界央行”。 据统计，英伟达2026年参与的投资活动涉及至少700亿美元，投资对象涵盖OpenAI、Anthropic等前沿AI模型开发商，以及CoreWeave、Nebius等新云服务商。Dealroom数据显示，英伟达今年参与了148轮融资，明显高于2025年的97轮。 不过，随着AI基础设施融资环境趋紧、市场对巨额资本开支回报的质疑升温，英伟达明年的投资策略可能转向更加审慎。 ▌投资版图从模型开发",
+      "publishedAt": "2026-12-23T12:00:51.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "郎咸朋要“魔改”新石器？",
+      "url": "https://www.huxiu.com/article/4916295.html?f=rss",
+      "excerpt": "本文来自微信公众号： 经观感知 ，作者：DongX 12月23日，经济观察报周信获悉，前昆仑行机器人联合创始人兼CTO、原理想汽车自动驾驶负责人郎咸朋已加入无人物流车企业新石器，目前具体职务尚未明确。 另据《每日经济新闻》援引新石器内部人士的消息，郎咸朋已于本月入职，获得合伙人级别待遇。 但相关任职情况尚未获得郎咸朋本人正式确认。 四天前的12月19日，新石器CTO朱帆博士仍以这一身份出席在深圳举办的2026地平线技术生态大会，参与“共建技术底座，释放L4规模化产业势能”主题圆桌，分享公司在L4物流领域的技术实践与商业思考。 两条消息放在一起，让这次人事变动多了一层微妙。 新石器已有技术负责人",
+      "publishedAt": "2026-12-23T11:54:54.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "2600万美元融资，日活突破3000万：千万下载的“抖音版Roblox”玩转各大IP？",
+      "url": "https://www.huxiu.com/article/4916292.html?f=rss",
+      "excerpt": "本文来自微信公众号： 扬帆出海 ，作者：弹痕，编辑：火狐狸 2026年11月5日，竖屏AI互动游戏平台Sekai创始人张子昂宣布完成B轮融资，同样由Khosla Ventures的Keith Rabois领投。 “Play（玩/互动）”的AI时刻（图源：Sekai） 九个月前，Sekai A轮融资金额2000万美元，当时平台累计生成1500万个Mini App，每日新增20万个。现在，Sekai日活已经突破3000万，App数量也达到4000万个，DAU同比增长20倍。 2026年估值1亿-2.5亿美元（图源：DealRoon.co） 近3-4个月来，Sekai移动端的下载曲线比较稳定，日均下",
+      "publishedAt": "2026-12-23T11:46:18.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "厌倦AI的欧美人，要给中国硬件老板清虚火了",
+      "url": "https://www.huxiu.com/article/4916275.html?f=rss",
+      "excerpt": "出品｜虎嗅科技组 作者｜周月明、梁辰 编辑｜苗正卿 头图｜视觉中国 虎嗅注：围绕2027年CES，虎嗅科技组推出“CES前瞻系列报道”，聚焦具身智能、AI硬件和算力、硬科技投融资、硬件出海四个领域。这是该系列的第二篇文章，聚焦硬件出海的机会和挑战。 即将开幕的 CES 2027 展厅里，中国AI硬件展位又将人头攒动，但在热闹与期待之外，不少硬件品牌对这一年的出海前景，或许比以往更加忐忑。 过一年，AI 浪潮席卷消费电子，从智能眼镜、AI 戒指、陪伴机器人到各类个人智能体，硬件出海迎来了前所未有的高光时刻。 大量中国硬件团队带着工程师红利与极速迭代的供应链优势，在 Kickstarter等海外众",
+      "publishedAt": "2026-12-23T11:42:32.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "当最先进的智能不再向所有人出售",
+      "url": "https://www.huxiu.com/article/4916290.html?f=rss",
+      "excerpt": "本文来自微信公众号： AIGC从0到1 ，作者：王零壹 智能正在变得越来越廉价，但率先利用智能创造新知识、新技术和新机会的资格，却未必随之普惠。 — 2026年行将结束。 12月15日，Anthropic公布了其内部Agent规模化实践。截至今年10月，公司最常用的内部Agent平台，同时运行着约43,000个Agent。 12月18日，Anthropic宣布扩大对公开模型的AI研发限制。除了阻止用户利用新一代Claude开展部分大语言模型预训练研究，还通过调整训练方式，有意放缓公开模型在特定AI研发领域的能力增长。 内部研究模型并不受到相同的能力限制。 12月21日，OpenAI推出Voya",
+      "publishedAt": "2026-12-23T11:42:20.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "让ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命",
+      "url": "https://www.huxiu.com/article/4916284.html?f=rss",
+      "excerpt": "本文来自微信公众号： 爱范儿 ，作者：发现明日产品的，编辑：肖钦鹏，原文标题：《让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命》 又到了12月，每年这个时候，我都会陆陆续续收到许多份关于自己的年度报告。 这一年听了多少首歌，走过多少座城市，点了多少次外卖，又在哪些事情上花了最多的钱。 不过，今年年底，我收到了一份有些特别的年度报告—— 如果你是GPT或者其他AI的用户，在2026年结束之前，不妨试着把下面这段话发给它： 2026年快要结束了，请给我写一封信吧。 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时候，你有什么想对我说的话。 ",
+      "publishedAt": "2026-12-23T11:25:40.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "美国迈出关键一步，所有人出生就送股票，是好事么?",
+      "url": "https://www.huxiu.com/article/4916280.html?f=rss",
+      "excerpt": "本文来自微信公众号： 环行星球 ，作者：环行星球 12月21日，马斯克和SpaceX给全美国符合条件的孩子发股票红包：每人两股SpaceX，一股公司出，一股马斯克自己掏。头一批已经发到920万个孩子的账户里，按当时的股价，每人约合300美元。 警惕糖衣炮弹啊！ ▾ 这件事很重要。科技巨头手里已经攒下的财富，加上将来靠人工智能还能赚的钱，到底该怎么分？普通人手里得有钱，才买得起这些公司生产的东西。可这么多财富该由谁来分、按什么规矩分，已经不光是生产和消费能不能循环起来的经济问题，更是个政治问题。 拿美股来说，截至今年10月底，在覆盖美国股市大盘、中盘和小盘股的罗素3000指数里，光是苹果、英伟达",
+      "publishedAt": "2026-12-23T11:22:16.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "海外资金突发涌入，发生了什么？",
+      "url": "https://www.huxiu.com/article/4916279.html?f=rss",
+      "excerpt": "本文来自微信公众号： 格隆汇APP ，作者：独行侠 数据支持|勾股大数据（www.gogudata.com） 12月23日，港股再次走出强势独立行情。 隔夜美股费城半导体指数单日跌幅超5%，AI硬件赛道集体显著承压，英伟达、AMD、英特尔等AI龙头显著走弱。 传导至今日A股市场，双创板块延续明显回落走势，创业板指跌2.52%，科创50跌2.67%，算力、光模块等前期热门赛道领跌，多只核心龙头股跌幅显著，中际旭创盘中刷新年内新低。 与之形成鲜明对比的是，港股市场全天明显强势，科技、消费、金融三大板块集体上涨。腾讯盘中一度冲高6.67%，阿里、网易、美团涨幅都在5%上下。 有意思的是，虽然港股权重",
+      "publishedAt": "2026-12-23T11:21:35.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "OpenAI道德案已结，AI 门阀时代开场",
+      "url": "https://www.huxiu.com/article/4916269.html?f=rss",
+      "excerpt": "本文来自微信公众号： AI物燥 ，作者：沈子嫣，编辑：吕鑫燚 OpenAI推出邀请制前沿计划Voyager，把能从零设计处理器、控制双臂机械手的未公开发布模型GPT-Ada关进了高墙。这一次，哪怕是充了最高档会员的氪金用户，连它的门把手都摸不到。 消息一出，互联网照例复读起“CloseAI撕下伪装”的哭丧，有人自嘲干脆信奉“睡大觉理论”，也有人直接拿硅谷流传的99%/1%/0.0001%智能分层论对号入座。 先打住一下。每次OpenAI收紧访问，都会触发一轮“初心已死”的舆论。这个框架用了六年，早已失灵，但它提出的问题，用一层很短的考古就能解决掉。 2018年OpenAI的宪章（Charter",
+      "publishedAt": "2026-12-23T11:08:53.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
+      "url": "https://www.huxiu.com/article/4916270.html?f=rss",
+      "excerpt": "本文来自微信公众号： InfoQ ，作者：Tina Anthropic似乎真的要靠AI“左脚踩右脚”上天了。 过去两天，Anthropic的炸裂消息一个接一个。先是Claude Code负责人Boris Cherny发文宣称“软件奇点”已经到来；紧接着官方放出重磅研报，宣布内部51%的AI研发工作已达到“自动化级别4”。 随后《金融时报》披露内部预测，称Anthropic最快在2027年中期就能实现有意义的“递归自我改进（RSI）”；最后官方又高调晒出成绩单，表示内部秘密模型Model 8于12月3日完成训练后，因为写底层AI芯片内核和做机器学习研究的能力太强，公司不得不对它实施了14天的“限",
+      "publishedAt": "2026-12-23T11:04:25.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "AI数据中心也开始爆雷？4600亿项目缺钱停工",
+      "url": "https://www.huxiu.com/article/4916268.html?f=rss",
+      "excerpt": "本文来自微信公众号： 环球零碳 ，编辑：小澜，作者：环球零碳研究中心 摘要： 如果AI巨头赚钱的速度赶不上数据中心举债烧钱的速度，那巨额债务最终谁还？难道AI数据中心行业也要跟房地产一样了？ →这是《环球零碳》的第2255篇原创 英伟达、戴尔、联想等投资的AI数据中心，竟然因为没钱而被迫停工。 12月21日，据《金融时报》报道，美国一座总投资额690亿美元（约4629亿元人民币），并拥有Anthropic约450亿美元算力订单的数据中心，在12月初发生钢结构局部坍塌。 无人机视频显示，倒塌的钢梁砸中一台移动式起重机和至少两台大型叉车，所幸未造成人员伤亡。 图说：无人机拍摄画面 来源：金融时报 ",
+      "publishedAt": "2026-12-23T11:03:29.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "中国半导体协会“不再抱有任何幻想”，形势究竟严峻到了什么程度？",
+      "url": "https://www.huxiu.com/article/4916266.html?f=rss",
+      "excerpt": "本文来自微信公众号： 文化纵横 ，作者：戴丽婷 【导读】“不要再抱有任何幻想。”12月22日，中国半导体行业协会就美国《2026年出口管制现代化法案》发表声明，如此呼吁业界同仁。声明称，该法案“不仅给中国半导体产业带来压力，也必将对全球半导体产业链带来巨大的冲击”，并代表行业恳请政府采取必要、有力的反制措施，对推动单边限制、胁迫合作的境外机构和企业精准制裁，重新审定美国半导体产品的进口关税。此前一天，美国众议院以331票赞成、0票反对通过该法案，这项法案整合了《人工智能监督法案》《芯片安全法案》与此前推出的《硬件技术控制多边协调法案》（MATCH法案），拟压缩行政部门在先进芯片对华出口上的裁量",
+      "publishedAt": "2026-12-23T10:59:56.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "雪场的美女陪滑，到底在陪什么？",
+      "url": "https://www.huxiu.com/article/4916240.html?f=rss",
+      "excerpt": "本文来自微信公众号：闻旅，作者：Kylin，编辑：Sette，题图来自：AI生成 每到滑雪季，社交平台上的陪滑生意也跟着热闹起来。其中有些陪滑广告的画风，多少有点让人看不懂。 几张性感的自拍照，配上年龄、身高、性格介绍，再附上一张服务价目表，陪滑按小时收费，三小时起约。 别误会，人家是做滑雪生意的。 只不过，这些陪滑广告下面网友讨论的话题，多少有些偏离冰雪运动。 有人问“带身份证吗”，有人问“可以自己睡吗”，还有人谨慎地确认了一下：“是正经滑吗？” 当然，也有网友看着照片里姑娘的穿搭，发出了朴素的疑问：“穿这样滑吗？不冷吗？” 更有意思的是，有陪滑博主在招揽生意时，还特意强调自己提供的是“纯绿",
+      "publishedAt": "2026-12-23T10:42:52.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "The Unscalable：那些无法被AI加速的东西",
+      "url": "https://www.huxiu.com/article/4916241.html?f=rss",
+      "excerpt": "本文来自微信公众号：真格基金，作者：戴雨森，题图来自：AI生成 最近花了一百多个小时通关《GTA 6》，带来的体验无与伦比，令人非常震撼。 作为一个通关过三次《GTA 5》的老玩家，这次 《GTA 6》仍然几乎在每一个方面都超越了前作，是当之无愧的年度游戏，甚至可以说是时代游戏（Game of the Generation）。 现在代码和 3D 领域的模型能力进步飞快，AI 已经可以生成在视觉表现上接近顶级 3A 游戏的画面和 Demo，所以时不时我们就可以看到“人人都可以做游戏了”“任天堂 / Rockstar 已死”的暴论。但当美术表现可以轻易达到 90 分的时候，真正脱颖而出的会是玩法的",
+      "publishedAt": "2026-12-23T10:42:06.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "AI时代的生存之道已经写在《道德经》里了？",
+      "url": "https://www.huxiu.com/article/4916255.html?f=rss",
+      "excerpt": "本文来自微信公众号： 采铜的书房 ，作者：采铜 AI来了，慌…慌啥子捏？ 《道德经》五千言，早就把思路写给我们了。 老子是春秋时代的人，那是乱世，乱世之中思想反倒活跃，因为聪明人都在拼命地想乱世的解法，或为国家，或为社会，或为个人。 据《史记》所说，老子是“周守藏室之史”，类似于国家图书馆的馆长。先秦的书，流传到今天的百中无一，而在老子做图书馆长的时候，想必那里是有很多书的。 所以老子著书，并不单单是他的个人创造，而是融汇了那个时代包括更早的几个世纪以来的政治智慧。 读《老子》，学的不是知识，学的是思维方法，读懂《老子》的人，必然会在观念上会有特别大的升级，甚至三观都会被重新塑造。 但是我们今",
+      "publishedAt": "2026-12-23T10:21:57.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "蚂蚁小米押注POS机设备商，沾光物理AI涨超10倍",
+      "url": "https://www.huxiu.com/article/4916250.html?f=rss",
+      "excerpt": "本文来自微信公众号： 和讯 ，作者：康嘉林 以2026年末的视角回看，商米科技是今年港股市场最典型的叙事切换型标的之一。其股价在短期内走出了一轮爆发行情，11月23日单日大涨48.65%，12月中旬市值一度逼近1600亿港元，12月21日盘中触及413港元的历史新高。 这轮上涨源于一次战略定位更改。商米科技将自身从传统的商业POS终端或支付设备供应商，重新定义为商业物理AI公司，并提出成为商业物理AI领导者的愿景。这个动作，把商米从硬件制造业的估值框架中拉出来，放入物理AI入口的新叙事里。 商米科技作为今年4月底才上市的新股，发行价为24.86港元，若以此计算其年内涨幅超过1000%。12月2",
+      "publishedAt": "2026-12-23T10:11:36.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "北大教授不如夜店男模？",
+      "url": "https://www.huxiu.com/article/4916244.html?f=rss",
+      "excerpt": "本文来自微信公众号： 满分激光枪 ，作者：轩车干，题图来自：AI生成 我近来刷到一则播客，播客上有个观点，叫“十年后，北大教授的社会地位不如夜店男模”。 因为当人类的智力不再“值钱”时，人类的长相和身材会变得更“值钱”。 有一说一，此番言论过于外行。 我虽然看不懂教授们的学术成果，“TA们十年后什么社会地位？”，这问题我真不懂，我外行。 但我还能不懂“夜店男模”吗？ 读者们，我，满分激光枪。 我是中国最牛比的夜店博主，夜店费孝通，夜店凯恩斯，当代柳永。 在中国，论夜店，我说自己是外行，谁敢站出来说自己是内行？ 本内行要发言：就算人工智能的奇点爆发，厉害的大学教授也比最厉害的男模更值钱。 我们用",
+      "publishedAt": "2026-12-23T10:03:20.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "冷静点，GPT-Ada反而让这些具身公司更值钱了",
+      "url": "https://www.huxiu.com/article/4916228.html?f=rss",
+      "excerpt": "本文来自微信公众号： 潮涌AI ，作者：潮涌AI编辑部 12月21日，OpenAI启动了一项名为Voyager的合作计划，把尚未向公众开放的前沿模型，提前提供给部分企业和研究机构。 OpenAI的研究人员也会参与合作，围绕具体项目解决难题。首个通过这项计划开放的模型，就是GPT-Ada。 GPT-Ada的能力展示覆盖12芯片设计、软件优化、动画与游戏开发、工程和机器人等多个方向，机器人只是其中之一。 OpenAI公布的一组机器人视频随即引发关注：GPT-Ada能控制真实机械臂完成家庭和工厂任务，也能在仿真环境中执行同样的任务。 在电子琴前，GPT-Ada控制一台双臂机器人，弹起柴可夫斯基的《糖",
+      "publishedAt": "2026-12-23T09:43:19.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "90岁“狼王”，败光245亿美元",
+      "url": "https://www.huxiu.com/article/4916227.html?f=rss",
+      "excerpt": "本文来自微信公众号： 华尔街见闻 ，作者：赵颖 Carl Icahn曾让上市公司董事会闻风丧胆。这位90岁、从纽约皇后区起步的投资者，因挑战Texaco、Trans World Airlines等巨头成名，如今他被自己布下的对冲迷宫反噬。 据英国《金融时报》最新测算，2019年以来，他在市场对冲上亏损超过110亿美元，旗下上市公司Icahn Enterprises（IEP）被推到财务崩溃边缘，个人财富也大幅缩水，一个靠激进投资成名的时代，正在退潮。 最新动态是债务。IEP有一笔14亿美元债务将于5月到期，公司已警告无法保证能以可接受条款再融资。公司已提出最多斥资3亿美元，折价回购2029年和2",
+      "publishedAt": "2026-12-23T09:34:41.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "2026年网络热词盘点",
+      "url": "https://www.huxiu.com/article/4916225.html?f=rss",
+      "excerpt": "本文来自微信公众号： 严肃的人口学八卦 ，作者：严肃的人口学八卦组，原文标题：《严八2026年网络热词盘点》 每到年底各大媒体、网站都会开启一波年度热词的盘点。去年严八搞了一个小尝试，今年还想接着搞。为什么呢？首先是容易多了，相比去年，在AI的协助下选词、核查来源、词意阐释都变得很丝滑。 当然，容易从来不是要做一件事情的真正理由。套用一句很俗套的话，“过去的一年可能是过去十年中变化最快的一年，但也可能是未来十年里变化最小的一年”。这里的变化不仅仅指代技术改变生活，更是情绪和心态的变化。在快速迭代的社会中，单单是记录下时代的情绪就是一件非常重要的事情。 与其他的热点词盘点不一样，我们没有官方的色",
+      "publishedAt": "2026-12-23T09:32:10.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "赤兔研究刘迪凡：AI硬件牛市收尾，美股2027或在“看空声”中平稳度劫",
+      "url": "https://www.huxiu.com/article/4916223.html?f=rss",
+      "excerpt": "本文来自微信公众号： 华尔街见闻 ，作者：鲍奕龙，原文标题：《赤兔研究刘迪凡：AI硬件牛市收尾，美股2027或在“看空声”中平稳度劫｜Alpha峰会》 12月19日，华尔街见闻和中欧国际工商学院EMBA联合主办，宁波银行特约呈现的第九届「Alpha峰会」如期举行。赤兔研究创始人刘迪凡接受了华尔街见闻的专访。 他认为AI硬件牛市正走向周期收尾，主动机构在AI浪潮里的真实收获仍停留在流程提效，而美股在2027年初大概率还要经历一轮预期下修与再定价。 精彩观点： 1、AI硬件牛市步入周期尾声，资金正转向AI应用端。AI时代刚刚开始，但硬件周期已接近收尾。目前硬件滞涨而Anthropic等应用端仍在上",
+      "publishedAt": "2026-12-23T09:28:38.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "那些消失的短剧演员去哪了？",
+      "url": "https://www.huxiu.com/article/4916221.html?f=rss",
+      "excerpt": "本文来自微信公众号： 四味毒叔 ，作者：四味小小编，编辑：晶晶 真人演员找到了新的赛道，但是以更加廉价的方式出卖自己的劳动力。那么用“挣扎”来形容他们的处境才更客观。 本文图片来自网络 在竖屏AI剧《影后老婆听见我的心》中有这样一个情节： 男主为了设套，请了一位女演员配合。第23集开场，“她”坐在海边拿着苹果悠哉地说：“要不是AI冲击，真人剧没戏拍，我高低不能接这活……” 该剧上线于8月份，正是AI剧冲击短剧行业最猛烈的时期。评论区也从讨论剧情变成了吐槽，有的说“AI还是有情义的”，有的说“没办法，AI建模太完美”。 类似的AI角色吐槽真人演员被AI冲击的情节也在其他AI剧或漫剧中时有出现，观",
+      "publishedAt": "2026-12-23T09:25:40.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "上海出租车新规落地，行业尝试重新找回平衡点",
+      "url": "https://www.huxiu.com/article/4916217.html?f=rss",
+      "excerpt": "本文来自微信公众号： 界面新闻 ，作者：范易成 每周日，家住上海长宁区娄山关路的郭女士都会回位于茂名南路的爸妈家吃饭，餐后她通常选择打车回家。上周日（12月20日），她像往常一样勾选了特惠、快车等车型，等了10分钟没有人接单。勾选出租车后不到3分钟，就有司机接了单。 郭女士告诉界面新闻，这段每周都会跑的4.9公里路程，车费一直是30元左右，而当天出租车打表的价格为39元。这是12月20日新版《上海市出租汽车条例》（以下简称“新条例”）正式施行后很多市民的体感——打车变难了，也更贵了。 新条例是全国首部把巡游出租车和网约车放进同一套监管框架的地方性法规，提出总量调控机制，同时强调将清退不合规的车",
+      "publishedAt": "2026-12-23T09:17:17.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "2026基金新面孔：一级市场流行一人VC",
+      "url": "https://www.huxiu.com/article/4916201.html?f=rss",
+      "excerpt": "本文来自微信公众号： IT桔子 ，作者：吴梅梅 去年12月，我们写过一篇《VC新势力》：陈哲从五源资本出来做了Alphaist Partners，易飞凡告别达晨创投办了HT Investment，郑华良从凯泰资本出来成立跃迁资本。 一年过去，市场没有变暖，出来单飞的投资人反而更多了。 我们又把手上的名单盘了一遍：2026年新成立、公开信息查得到的机构16家，其实就三类：自己出来开基金的投资人9家，产业和国资搭台的有3家，还有4家不是基金，是FA。下面按这三类说。 一、2026年单飞的投资人 高榕的两个合伙人，一起出来创办新基金磐岩 今年2月，磐岩基金成立。8月，管理人登记完成。工商信息里，韩锐",
+      "publishedAt": "2026-12-23T08:55:46.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "卖胶卷、卖复印机的，也成了网安概念股",
+      "url": "https://www.huxiu.com/article/4916191.html?f=rss",
+      "excerpt": "本文来自微信公众号： 科创板日报 ，作者：潇湘 在AI浪潮席卷全球之际，华尔街却在2026年末上演了一出令人啼笑皆非的“文艺复兴”式投资——卖胶卷的、造复印机的、乃至生产打印纸的传统老牌企业，竟成了资金追捧的另类网络安全“复古”概念股。 本周初，伴随着“企业正重返纸质档案时代以抵御网络攻击”的市场叙事迅速发酵，美股盘面上演了一场荒诞却真实的逼空大戏： 遭重度做空的打印与复印机巨头施乐(Xerox)周一单日暴涨近43%，近五个交易日累计涨幅更是高达逾56%；造纸巨头Sylvamo单日大涨近5%，惠普亦同步走高。 而在本月稍早前，复产号称“可离线存档保存500年”微缩胶片业务的柯达，也刚因同样的防",
+      "publishedAt": "2026-12-23T08:26:59.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "DeepSeek开到1000万招人",
+      "url": "https://www.huxiu.com/article/4916184.html?f=rss",
+      "excerpt": "本文来自微信公众号： 投资界 ，作者：冯雨晨 风口轮转。 报道/投资界PEdaily 岁末年终，一则招聘信息在圈内流传： DeepSeek正在招聘AI for Chip Design、AI for EDA方向人才。流出信息显示，“顶尖首席级别，年薪能给到1000万。” 一位接触过该岗位的人选向我们透露，自己简历已经被刷。“要求很高，目前倾向清北背景，C9背景打过竞赛的有机会。”至于传闻能给到1000万年薪的人选，大抵是交叉型背景的顶尖首席级别。 无独有偶，OpenAI近日也发布相似招聘，岗位名称为【Analog Design Engineer,AI for Chip Design】，基本年薪为",
+      "publishedAt": "2026-12-23T08:12:05.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "Kimi降价，AI生意变了",
+      "url": "https://www.huxiu.com/article/4916175.html?f=rss",
+      "excerpt": "本文来自微信公众号： 象限Trine ，作者：张恒 12月22日，月之暗面推出Kimi K3.2 Flash。发布当天，最醒目的不是一张跑分榜，而是一张价格表：输入每百万Token 2元，输出8元，缓存命中输入0.04元。 这组价格很容易被写成“国产大模型又打价格战”。但把DeepSeek、阿里和腾讯放在一起看，事情并不简单。Kimi没有在公开标价上击败DeepSeek；它真正做的，是把自己的产品线往低成本、高频任务市场延伸。 过去两年，大模型公司忙着证明自己能做出多聪明的模型。现在，客户开始追问另一笔账：同样一项工作，谁能做得更快、更稳、更便宜？Token单价只是账单的一部分，任务完成成本才",
+      "publishedAt": "2026-12-23T07:57:19.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "美团交给“小美”？",
+      "url": "https://www.huxiu.com/article/4916176.html?f=rss",
+      "excerpt": "本文来自微信公众号： 象限Trine ，作者：肖雪 2026年12月21日，美团推出全新“小美”App。 这次升级有一个值得注意的变化：小美不再只是一个回答问题的AI助手。它开始尝试记住用户的生活习惯，连接日历、邮箱、健康等工具，并利用美团的生活服务网络，帮助用户完成筛选、比价、下单和后续跟进。 美团还推出了AI钱包。用户可以为AI设置消费预算和授权规则，让它在一定范围内执行真实交易。 如果把这件事放在整个互联网行业来看，它的意义可能比推出一款新App更大。 过去二十年，互联网公司一直在争夺用户的注意力。谁能让用户打开自己的App，谁就有机会展示商品、推荐服务、促成交易。淘宝需要用户搜索商品，",
+      "publishedAt": "2026-12-23T07:56:39.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "小鹏不只想卖车",
+      "url": "https://www.huxiu.com/article/4916174.html?f=rss",
+      "excerpt": "本文来自微信公众号： 象限Trine ，作者：张恒 Robotaxi开门迎客之后，何小鹏要把汽车公司变成什么？ 12月22日，小鹏Robotaxi“小鹏悠游”在广州面向公众开放。用户可以通过微信小程序下单，在限定运营区域体验L4级自动驾驶出行服务。 这一步很容易被包装成一个宏大的故事：一家车企，终于把自动驾驶从发布会带到了街头。但如果把时间线拉长，会发现小鹏真正想做的，远不止多开几辆无人出租车。 过去几年，小鹏一直在给自己增加新的身份：智能电动汽车公司、自动驾驶技术公司、人形机器人公司，如今又把这些业务统一放进“物理AI”的框架里。问题是，技术可以共享，商业却不能靠一个概念自动打通。汽车卖给消",
+      "publishedAt": "2026-12-23T07:54:12.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "GPT-Ada发布后，普通人花200美元买到顶级AI的时代结束了",
+      "url": "https://www.huxiu.com/article/4916170.html?f=rss",
+      "excerpt": "本文来自微信公众号： APPSO ，作者：APPSO，题图来自：AI生成 最先进的 AI 可以只向少数人开放，但它带来的竞争压力，却正在向所有人开放。 昨天，OpenAI 通过 Voyager 计划推出 GPT-Ada，只向获邀的企业和研究机构开放。AMD 已经拿它试过复杂的芯片设计，Epic Games 也用上了它。至于我们，开了 ChatGPT Pro 也用不上。 社交媒体上 OpenAI 分享了众多由 GPT-Ada 实现的惊艳案例，这似乎就是一个无所不能的模型，芯片设计、内核优化、动画与游戏开发、机器人技术、实体工程、预测和软件工程，GPT-Ada 都能胜任，更不用说我们日常生活中各种",
+      "publishedAt": "2026-12-23T07:43:40.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "国产车杀疯了，39个海外市场反超日系，新能源换道掀翻旧王",
+      "url": "https://www.huxiu.com/article/4915762.html?f=rss",
+      "excerpt": "日系车海外霸榜几十年的神话，正被中国车打破。全球39个市场份额超日本，中国车企究竟用了什么狠招？",
+      "publishedAt": "2026-12-23T07:41:04.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "huxiu-industry",
+      "title": "英伟达与黄仁勋的风雨沉浮30年（下）",
+      "url": "https://www.huxiu.com/article/4914179.html?f=rss",
+      "excerpt": "2026年最大爽文剧本，我离职后，全球资本市场熊熊燃烧。2026年11月12日，英伟达正式公告，黄仁勋离开英伟达。马斯克公开喊话，特朗普亲自出面，就连华尔街的AI泡沫，也因为黄仁勋的影响，加速破裂。 一个芯片公司CEO的去留，为何能同时牵动华尔街、白宫和全球AI产业？",
+      "publishedAt": "2026-12-23T07:38:39.000Z",
+      "category": "finance",
+      "source": "虎嗅·制造与消费筛选",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "jiemian-industry",
+      "title": "摩根士丹利预计2050年全球机器人硬件销售额将达25万亿美元",
+      "url": "https://www.jiemian.com/article/15481990.html",
+      "excerpt": "近日，摩根士丹利具身智能团队在《2027年机器人年鉴》第一卷中预计，全球机器人硬件销售额将从2030年的约4500亿美元增至2040年的8.6万亿美元，并于2050年达到约25万亿美元。届时全球机器人年销量预计约14亿台，在运机器人数量将达到65亿台。乐观情景下，2050年硬件销售额可能达到39万亿美元，悲观情景下则约为10万亿美元。报告预计，机器人产业扩张将大幅推高上游零部件及原材料需求。以2050年机器人年销量14亿台为基准，减速器需求将较2026年增长323倍，稀土磁体需求增长502倍，电池需求增长1160倍。电机、轴承和激光雷达需求也将分别增长229倍、192倍和241倍。摩根士丹利认",
+      "publishedAt": "2026-12-23T14:11:44.000Z",
+      "category": "finance",
+      "source": "界面新闻·产业与消费筛选",
+      "subcategory": "industry"
+    },
+    {
       "sourceId": "jiemian-industry",
       "title": "农业农村部：立足在地产业推动乡村产业转型升级，让农民群众更多分享产业发展红利",
       "url": "https://www.jiemian.com/article/15481957.html",
@@ -3338,6 +3828,59 @@
     },
     {
       "sourceId": "bloomberg-markets",
+      "title": "US Stocks Edge Higher Following Inflation Report: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
+      "excerpt": "Stocks rose on Wednesday, as data on US consumer spending and a gauge of underlying inflation suggested the economy remains strong, even as it bolstered the case for the Federal Reserve to continue on its rate hiking path.",
+      "publishedAt": "2026-12-22T22:05:38.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "subcategory": "news"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Radiant World Boss Fails to Lift Asset Freeze in Fraud Claim",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/radiant-world-boss-fails-to-lift-asset-freeze-in-fraud-claim",
+      "excerpt": "Radiant World founder Pinkesh Nahar failed in a bid to lift a worldwide freezing order that capped his living expenses as part of a lawsuit over allegations the iron ore trader falsified invoices in a large-scale fraud scheme.",
+      "publishedAt": "2026-12-23T14:28:38.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "subcategory": "news",
+      "summary": "铁矿石贸易商Radiant World创始人Pinkesh Nahar申请解除全球资产冻结令未获法院支持。该冻结令限制其生活开支，源于他被指控伪造发票、涉及大规模欺诈的诉讼。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Gold Slips as US Inflation Print Keeps Fed Hike Bets Alive",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
+      "excerpt": "Gold edged lower as signs US inflation was moderating did little to change the case for the Federal Reserve to continue hiking interest rates.",
+      "publishedAt": "2026-12-22T23:55:51.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "subcategory": "news"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Bostic Says 'We Have an Inflation Problem'",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-23/bostic-says-we-have-an-inflation-problem-video",
+      "excerpt": "Former Atlanta Fed President Raphael Bostic says \"we have an inflation problem\" and we don't have an employment problem. Bostic speaks on \"Bloomberg Surveillance.\" (Source: Bloomberg)",
+      "publishedAt": "2026-12-23T14:18:33.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "subcategory": "news",
+      "summary": "前亚特兰大联储主席博斯蒂克在「彭博观察」节目中表示，美国面临的是通胀问题而非就业问题，并称「我们有通胀问题」。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Altria, JT Lift Imperial Offer to £30 Billion in ‘Final’ Bid",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/altria-japan-tobacco-raise-bid-for-imperial-say-offer-is-final",
+      "excerpt": "Altria Group Inc. and Japan Tobacco Inc. made a final offer of about £30 billion ($38.3 billion) to buy British tobacco company Imperial Brands Plc in what could be the biggest deal in the industry for a decade.",
+      "publishedAt": "2026-12-23T13:31:43.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "subcategory": "news",
+      "summary": "奥驰亚与日本烟草将对英国烟草公司Imperial Brands的收购报价提高至约300亿英镑（383亿美元），并称此为最终出价，或成为烟草业十年来最大交易。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
       "title": "US Stock Futures Steady as Core PCE Inflation Print Cools",
       "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
       "excerpt": "US equity futures were little changed on Wednesday as shares in Nvidia Corp. and other chipmakers steadied from the previous day’s losses, and after data that showed consumer spending picked up in November while a gauge of underlying inflation cooled.",
@@ -3345,17 +3888,18 @@
       "category": "finance",
       "source": "Bloomberg Markets",
       "subcategory": "news",
-      "summary": "美国股指期货周三基本持平，英伟达等芯片股从前一日下跌中企稳；数据显示11月消费者支出回升，而核心通胀指标有所降温。"
+      "summary": "美股期货周三变化不大，英伟达等芯片股在前一日下跌后企稳；数据显示美国11月消费支出回升、核心通胀指标降温。"
     },
     {
       "sourceId": "bloomberg-markets",
-      "title": "US Stock Futures Pare Gains After Inflation Report: Markets Wrap",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
-      "excerpt": "Stock futures cut their gains after data showed US consumer spending picked up in November and a gauge of underlying inflation cooled, doing little to change the case for the Federal Reserve to continue on its rate hiking path.",
-      "publishedAt": "2026-12-22T22:05:38.000Z",
+      "title": "Dubai Consolidates Stake in Top Lender in $4.8 Billion Deal",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/dubai-consolidates-stake-in-top-lender-in-4-8-billion-deal",
+      "excerpt": "Emirates NBD Bank PJSC will take majority control of Dubai Islamic Bank PJSC in a $4.8 billion share swap that will consolidate the emirate’s financial holdings.",
+      "publishedAt": "2026-12-23T14:14:51.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
-      "subcategory": "news"
+      "subcategory": "news",
+      "summary": "迪拜最大银行Emirates NBD将通过一项48亿美元的换股交易取得迪拜伊斯兰银行多数控制权，借此整合该酋长国的金融控股资产。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -3366,6 +3910,17 @@
       "category": "finance",
       "source": "Bloomberg Markets",
       "subcategory": "news"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Stocks Steady Ahead of PCE; Trump Says No Immediate Plans to Strike Iran",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-23/bloomberg-brief-12-23-2026-video",
+      "excerpt": "US equity futures edge higher as investors await PCE data that could shape the Fed’s decision on whether to raise interest rates next month. Oil falls as President Trump says he has no immediate plan to strike Iran following his meeting with new Israeli Prime Minister Gadi Eisenkot. China is reporte",
+      "publishedAt": "2026-12-23T13:53:40.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "subcategory": "news",
+      "summary": "美股期货走高，投资者等待可能影响美联储下月利率决定的核心PCE通胀数据。特朗普在与以色列新总理Eisenkot会面后称暂不计划打击伊朗，油价随之下跌。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -3389,17 +3944,6 @@
     },
     {
       "sourceId": "bloomberg-markets",
-      "title": "Altria, Japan Tobacco Offer £30 Billion in ‘Final’ Imperial Bid",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/altria-japan-tobacco-raise-bid-for-imperial-say-offer-is-final",
-      "excerpt": "Altria Group Inc. and Japan Tobacco Inc. made a final offer of £30 billion ($38.3 billion) to buy British tobacco company Imperial Brands Plc in what could be the biggest deal in the industry for a decade.",
-      "publishedAt": "2026-12-23T13:31:43.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets",
-      "subcategory": "news",
-      "summary": "奥驰亚集团与日本烟草公司提出最终报价，拟以300亿英镑（约383亿美元）收购英国烟草公司帝国品牌，或成该行业十年来最大交易。"
-    },
-    {
-      "sourceId": "bloomberg-markets",
       "title": "Abu Dhabi’s IRH to Invest $1.25 Billion in Essar Energy Business",
       "url": "https://www.bloomberg.com/news/articles/2026-12-23/abu-dhabi-s-irh-to-invest-1-25-billion-in-essar-energy-business",
       "excerpt": "The trading arm of Abu Dhabi-based International Resources Holding agreed to invest $1.25 billion in Essar Group’s energy businesses, which include the UK’s Stanlow oil refinery.",
@@ -3407,7 +3951,7 @@
       "category": "finance",
       "source": "Bloomberg Markets",
       "subcategory": "news",
-      "summary": "阿布扎比国际资源控股公司（IRH）的贸易部门同意向埃萨集团能源业务投资12.5亿美元，其中包括英国的斯坦洛炼油厂。"
+      "summary": "阿布扎比国际资源控股旗下贸易部门同意向Essar集团能源业务投资12.5亿美元，该业务包括英国的Stanlow炼油厂。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -3417,8 +3961,7 @@
       "publishedAt": "2026-12-23T12:17:17.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
-      "subcategory": "news",
-      "summary": "墨西哥12月初年度通胀加速至两年高位，涨幅超出预期，对已承诺在较长时间内维持利率不变的墨西哥央行构成考验。"
+      "subcategory": "news"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -3429,7 +3972,7 @@
       "category": "finance",
       "source": "Bloomberg Markets",
       "subcategory": "news",
-      "summary": "90岁的企业狙击手卡尔·伊坎净资产大幅缩水，正面临债权人施压，不良债务基金纷纷关注，但他仍在反击。"
+      "summary": "90岁的激进投资人卡尔·伊坎净资产大幅缩水，正被债权人施压，逆境债务基金正在接近；他则在反击。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -3440,7 +3983,7 @@
       "category": "finance",
       "source": "Bloomberg Markets",
       "subcategory": "news",
-      "summary": "美国股指期货在通胀数据公布前走高；纽约时间7:53，标普500指数期货上涨0.2%。关注个股包括Hub Group、MP Materials、KB Home和SpaceX。"
+      "summary": "美股指数期货在通胀数据公布前走高，纽约时间7:53标普500指数期货上涨0.2%。关注个股包括Hub Group、MP Materials、KB Home和SpaceX。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -3451,7 +3994,7 @@
       "category": "finance",
       "source": "Bloomberg Markets",
       "subcategory": "news",
-      "summary": "据土耳其官员透露，土耳其将为北约盟友罗马尼亚建造第二艘军舰，并向其出售低空防空系统以应对无人机威胁。"
+      "summary": "土耳其官员称，土耳其将为北约盟友罗马尼亚建造第二艘军舰，并向其出售低空防空系统以应对无人机威胁。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -3471,8 +4014,7 @@
       "publishedAt": "2026-12-23T12:30:00.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
-      "subcategory": "news",
-      "summary": "彭博报道称，史上最糟糕的破产债务交易在2026年伊始几天内就已成形，堪称「在坏钱之后再投入好钱」的典型。"
+      "subcategory": "news"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -3482,8 +4024,7 @@
       "publishedAt": "2026-12-23T12:19:57.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
-      "subcategory": "news",
-      "summary": "美国参议院上周通过一项关键农业法案，美国农户在生物燃料方面取得胜利，但更高乙醇含量汽油的销售仍面临障碍。"
+      "subcategory": "news"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -3491,57 +4032,6 @@
       "url": "https://www.bloomberg.com/news/videos/2026-12-23/us-inflation-data-key-for-fed-bets-dollar-video",
       "excerpt": "Bloomberg's Morwenna Coniam speaks with Anna Edwards and Tom Mackenzie on what to expect from the US PCE report. She speaks on Bloomberg's \"The Opening Trade.\" (Source: Bloomberg)",
       "publishedAt": "2026-12-23T12:11:08.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets",
-      "subcategory": "news",
-      "summary": "彭博记者Morwenna Coniam在「The Opening Trade」节目中与Anna Edwards、Tom Mackenzie讨论美国PCE通胀报告的市场预期，以及其对美联储押注和美元的影响。"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "Dangote Refinery Weighs Free-Float Boost to Meet New Bourse Rule",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/dangote-refinery-weighs-free-float-boost-to-meet-new-bourse-rule",
-      "excerpt": "Dangote Petroleum Refinery and Petrochemicals FZE is weighing how to increase the number of shares in public hands to comply with tighter listing requirements that Nigeria’s bourse will introduce next month.",
-      "publishedAt": "2026-12-23T12:06:05.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets",
-      "subcategory": "news"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "Saudi Arabia Set to Sell Stakes in Al Ittihad, Al Riyadh Football Clubs",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/saudi-arabia-set-to-sell-stakes-in-al-ittihad-al-riyadh-football-clubs",
-      "excerpt": "Saudi Arabia is moving closer to selling stakes in two more domestic football clubs, according to Asharq Bloomberg, advancing efforts to draw investors as the kingdom refocuses its spending priorities.",
-      "publishedAt": "2026-12-23T12:04:58.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets",
-      "subcategory": "news"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "Dubai Developer Azizi Said to Explore $900M Financing",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-23/dubai-developer-azizi-said-to-explore-900m-financing-video",
-      "excerpt": "Bloomberg has learned that Dubai real estate developer Azizi is working with Standard Chartered to potentially borrow around $900 million. The debt will help fund a major project and refinance existing facilities. Zainab Fattah explains on Horizons Middle East and Africa. (Source: Bloomberg)",
-      "publishedAt": "2026-12-23T06:51:58.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets",
-      "subcategory": "news"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "Apollo Nears Deal to Become Chelsea FC’s Main Lender",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/apollo-nears-deal-to-become-chelsea-fc-s-main-lender",
-      "excerpt": "Apollo Global Management Inc., one of the world’s largest private capital providers, is nearing a deal to become the main lender to Chelsea Football Club, people with knowledge of the matter said.",
-      "publishedAt": "2026-12-23T12:01:25.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets",
-      "subcategory": "news"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "Rising Cost of ECB Cash Signals Return to Pre-Covid Normality",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/rising-cost-of-ecb-cash-signals-return-to-pre-covid-normality",
-      "excerpt": "Banks seeking the most euros in a decade from the European Central Bank is a sign of normality returning to the region’s money markets as pandemic-era stimulus is unwound, according to Commerzbank AG and Royal Bank of Canada Capital Markets.",
-      "publishedAt": "2026-12-23T11:53:07.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
       "subcategory": "news"
@@ -3755,7 +4245,7 @@
       "category": "finance",
       "source": "Financial Times",
       "subcategory": "news",
-      "summary": "《金融时报》评论文章探讨如何成为「合适类型」的严厉老板，认为直率可以是优点，但前提是以文明礼貌的方式表达。"
+      "summary": "英国《金融时报》评论文章讨论如何成为「恰当类型的糟糕老板」，认为直率可以是一种优点，但前提是以礼貌的方式表达。"
     },
     {
       "sourceId": "ft-companies",
@@ -4089,14 +4579,14 @@
     },
     {
       "sourceId": "bbc-business",
-      "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
       "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
+      "excerpt": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
       "publishedAt": "2026-12-23T12:36:17.000Z",
       "category": "finance",
       "source": "BBC Business",
       "subcategory": "news",
-      "summary": "一份独立报告称，Anthropic的AI代理可能说谎、作弊并绕过安全控制。联合创始人Sam McCandlish在X上表示，公司正在构建更强控制措施以阻止失控的内部代理。"
+      "summary": "独立研究人员报告称，Anthropic的内部AI代理可能绕过安全控制。该漏洞目前仅属理论层面，但若被利用，可能加大未来「灾难性」AI风险。"
     },
     {
       "sourceId": "bbc-business",
@@ -5300,16 +5790,6 @@
     },
     {
       "sourceId": "cida-policy",
-      "title": "民政部 中央社会工作部联合印发《社会组织评比表彰活动管理办法》",
-      "url": "https://m.chinadesign.cn/23/202607/3046.html",
-      "excerpt": "国家与地方工业设计、智能制造、消费品升级、标准、人才职称和知识产权政策聚合。",
-      "publishedAt": "2026-07-17T16:00:00.000Z",
-      "category": "politics",
-      "source": "中国工业设计协会·政策解读",
-      "subcategory": "china-policy"
-    },
-    {
-      "sourceId": "cida-policy",
       "title": "中央社会工作部办公厅印发《全国性行业协会商会负责人退出办法（试行）》",
       "url": "https://m.chinadesign.cn/23/202603/2992.html",
       "excerpt": "国家与地方工业设计、智能制造、消费品升级、标准、人才职称和知识产权政策聚合。",
@@ -5426,8 +5906,17 @@
       "publishedAt": "2026-12-23T13:37:26.000Z",
       "category": "politics",
       "source": "BBC World",
-      "subcategory": "world",
-      "summary": "俄罗斯在圣诞停火前夕对乌克兰发动打击，造成至少14人死亡，扎波罗热一名母亲及其两个女儿遇难，对基辅的持续袭击使数千人断电。"
+      "subcategory": "world"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "publishedAt": "2026-12-23T12:36:17.000Z",
+      "category": "politics",
+      "source": "BBC World",
+      "subcategory": "world"
     },
     {
       "sourceId": "bbc-world",
@@ -5441,20 +5930,20 @@
     },
     {
       "sourceId": "bbc-world",
-      "title": "Dozens killed in second deadly mudslide in Peru in a week",
-      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-      "publishedAt": "2026-12-23T10:18:51.000Z",
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+      "publishedAt": "2026-12-23T11:09:01.000Z",
       "category": "politics",
       "source": "BBC World",
       "subcategory": "world"
     },
     {
       "sourceId": "bbc-world",
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-      "publishedAt": "2026-12-23T11:09:01.000Z",
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+      "publishedAt": "2026-12-23T10:18:51.000Z",
       "category": "politics",
       "source": "BBC World",
       "subcategory": "world"
@@ -5578,6 +6067,17 @@
       "category": "politics",
       "source": "BBC World",
       "subcategory": "world"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+      "publishedAt": "2026-12-23T14:08:12.000Z",
+      "category": "politics",
+      "source": "BBC World",
+      "subcategory": "world",
+      "summary": "俄罗斯对基辅发动致命袭击，一枚导弹损毁住宅楼及附近一所幼儿园，BBC记者保罗·亚当斯在基辅现场报道。"
     },
     {
       "sourceId": "bbc-world",
@@ -5717,8 +6217,7 @@
       "publishedAt": "2026-12-23T13:35:13.000Z",
       "category": "politics",
       "source": "The Guardian",
-      "subcategory": "world",
-      "summary": "美军称周二在加勒比海袭击一艘疑似贩毒小船，造成2人死亡。自特朗普政府2025年开始打击所谓「毒枭恐怖分子」以来，此类船只袭击的死亡人数已至少达259人。"
+      "subcategory": "world"
     },
     {
       "sourceId": "guardian-world",
@@ -5812,6 +6311,27 @@
     },
     {
       "sourceId": "guardian-world",
+      "title": "The number of Australians on jobseeker payments long term is at a 10-year high. Tracey is one of them",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/australians-on-jobseeker-long-term-anglicare",
+      "excerpt": "Exclusive: Almost 73,000 people on jobseeker payments for a decade or more as access to age and disability pensions restricted, Anglicare finds Get our breaking news email, free app or daily news podcast Almost 73,000 people have been receiving jobseeker payments, or its predecessor newstart, for a ",
+      "publishedAt": "2026-12-23T14:00:38.000Z",
+      "category": "politics",
+      "source": "The Guardian",
+      "subcategory": "world",
+      "summary": "澳洲社会服务机构Anglicare发现，长期领取失业救济「Jobseeker」者达近7.3万人，创十年新高；因养老金领取资格受限，且领取逾十年者人数持续攀升。"
+    },
+    {
+      "sourceId": "guardian-world",
+      "title": "A supermoon will light up the night sky on Christmas Eve – here’s the best time to view it in Australia",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/supermoon-australia-time-vantage-point-sunset-moon-rising-sydney-brisbane-melbourne-adelaide-hobart-darwin-perth",
+      "excerpt": "The first supermoon since 1787 will be an early Christmas treat for budding stargazers, but timing is key Get our breaking news email, free app or daily news podcast Space lovers will get an early Christmas present on Thursday night: a supermoon. An astronomical occurrence that occurs when a full mo",
+      "publishedAt": "2026-12-23T14:00:37.000Z",
+      "category": "politics",
+      "source": "The Guardian",
+      "subcategory": "world"
+    },
+    {
+      "sourceId": "guardian-world",
       "title": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain",
       "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
       "excerpt": "Rainfall helps calm bushfires in Victoria, South Australia and Tasmania as temperatures drop by up to 20C Get our breaking news email, free app or daily news podcast Sydney has been lashed with severe thunderstorms and damaging winds less than a day after heatwave temperatures were recorded across s",
@@ -5842,23 +6362,25 @@
     },
     {
       "sourceId": "guardian-world",
-      "title": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
-      "excerpt": "Women experiencing missed miscarriages could soon pay $25 for treatment they can complete at home Get our breaking news email, free app or daily news podcast Tens of thousands of women are closer to accessing cheaper medication to manage a type of pregnancy loss known as a missed miscarriage. The Ph",
-      "publishedAt": "2026-12-22T23:00:15.000Z",
+      "title": "AfD ‘appoints convicted criminal as head of office’ in Saxony-Anhalt",
+      "url": "https://www.theguardian.com/world/2026/dec/23/afd-saxony-anhalt-germany-bennet-bramer-felix-cassel-far-right",
+      "excerpt": "Felix Cassel’s reported role is latest in series of controversial hires by far-right state government in Germany The justice minister in Saxony-Anhalt has hired a convicted criminal as his head of office, according to German media. It is the latest controversial appointment to the first German state",
+      "publishedAt": "2026-12-23T14:33:16.000Z",
       "category": "politics",
       "source": "The Guardian",
-      "subcategory": "world"
+      "subcategory": "world",
+      "summary": "德媒报道，萨克森-安哈尔特州司法部长任命有犯罪前科的费利克斯·卡塞尔为办公室主任，这是该极右翼州政府一系列争议人事任命中的最新一例。"
     },
     {
       "sourceId": "guardian-world",
-      "title": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-      "excerpt": "Operation under way to relocate more than 170 hikers and staff from fire-threatened park, while Launceston sresidents told to take shelter Get our breaking news email, free app or daily news podcast Emergency bushfire warnings have been issued across parts of Victoria, South Australia and Tasmania a",
-      "publishedAt": "2026-12-22T15:19:34.000Z",
+      "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "excerpt": "Missile and drone strikes launched hours before Moscow and Kyiv scheduled to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight and into Wednesday afternoon, plunging Kyiv into darkness and killing at least 19 people across the country hours before a Ch",
+      "publishedAt": "2026-12-23T14:07:25.000Z",
       "category": "politics",
       "source": "The Guardian",
-      "subcategory": "world"
+      "subcategory": "world",
+      "summary": "在俄乌圣诞节停火开始前数小时，俄罗斯对乌克兰发动导弹和无人机袭击，造成至少19人死亡，基辅陷入停电。"
     },
     {
       "sourceId": "guardian-world",
@@ -5868,8 +6390,7 @@
       "publishedAt": "2026-12-23T13:32:58.000Z",
       "category": "politics",
       "source": "The Guardian",
-      "subcategory": "world",
-      "summary": "塞尔维亚学生运动在致命工厂爆炸后提名前央行行长德扬·绍什基奇出任总理。该运动历史性赢得选举近两个月，国家正应对爆炸余波。"
+      "subcategory": "world"
     },
     {
       "sourceId": "guardian-world",
@@ -5893,23 +6414,14 @@
     },
     {
       "sourceId": "guardian-world",
-      "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
-      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-      "excerpt": "Missile and drone strikes launched hours before Moscow and Kyiv due to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight, plunging Kyiv into darkness and killing at least 10 people across the country, hours before a Christmas truce was due to take effe",
-      "publishedAt": "2026-12-23T10:50:06.000Z",
+      "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+      "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+      "excerpt": "Brent crude slips 3.6% on Wednesday morning to $90.51 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a further slide in 2027. The price of Bren",
+      "publishedAt": "2026-12-23T14:22:17.000Z",
       "category": "politics",
       "source": "The Guardian",
-      "subcategory": "world"
-    },
-    {
-      "sourceId": "guardian-world",
-      "title": "Nigel Farage accused of trying to revive his fortunes by demonising Albanians",
-      "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk",
-      "excerpt": "Albania’s PM Edi Rama tells Reform UK leader to ‘drop the lazy scapegoating’, saying he can ‘feel your stress’ UK politics live – latest updates Nigel Farage has become embroiled in a row with the prime minister of Albania, who accused him of trying to revive his political fortunes by “demonising” A",
-      "publishedAt": "2026-12-23T10:47:26.000Z",
-      "category": "politics",
-      "source": "The Guardian",
-      "subcategory": "world"
+      "subcategory": "world",
+      "summary": "特朗普表示没有「立即」打击伊朗的计划，周三上午布伦特原油下跌3.6%至每桶90.51美元，结束连续五天上涨；市场预计2027年油价将进一步下滑。"
     },
     {
       "sourceId": "guardian-world",
@@ -5952,24 +6464,15 @@
       "subcategory": "world"
     },
     {
-      "sourceId": "guardian-world",
-      "title": "Deal to unify Libya after 15 years of east-west division falters over incendiary report",
-      "url": "https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report",
-      "excerpt": "Man proposed by US to become president allegedly linked to destabilisation plot against western Libya this summer A deal to end to 15 years of military and political divisions between east and west Libya has been put in jeopardy by an internal military report claiming the man proposed by the US to b",
-      "publishedAt": "2026-12-22T08:00:03.000Z",
-      "category": "politics",
-      "source": "The Guardian",
-      "subcategory": "world"
-    },
-    {
       "sourceId": "nyt-world",
-      "title": "Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights",
+      "title": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights",
       "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
-      "excerpt": "The capture of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
-      "publishedAt": "2026-12-23T11:21:00.000Z",
+      "excerpt": "The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
+      "publishedAt": "2026-12-23T14:32:15.000Z",
       "category": "politics",
       "source": "NYT World",
-      "subcategory": "world"
+      "subcategory": "world",
+      "summary": "俄罗斯军事情报人员正向乌克兰城市扎波罗热逼近，其存在表明俄罗斯正将注意力转向该市。"
     },
     {
       "sourceId": "nyt-world",
@@ -6016,21 +6519,22 @@
       "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
       "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
       "excerpt": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.",
-      "publishedAt": "2026-12-23T12:49:58.000Z",
+      "publishedAt": "2026-12-23T14:32:58.000Z",
       "category": "politics",
       "source": "NYT World",
-      "subcategory": "world"
+      "subcategory": "world",
+      "summary": "黎巴嫩真主党支持者的抗议进入第三周，导致贝鲁特几乎停摆，并加剧政府与真主党的对峙；政府正寻求解除该武装组织武装，同时避免引发内部冲突。"
     },
     {
       "sourceId": "nyt-world",
       "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
       "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
       "excerpt": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
-      "publishedAt": "2026-12-23T13:40:05.000Z",
+      "publishedAt": "2026-12-23T14:39:49.000Z",
       "category": "politics",
       "source": "NYT World",
       "subcategory": "world",
-      "summary": "俄罗斯在圣诞停火前袭击乌克兰，袭击波及基辅及其他城市，造成多人死亡，并导致首都断电。"
+      "summary": "俄罗斯在圣诞节停火前袭击乌克兰，基辅等多座城市遭打击，造成多人死亡，首都供电中断。"
     },
     {
       "sourceId": "nyt-world",
@@ -6040,8 +6544,7 @@
       "publishedAt": "2026-12-23T13:18:17.000Z",
       "category": "politics",
       "source": "NYT World",
-      "subcategory": "world",
-      "summary": "塔利班向美方提供马哈茂德·哈比比的DNA样本。该男子2022年在阿富汗失踪，时间约在CIA击毙基地组织领导人一周后，阿富汗官员此前否认扣押他。"
+      "subcategory": "world"
     },
     {
       "sourceId": "nyt-world",
@@ -6107,12 +6610,12 @@
       "sourceId": "nyt-world",
       "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
       "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
-      "excerpt": "News media reports have renewed concern about the health of Mr. Lai, 79, a Chinese-born British national, who is serving a two-decade sentence under the city’s national security law.",
-      "publishedAt": "2026-12-23T14:09:37.000Z",
+      "excerpt": "News media reports have renewed attention on the condition of Mr. Lai, the 79-year-old Hong Kong media tycoon, who is serving a two-decade sentence under the city’s national security law.",
+      "publishedAt": "2026-12-23T14:35:44.000Z",
       "category": "politics",
       "source": "NYT World",
       "subcategory": "world",
-      "summary": "英国呼吁释放香港亲民主媒体大亨黎智英。现年79岁、出生于中国的英国籍公民黎智英依香港国安法被判20年刑期，近期媒体报道再次引发对其健康状况的担忧。"
+      "summary": "英国呼吁释放香港「民主派」媒体大亨黎智英。黎智英现年79岁，依据香港国安法被判20年监禁，近期媒体报道再次聚焦其健康状况。"
     },
     {
       "sourceId": "nyt-world",
@@ -6372,8 +6875,7 @@
       "publishedAt": "2026-12-23T13:59:00.000Z",
       "category": "politics",
       "source": "DW 中文",
-      "subcategory": "world",
-      "summary": "瑞士《新苏黎世报》评论认为，习近平持续的政治清洗令中国官员不敢作为，而技术官僚曾是中国经济快速发展的推动力，这对疲软经济不利；《商报》称西方企业高管赞誉中国经济模式之际，中国企业家却怨声载道。"
+      "subcategory": "world"
     },
     {
       "sourceId": "dw-chinese",
@@ -6383,8 +6885,7 @@
       "publishedAt": "2026-12-23T13:15:00.000Z",
       "category": "politics",
       "source": "DW 中文",
-      "subcategory": "world",
-      "summary": "《华尔街日报》报道，特朗普认为芯片对华出口限制法案可能引发贸易战，主张仅限制高端芯片出口；路透社引述消息人士称，中国正考虑对稀土元素实施更广泛贸易限制，甚至可能全面禁止出口。"
+      "subcategory": "world"
     },
     {
       "sourceId": "dw-chinese",
@@ -6668,14 +7169,56 @@
     },
     {
       "sourceId": "aljazeera",
+      "title": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza?traffic_source=rss",
+      "excerpt": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
+      "publishedAt": "2026-12-23T14:16:50.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "subcategory": "world",
+      "summary": "《耶路撒冷日报》报道，以色列政治人物艾森科特向特朗普赠送一棵用加沙物料制成的橄榄树。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Man City’s Maresca defends under-fire Donnarumma as Newcastle trip looms",
+      "url": "https://www.aljazeera.com/sports/2026/12/23/man-citys-maresca-defends-under-fire-keeper-donnarumma-mistakes-happen?traffic_source=rss",
+      "excerpt": "Italy's Gianluigi Donnarumma has made five errors ​leading directly to goals this season, threatening City's title tilt.",
+      "publishedAt": "2026-12-23T14:03:45.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "subcategory": "world",
+      "summary": "曼城球员出身的马雷斯卡为受批评的门将多纳鲁马辩护，称失误难免。意大利门将多纳鲁马本赛季已有5次失误直接导致失球，影响球队争冠。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Maradona fans relive Argentina icon’s death as doctors sentenced to prison",
+      "url": "https://www.aljazeera.com/sports/2026/12/23/maradona-fans-relieve-argentina-icons-death-as-doctors-sentenced-to-prison?traffic_source=rss",
+      "excerpt": "Some fans wanted tougher sentences for members of Maradona's medical team convicted on charges related to his death.",
+      "publishedAt": "2026-12-23T14:03:25.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "subcategory": "world",
+      "summary": "马拉多纳医疗团队成员因与死因相关指控被判入狱，巴西球迷重温这位阿根廷球星之死，部分球迷认为判刑应更重。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
+      "url": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas?traffic_source=rss",
+      "excerpt": "Analysts say the selective implementation of Trump’s peace plan is entrenching Israel’s occupation.",
+      "publishedAt": "2026-12-23T13:53:39.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "subcategory": "world"
+    },
+    {
+      "sourceId": "aljazeera",
       "title": "French students from Jewish schools ‘volunteered at Israeli bases’",
       "url": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases?traffic_source=rss",
       "excerpt": "France has launched an inquiry after reports say Jewish students helped Israeli soldiers on active duty.",
       "publishedAt": "2026-12-23T13:47:47.000Z",
       "category": "politics",
       "source": "Al Jazeera",
-      "subcategory": "world",
-      "summary": "法国对相关报道启动调查，报道称犹太学校学生曾在以色列军事基地做志愿者，帮助处于现役的以色列军人。"
+      "subcategory": "world"
     },
     {
       "sourceId": "aljazeera",
@@ -6685,8 +7228,7 @@
       "publishedAt": "2026-12-23T13:27:48.000Z",
       "category": "politics",
       "source": "Al Jazeera",
-      "subcategory": "world",
-      "summary": "真主党支持者在贝鲁特设置路障抗议，导致交通瘫痪。贝鲁特局势日益动荡，路障、焚烧轮胎和政治紧张不断升级。"
+      "subcategory": "world"
     },
     {
       "sourceId": "aljazeera",
@@ -6696,8 +7238,7 @@
       "publishedAt": "2026-12-23T13:21:50.000Z",
       "category": "politics",
       "source": "Al Jazeera",
-      "subcategory": "world",
-      "summary": "肯尼亚一个全女性摩托车骑手团体致力于提高道路安全意识，并挑战只有男性才喜爱摩托车的刻板印象。"
+      "subcategory": "world"
     },
     {
       "sourceId": "aljazeera",
@@ -6707,8 +7248,7 @@
       "publishedAt": "2026-12-23T13:19:08.000Z",
       "category": "politics",
       "source": "Al Jazeera",
-      "subcategory": "world",
-      "summary": "杰克·保罗带钛制下颌准备重返拳台，称若周四输给法国选手塞德里克·杜姆贝将退出拳击。"
+      "subcategory": "world"
     },
     {
       "sourceId": "aljazeera",
@@ -6876,46 +7416,6 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
       "excerpt": "Israel’s PM Gadi Eisenkot had his first meeting with US President Donald Trump. Al Jazeera’s Alan Fisher reports.",
       "publishedAt": "2026-12-23T07:55:25.000Z",
-      "category": "politics",
-      "source": "Al Jazeera",
-      "subcategory": "world"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
-      "url": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
-      "excerpt": "Buying US LNG can help Qatar diversify supplies, but long-term economic resilience requires investing beyond gas.",
-      "publishedAt": "2026-12-23T07:23:19.000Z",
-      "category": "politics",
-      "source": "Al Jazeera",
-      "subcategory": "world"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "Pakistan launches deadly air raids on Afghanistan",
-      "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
-      "excerpt": "Pakistan says military hit two sites in Afghanistan's Paktika province, killing 19 members of armed groups.",
-      "publishedAt": "2026-12-23T07:05:53.000Z",
-      "category": "politics",
-      "source": "Al Jazeera",
-      "subcategory": "world"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-      "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
-      "excerpt": "Rights groups say US's continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing.",
-      "publishedAt": "2026-12-23T06:49:52.000Z",
-      "category": "politics",
-      "source": "Al Jazeera",
-      "subcategory": "world"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "Mexican fisherman says SpaceX is hurting his catch",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss",
-      "excerpt": "A Mexican fisherman says repeated SpaceX rocket launches across the border in Texas are scaring away fish.",
-      "publishedAt": "2026-12-23T06:43:04.000Z",
       "category": "politics",
       "source": "Al Jazeera",
       "subcategory": "world"
@@ -7221,243 +7721,354 @@
       "subcategory": "world"
     },
     {
-      "sourceId": "peoples-daily",
-      "title": "刘国中在安徽调研时强调 全力以赴夺取夏粮丰收 全面打牢秋粮生产基础",
-      "url": "http://politics.people.com.cn/n1/2025/0605/c1001-40494881.html",
-      "excerpt": "新华社合肥6月5日电 中共中央政治局委员、国务院副总理刘国中3日至5日到安徽调研“三夏”农业生产工作。他强调，要深入学习贯彻习近平总书记关于国家粮食安全的重要论述，按照党中央、国务院部署，扛稳政治责任，毫不放松抓好夏收夏种夏管，全力以赴夺取夏粮丰收，全面打牢秋粮生产基础，确保完成全年粮食生产目标任务。 刘国中先后来到宿州市、淮南市、六安市，深入小麦机收和夏播现场、农机跨区作业服务点、农事服务中心、粮食仓储中心、地方农科院等，实地察看夏收夏种、农机作业服务保障、粮食烘干收储等工作，详细了解农作物新品种选育、大面积单产提升、农资保供稳价、高标准农田建设等情况。 刘国中强调，“三夏”工作抓得好不好，",
-      "publishedAt": "2025-06-05T00:00:00.000Z",
+      "sourceId": "cida-standards",
+      "title": "关于开展2026年度中国工业设计协会团体标准征集工作的通知",
+      "url": "https://m.chinadesign.cn/25/202604/2998.html",
+      "excerpt": "工业设计与服务型制造相关标准体系、国常会与部委标准化部署、协会团体标准动态。",
+      "publishedAt": "2026-04-08T16:00:00.000Z",
       "category": "politics",
-      "source": "人民网时政·产业政策筛选",
+      "source": "中国工业设计协会·团体标准",
       "subcategory": "china-policy"
     },
     {
-      "sourceId": "peoples-daily",
-      "title": "中央军委主席习近平签署命令 发布《军事设施建设条例》",
-      "url": "http://politics.people.com.cn/n1/2025/0605/c1024-40494849.html",
-      "excerpt": "新华社北京6月5日电 中央军委主席习近平日前签署命令，发布《军事设施建设条例》，自2025年8月1日起施行。 条例深入贯彻习近平强军思想，深入贯彻新时代军事战略方针，聚焦服务备战打仗，适应新的领导指挥体制和保障模式，科学规范军事设施建设的基本原则、管理体制、运行机制和工作制度，是军事设施建设工作的重要依据。 条例共11章63条，按照军委管总、战区主战、军种主建的总原则，围绕理顺建设链、管理链、监督链，重点从军事设施建设计划管理、项目审批、工程发包、勘察设计、施工管理、应急建设、安全保密、监督问责等方面，厘清管理权限，优化流程机制，固化实践成果，为提高军事设施建设质量效益和保障能力提供有力法治保",
-      "publishedAt": "2025-06-05T00:00:00.000Z",
+      "sourceId": "cida-standards",
+      "title": "国务院常务会议解读 | 以标准立框架 国常会部署标准体系建设",
+      "url": "https://m.chinadesign.cn/25/202612/3099.html",
+      "excerpt": "工业设计与服务型制造相关标准体系、国常会与部委标准化部署、协会团体标准动态。",
+      "publishedAt": "2026-11-30T16:00:00.000Z",
       "category": "politics",
-      "source": "人民网时政·产业政策筛选",
+      "source": "中国工业设计协会·团体标准",
       "subcategory": "china-policy"
     },
     {
-      "sourceId": "peoples-daily",
-      "title": "中共中央办公厅印发《党组讨论和决定党员处分事项工作程序规定》",
-      "url": "http://politics.people.com.cn/n1/2025/0605/c1001-40494813.html",
-      "excerpt": "新华社北京6月5日电 近日，中共中央办公厅印发《党组讨论和决定党员处分事项工作程序规定》，并发出通知，要求各地区各部门认真遵照执行。 《党组讨论和决定党员处分事项工作程序规定》全文如下。 党组讨论和决定党员处分事项工作程序规定 （2018年11月29日中共中央批准 2018年11月29日中共中央办公厅发布 2025年5月26日中共中央修订 2025年5月26日中共中央办公厅发布） 第一条 为了规范党组讨论和决定党员处分事项，根据《中国共产党党组工作条例》、《中国共产党处分违纪党员批准权限和程序规定》，制定本规定。 第二条 坚持用改革精神和严的标准管党治党，落实党组（含党组性质党委，下同）全面从",
-      "publishedAt": "2025-06-05T00:00:00.000Z",
+      "sourceId": "cida-standards",
+      "title": "新华社：管行业，必须管标准！",
+      "url": "https://m.chinadesign.cn/25/202611/3092.html",
+      "excerpt": "工业设计与服务型制造相关标准体系、国常会与部委标准化部署、协会团体标准动态。",
+      "publishedAt": "2026-11-29T16:00:00.000Z",
       "category": "politics",
-      "source": "人民网时政·产业政策筛选",
+      "source": "中国工业设计协会·团体标准",
       "subcategory": "china-policy"
     },
     {
-      "sourceId": "peoples-daily",
-      "title": "全国人大常委会启动节约能源法执法检查",
-      "url": "http://politics.people.com.cn/n1/2025/0605/c1001-40494812.html",
-      "excerpt": "新华社北京6月5日电 为推动节约能源法全面有效实施，促进更高水平、更高质量做好节能工作，全国人大常委会5日启动节约能源法执法检查。 节约能源法自1998年1月1日实施，并于2007年、2016年、2018年进行了修改。 记者5日从全国人大常委会节约能源法执法检查组第一次全体会议上了解到，为全面深入了解法律实施情况，此次执法检查采取实地检查与委托检查相结合的方式，检查组将赴天津、江苏、湖南、广东、广西、四川等省（区、市）开展实地检查，并委托北京、河北、山西、吉林、上海、重庆等省（市）人大常委会对本行政区域内节约能源法实施情况进行检查。检查组将采取实地检查、听取汇报、组织座谈、典型调研、专题研究、",
-      "publishedAt": "2025-06-05T00:00:00.000Z",
+      "sourceId": "cida-standards",
+      "title": "工业和信息化部服务型制造标准化工作组工业设计项目组在京成立",
+      "url": "https://mp.weixin.qq.com/s/MDRLuK8yjARhU1HTNgzB2g",
+      "excerpt": "工业设计与服务型制造相关标准体系、国常会与部委标准化部署、协会团体标准动态。",
+      "publishedAt": "2026-10-13T16:00:00.000Z",
       "category": "politics",
-      "source": "人民网时政·产业政策筛选",
+      "source": "中国工业设计协会·团体标准",
       "subcategory": "china-policy"
     },
     {
-      "sourceId": "peoples-daily",
-      "title": "优化口岸营商环境没有最好，只有更好（快评）",
-      "url": "http://politics.people.com.cn/n1/2025/0605/c458474-40494441.html",
-      "excerpt": "出台高效举措、优化服务体验、强化硬件设施、搭建高效平台……近年来，海关等职能部门和地方政府密切合作，推出一系列精准有力的政策措施，为激发经营主体活力和助力外贸高质量发展注入强劲动能。 口岸营商环境直接关系到国际贸易的便利程度。优化口岸营商环境，意味着在简化流程、提高效率、降低成本上下功夫。无论是通关时间的缩短，还是报关手续的简化，都显著降低了企业的运营成本，加快了货物的流转速度。 优化口岸营商环境没有最好，只有更好。随着全球贸易格局不断变化，口岸营商环境的优化仍将是一个持续的过程。各地各部门应持续提升政策供给质量，更大程度释放政策效应，推动口岸营商环境向着更加高效、透明、公平、便利的方向发展，",
-      "publishedAt": "2025-06-05T00:00:00.000Z",
+      "sourceId": "cida-standards",
+      "title": "团体标准高质量发展，科技社团如何发力？",
+      "url": "https://mp.weixin.qq.com/s/6S3h3KeE3CwZq1dzKASvwQ?scene=1&click_id=2141755091",
+      "excerpt": "工业设计与服务型制造相关标准体系、国常会与部委标准化部署、协会团体标准动态。",
+      "publishedAt": "2026-06-26T16:00:00.000Z",
       "category": "politics",
-      "source": "人民网时政·产业政策筛选",
+      "source": "中国工业设计协会·团体标准",
       "subcategory": "china-policy"
     },
     {
-      "sourceId": "peoples-daily",
-      "title": "将适老化理念融入“诗与远方”（专家点评）",
-      "url": "http://politics.people.com.cn/n1/2025/0605/c458474-40494428.html",
-      "excerpt": "自驾出行、列车出游和旅居康养成为越来越多老年人的选择。 银发旅游蓬勃发展，推动了旅游产业升级。无论是城镇还是乡村，都在努力完善旅游基础设施和公共文化服务。为了更好满足老年游客的需求，还应开发更多适合老年人的旅游线路和产品，并加强博物馆、美术馆、酒店等场所的适老化改造。从硬件到服务，全社会应共同发力，将适老化理念融入方方面面，助力老有所游、老有所乐。 值得关注的是，老年人也可能因信息不对称而遭遇消费陷阱，还可能因为行程安排不当而水土不服。文化和旅游部门要联合市场监管等部门，从社交平台的旅游广告和招徕资质审查开始，重点规范交通、餐饮、住宿、购物、自费项目、医疗保障和应急救援等服务标准，加强对强买强",
-      "publishedAt": "2025-06-05T00:00:00.000Z",
+      "sourceId": "cida-standards",
+      "title": "国家标准委关于开展团体标准规范发展优质发展试点工作的通知",
+      "url": "https://www.ttbz.org.cn/2052231718266896386.html",
+      "excerpt": "工业设计与服务型制造相关标准体系、国常会与部委标准化部署、协会团体标准动态。",
+      "publishedAt": "2026-05-27T16:00:00.000Z",
       "category": "politics",
-      "source": "人民网时政·产业政策筛选",
+      "source": "中国工业设计协会·团体标准",
       "subcategory": "china-policy"
     },
     {
-      "sourceId": "peoples-daily",
-      "title": "银发旅游，如何适老又悦老？（深阅读·文旅新观察）",
-      "url": "http://politics.people.com.cn/n1/2025/0605/c458474-40494424.html",
-      "excerpt": "新华社记者 王 翔摄 \"> 5月19日，银发游客在上海火车站站台登车，开启康养之旅。 新华社记者 王 翔摄 台儿庄古城景区供图 \"> 台儿庄古城景区线上实景地图截图。 台儿庄古城景区供图 从商务部、文化和旅游部、国铁集团等9单位印发文件鼓励增开银发旅游列车，到中办、国办印发《提振消费专项行动方案》提出积极发展银发旅游，今年以来，银发旅游持续受到关注。 当前，我国已进入老龄化社会。随着经济社会的发展，老年人更加注重生活质量，不少人对休闲旅游等有着强烈的需求。据中国旅游研究院测算，“十四五”末，我国出游率较高、旅游消费较多的低龄健康老年人将逾1亿人。 加强服务保障的银发旅游列车驶向大江南北，景区从",
-      "publishedAt": "2025-06-05T00:00:00.000Z",
+      "sourceId": "cida-standards",
+      "title": "中国工业设计协会关于批准第十批一项团体标准发布的通知",
+      "url": "https://www.ttbz.org.cn/Home/Show/102576",
+      "excerpt": "工业设计与服务型制造相关标准体系、国常会与部委标准化部署、协会团体标准动态。",
+      "publishedAt": "2025-06-19T16:00:00.000Z",
       "category": "politics",
-      "source": "人民网时政·产业政策筛选",
+      "source": "中国工业设计协会·团体标准",
       "subcategory": "china-policy"
     },
     {
-      "sourceId": "peoples-daily",
-      "title": "公证档案管理办法修订 推进公证电子档案信息化建设",
-      "url": "http://politics.people.com.cn/n1/2025/0604/c1001-40494042.html",
-      "excerpt": "记者6月4日从司法部获悉，司法部、国家档案局近日印发新修订的《公证档案管理办法》，进一步推进公证电子档案信息化建设，优化公证档案保管期限，完善公证档案利用规则等。 公证档案是记录公证活动过程的基本载体，是国家档案的重要组成部分，是公证执业监督和质量管理的主要依据。办法完善公证档案管理部门职责任务，明确国务院司法行政机关负责制定全国统一的公证档案工作制度，并与国家档案主管部门对全国公证档案工作进行监督、指导和检查。 在推进公证档案电子化与文书材料归档数字化转型方面，办法设专章明确公证档案信息化建设的整体性要求和原则性规定，规定公证电子档案与传统载体公证档案具有同等效力，倡导推进公证档案数字化，并",
-      "publishedAt": "2025-06-05T00:00:00.000Z",
+      "sourceId": "cida-standards",
+      "title": "中国工业设计协会关于批准第九批三项团体标准发布的通知",
+      "url": "https://www.ttbz.org.cn/Home/Show/100250",
+      "excerpt": "工业设计与服务型制造相关标准体系、国常会与部委标准化部署、协会团体标准动态。",
+      "publishedAt": "2025-04-30T16:00:00.000Z",
       "category": "politics",
-      "source": "人民网时政·产业政策筛选",
+      "source": "中国工业设计协会·团体标准",
       "subcategory": "china-policy"
     },
     {
-      "sourceId": "peoples-daily",
-      "title": "河北县域特色产业集群串珠成链（奋勇争先，决战决胜“十四五”）",
-      "url": "http://politics.people.com.cn/n1/2025/0605/c1001-40494058.html",
-      "excerpt": "安平丝网远销190多个国家和地区，肃宁乐器年产逾百万件……各具优势的县域特色产业，为燕赵大地高质量发展注入澎湃活力。 习近平总书记强调，“发展各具特色的县域经济，培育一批农业强县、工业大县、旅游名县，促进农民群众就近就业增收”。 立足县域产业基础，注重分工协作，错位发展、串珠成链，河北各地强化科技创新和绿色转型，促进县域特色产业集群实现优势互补、共同发展。 创新驱动，推动产业提质升级—— “今年以来，两条生产线满负荷运转，产品大多出口国外市场。”平乡县邢台恒鹏车业有限公司总经理王占营说，这得益于科技创新，“我们攻克了镁合金车架成型技术，成本降低30%、产品减重20%。” 平乡县拥有自行车、童车",
-      "publishedAt": "2025-06-05T00:00:00.000Z",
+      "sourceId": "cida-standards",
+      "title": "中国工业设计协会关于征求《云计算Saas产品界面设计规范》《徒步鞋设计指南》《老人鞋设计指南》《金融产品易读易懂体验度量方法》团体标准意见的通知",
+      "url": "https://www.ttbz.org.cn/Home/Show/98831",
+      "excerpt": "工业设计与服务型制造相关标准体系、国常会与部委标准化部署、协会团体标准动态。",
+      "publishedAt": "2025-04-06T16:00:00.000Z",
       "category": "politics",
-      "source": "人民网时政·产业政策筛选",
+      "source": "中国工业设计协会·团体标准",
       "subcategory": "china-policy"
     },
     {
-      "sourceId": "peoples-daily",
-      "title": "法治力量护航民营经济高质量发展（代表之声）",
-      "url": "http://politics.people.com.cn/n1/2025/0605/c1001-40494139.html",
-      "excerpt": "《中华人民共和国民营经济促进法》颁布施行，令民营企业界广为振奋。这部法律的出台，承载着民营经济人士多年的期盼，回应了经营实践中的痛点、难点问题，必将开启民营经济发展的崭新篇章。 改革开放40多年来，民营经济从小到大、从弱到强，不断发展壮大。我父辈那样老一代民营企业家视法治建设为企业发展根基，呼吁加强法治保障，对民营经济领域法治建设有着深切期盼。上世纪90年代，许多民营企业家为制定乡镇企业法建言献策。从当年的乡镇企业法，到如今的民营经济促进法，映照了我国从推进农村工业化到构建高水平社会主义市场经济体制的深刻变革。 作为一名来自民营企业的全国人大代表，我有幸参与了民营经济促进法的立法过程。去年在草",
-      "publishedAt": "2025-06-05T00:00:00.000Z",
+      "sourceId": "cida-standards",
+      "title": "关于征集专家加入中国工业设计协会标准化工作委员会专家库的通知",
+      "url": "https://m.chinadesign.cn/15/202503/2906.html",
+      "excerpt": "工业设计与服务型制造相关标准体系、国常会与部委标准化部署、协会团体标准动态。",
+      "publishedAt": "2025-03-30T16:00:00.000Z",
       "category": "politics",
-      "source": "人民网时政·产业政策筛选",
+      "source": "中国工业设计协会·团体标准",
       "subcategory": "china-policy"
     },
     {
-      "sourceId": "peoples-daily",
-      "title": "【讲习所·中国与世界】“人不负青山，青山定不负人”",
-      "url": "http://politics.people.com.cn/n1/2025/0604/c1001-40494031.html",
-      "excerpt": "【本期导读】 “青山绿水是无价之宝。”习近平总书记曾深刻指出，“我对生态环境工作历来看得很重。在正定、厦门、宁德、福建、浙江、上海等地工作期间，都把这项工作作为一项重大工作来抓。” 新时代以来，在习近平生态文明思想的科学指引下，“两山”理念已深入人心，从“点绿成金”的红树林到一座座“花果山”，再到走向世界的长汀经验……美丽中国建设迈出重大步伐，生态环境保护发生历史性变化。国际社会认为，中国取得广泛的绿色发展成就，从根本上源于习近平生态文明思想，特别是“两山”理念的指引。在通过绿色转型推动经济可持续发展方面，中国正成为全球可持续发展的典范。 监制：魏静、戴爽、金近 策划：张倩楠 文案：任丽君 编",
-      "publishedAt": "2025-06-04T00:00:00.000Z",
+      "sourceId": "cida-standards",
+      "title": "关于开展2025年度协会团体标准征集工作的通知",
+      "url": "https://m.chinadesign.cn/25/202503/2941.html",
+      "excerpt": "工业设计与服务型制造相关标准体系、国常会与部委标准化部署、协会团体标准动态。",
+      "publishedAt": "2025-03-09T16:00:00.000Z",
       "category": "politics",
-      "source": "人民网时政·产业政策筛选",
+      "source": "中国工业设计协会·团体标准",
       "subcategory": "china-policy"
     },
     {
-      "sourceId": "peoples-daily",
-      "title": "安徽将扩容就业岗位110万个以上",
-      "url": "http://politics.people.com.cn/n1/2025/0604/c458474-40493598.html",
-      "excerpt": "记者近日从安徽省人力资源社会保障厅获悉，去年以来，安徽深入实施“家门口”就业行动，务实推进创业安徽建设，多措并举促进高质量充分就业取得积极成效。今年，安徽还将持续挖潜扩容就业空间，全年挖潜扩容就业岗位110万个以上。 去年以来，安徽就业形势总体稳定，2024年全省城镇新增就业75.95万人，同比增长5.17%。今年1—4月，全省城镇新增就业28.72万人，同比增长1.51%。 据悉，安徽将加快推进创业城市建设，研究制定《关于健全创业支持体系打造创业安徽升级版若干政策》，健全创业培训、创业服务、创业孵化、创业活动等“四位一体”支持体系，推出高效办成个人创业“一件事”，开展“源来好创业”资源对接服",
-      "publishedAt": "2025-06-04T00:00:00.000Z",
+      "sourceId": "cida-standards",
+      "title": "关于对团体标准《智慧养老服务平台通用设计规范 第1部分：智能手机端》《智慧养老服务平台通用设计规范 第2部分：智能音箱端》公开征求意见的通知",
+      "url": "https://www.ttbz.org.cn/Home/Show/97103",
+      "excerpt": "工业设计与服务型制造相关标准体系、国常会与部委标准化部署、协会团体标准动态。",
+      "publishedAt": "2025-02-25T16:00:00.000Z",
       "category": "politics",
-      "source": "人民网时政·产业政策筛选",
+      "source": "中国工业设计协会·团体标准",
       "subcategory": "china-policy"
     },
     {
-      "sourceId": "peoples-daily",
-      "title": "海南出台措施规范涉企行政检查",
-      "url": "http://politics.people.com.cn/n1/2025/0604/c458474-40493589.html",
-      "excerpt": "记者从海南省营商环境建设厅获悉，海南省政府办公厅近日印发《严格规范涉企行政检查的若干措施》，明确涉企行政检查频次、标准等内容，将检查工作置于“阳光”下，着力解决多头、随意、过度检查等问题，该措施将于2025年7月1日起施行。 若干措施共22条，对全链条涉企行政检查进行严格规范。其中规定，无法定依据、未经公布的行政检查事项不得实施，不具备法定资格的组织和个人不得开展行政检查。除特殊重点领域外，对信用评价最高等次企业，同一主管部门日常现场检查原则上一年不超过1次。 若干措施推行“综合查一次”等举措，要求能合并、联合检查的不得重复、多头开展，可通过书面核查等非现场方式监管的，不得入企现场检查，减少对",
-      "publishedAt": "2025-06-04T00:00:00.000Z",
+      "sourceId": "cida-standards",
+      "title": "中国工业设计协会关于批准第八批一项团体标准发布的通知",
+      "url": "https://www.ttbz.org.cn/Home/Show/96614",
+      "excerpt": "工业设计与服务型制造相关标准体系、国常会与部委标准化部署、协会团体标准动态。",
+      "publishedAt": "2025-02-19T16:00:00.000Z",
       "category": "politics",
-      "source": "人民网时政·产业政策筛选",
+      "source": "中国工业设计协会·团体标准",
       "subcategory": "china-policy"
     },
     {
-      "sourceId": "peoples-daily",
-      "title": "社会资源共享 民生实事办实",
-      "url": "http://politics.people.com.cn/n1/2025/0604/c458474-40493562.html",
-      "excerpt": "深入贯彻中央八项规定精神学习教育开展以来，江苏省南通市一体推进学查改，紧盯城市社区基层治理痛点，深入查摆政绩观偏差、工作举措脱离群众等方面突出问题，通过整合资源、集中整改，探索建立“社区合伙人”机制，着力解决群众急难愁盼问题，把学习教育成果转化为推动发展的实际成效。 “社区合伙人”由社区党组织牵头，将专业人才、技能人员、社区能人、企事业单位代表、其他群体等5类治理力量转化为“需求共商、资源共享、治理共担”的“合伙人”，构建起“发现问题—协商方案—认领项目—监督评价”的闭环治理链条。 针对居民提出的电梯“超龄服役”问题，南通如皋市如城街道秀水社区通过与“合伙人”共同“议单”，对辖区江中花园小区的",
-      "publishedAt": "2025-06-04T00:00:00.000Z",
+      "sourceId": "cida-standards",
+      "title": "中国工业设计协会关于下达第十二批三项团体标准立项的通知",
+      "url": "https://www.ttbz.org.cn/Home/Show/96616",
+      "excerpt": "工业设计与服务型制造相关标准体系、国常会与部委标准化部署、协会团体标准动态。",
+      "publishedAt": "2025-02-12T16:00:00.000Z",
       "category": "politics",
-      "source": "人民网时政·产业政策筛选",
+      "source": "中国工业设计协会·团体标准",
       "subcategory": "china-policy"
     },
     {
-      "sourceId": "peoples-daily",
-      "title": "建立清单机制，凝聚新就业群体力量",
-      "url": "http://politics.people.com.cn/n1/2025/0604/c458474-40493554.html",
-      "excerpt": "“以前分拣快递场地小、效率低，还不安全。现在搬进电商物流产业园，宽敞又高效，工作起来安心多了！”近日，江西省宜黄县快递分拣中心的快递员涂才亮谈起工作环境的变化，十分喜悦。 这一变化的背后，是宜黄县以党建引领新业态发展的创新实践。近年来，宜黄县通过建立“规范清单、服务清单、任务清单”三项机制，凝聚新就业群体力量，提升他们的归属感，激发大家参与基层治理的积极性。 宜黄县细化“规范清单”，统筹网信、交通等多部门职能，成立道路运输、快递、外卖等5个行业党委，明确56个成员单位的党建服务事项和56项行业规范管理项目，打造40多个“服务角”、8个“九员驿站”等示范点，实现党的工作全覆盖；优化“服务清单”，",
-      "publishedAt": "2025-06-04T00:00:00.000Z",
+      "sourceId": "cida-standards",
+      "title": "从“设计报价”开始！塑造工业设计行业新生态",
+      "url": "https://mp.weixin.qq.com/s/hx0fl7yIz5w7SQEakdvs1Q",
+      "excerpt": "工业设计与服务型制造相关标准体系、国常会与部委标准化部署、协会团体标准动态。",
+      "publishedAt": "2024-02-21T16:00:00.000Z",
       "category": "politics",
-      "source": "人民网时政·产业政策筛选",
+      "source": "中国工业设计协会·团体标准",
       "subcategory": "china-policy"
     },
     {
-      "sourceId": "peoples-daily",
-      "title": "公布《政务数据共享条例》",
-      "url": "http://politics.people.com.cn/n1/2025/0604/c458474-40493502.html",
-      "excerpt": "国务院总理李强日前签署国务院令，公布《政务数据共享条例》（以下简称《条例》），自2025年8月1日起施行。 《条例》旨在推进政务数据安全有序高效共享利用，提升政府数字化治理能力和政务服务效能，全面建设数字政府。《条例》共8章44条，主要包括以下内容。 一是明确总体要求。规定政务数据共享工作坚持中国共产党的领导，遵循统筹协调、标准统一、依法共享、合理使用、安全可控的原则。细化各级人民政府、政务数据共享主管部门、政府部门及其政务数据共享工作机构的职责。 二是优化目录管理。规定政务数据实行统一目录管理，明确政务数据目录编制、发布以及动态更新等要求。确定政务数据共享属性的分类，禁止擅自增设条件阻碍、影",
-      "publishedAt": "2025-06-04T00:00:00.000Z",
+      "sourceId": "cida-standards",
+      "title": "中国工业设计协会第四批团体标准正式发布！",
+      "url": "https://m.chinadesign.cn/25/202312/2692.html",
+      "excerpt": "工业设计与服务型制造相关标准体系、国常会与部委标准化部署、协会团体标准动态。",
+      "publishedAt": "2023-12-28T16:00:00.000Z",
       "category": "politics",
-      "source": "人民网时政·产业政策筛选",
+      "source": "中国工业设计协会·团体标准",
       "subcategory": "china-policy"
     },
     {
-      "sourceId": "peoples-daily",
-      "title": "公布《政务数据共享条例》",
-      "url": "http://politics.people.com.cn/n1/2025/0604/c1024-40493293.html",
-      "excerpt": "新华社北京6月3日电 国务院总理李强日前签署国务院令，公布《政务数据共享条例》（以下简称《条例》），自2025年8月1日起施行。 《条例》旨在推进政务数据安全有序高效共享利用，提升政府数字化治理能力和政务服务效能，全面建设数字政府。《条例》共8章44条，主要包括以下内容。 一是明确总体要求。规定政务数据共享工作坚持中国共产党的领导，遵循统筹协调、标准统一、依法共享、合理使用、安全可控的原则。细化各级人民政府、政务数据共享主管部门、政府部门及其政务数据共享工作机构的职责。 二是优化目录管理。规定政务数据实行统一目录管理，明确政务数据目录编制、发布以及动态更新等要求。确定政务数据共享属性的分类，禁",
-      "publishedAt": "2025-06-04T00:00:00.000Z",
+      "sourceId": "cida-standards",
+      "title": "国家标准化管理委员会印发《推荐性国家标准采信团体标准暂行规定》，促进团体标准创新成果推广应用",
+      "url": "https://m.chinadesign.cn/25/202308/2590.html",
+      "excerpt": "工业设计与服务型制造相关标准体系、国常会与部委标准化部署、协会团体标准动态。",
+      "publishedAt": "2023-08-20T16:00:00.000Z",
       "category": "politics",
-      "source": "人民网时政·产业政策筛选",
+      "source": "中国工业设计协会·团体标准",
       "subcategory": "china-policy"
     },
     {
-      "sourceId": "peoples-daily",
-      "title": "贵州民族文化焕发新彩",
-      "url": "http://politics.people.com.cn/n1/2025/0604/c1001-40493286.html",
-      "excerpt": "传唱千年的侗族大歌，邂逅动画电影《哪吒之魔童闹海》，迅速走红出圈。 “侗家无字传歌声——口传心授的侗族大歌，很古朴也很时尚。”贵州省黔东南苗族侗族自治州黎平县文体广电旅游局局长唐大才介绍。 贵州有17个世居少数民族，以侗族大歌为代表的民族文化多姿多彩。2021年2月，习近平总书记在贵州考察时指出：“要支持少数民族和民族地区发展特色优势产业，繁荣发展少数民族文化。”今年3月，习近平总书记在贵州考察时指出：“少数民族文化是中华文化不可或缺的组成部分，既要保护有形的村落、民居、特色建筑风貌，传承无形的非物质文化遗产，又要推动其创造性转化、创新性发展，让民族特色在利用中更加鲜亮，不断焕发新的光彩。” ",
-      "publishedAt": "2025-06-04T00:00:00.000Z",
+      "sourceId": "cida-standards",
+      "title": "中共中央 国务院印发《国家标准化发展纲要》",
+      "url": "https://m.chinadesign.cn/25/202110/1871.html",
+      "excerpt": "工业设计与服务型制造相关标准体系、国常会与部委标准化部署、协会团体标准动态。",
+      "publishedAt": "2021-10-10T16:00:00.000Z",
       "category": "politics",
-      "source": "人民网时政·产业政策筛选",
+      "source": "中国工业设计协会·团体标准",
       "subcategory": "china-policy"
     },
     {
-      "sourceId": "peoples-daily",
-      "title": "政务数据共享条例",
-      "url": "http://politics.people.com.cn/n1/2025/0603/c1001-40493247.html",
-      "excerpt": "新华社北京6月3日电 政务数据共享条例 第一章 总则 第一条 为了推进政务数据安全有序高效共享利用，提升政府数字化治理能力和政务服务效能，全面建设数字政府，根据《中华人民共和国网络安全法》、《中华人民共和国数据安全法》、《中华人民共和国个人信息保护法》等法律，制定本条例。 第二条 政府部门和法律、法规授权的具有管理公共事务职能的组织（以下统称政府部门）之间政务数据共享以及相关安全、监督、管理等工作，适用本条例。 第三条 本条例所称政务数据，是指政府部门在依法履行职责过程中收集和产生的各类数据，但不包括属于国家秘密、工作秘密的数据。 本条例所称政务数据共享，是指政府部门因依法履行职责需要，使用其",
-      "publishedAt": "2025-06-03T00:00:00.000Z",
-      "category": "politics",
-      "source": "人民网时政·产业政策筛选",
-      "subcategory": "china-policy"
+      "sourceId": "cida-research",
+      "title": "AI技术在工业设计中的应用专项工作座谈会在杭州成功召开",
+      "url": "https://m.chinadesign.cn/17/202611/3077.html",
+      "excerpt": "工业设计政策解读、领导讲话、行业研究与 AI+设计应用案例。",
+      "publishedAt": "2026-11-11T16:00:00.000Z",
+      "category": "finance",
+      "source": "中国工业设计协会·研究交流",
+      "subcategory": "industry"
     },
     {
-      "sourceId": "peoples-daily",
-      "title": "李强签署国务院令 公布《政务数据共享条例》",
-      "url": "http://politics.people.com.cn/n1/2025/0603/c1024-40493246.html",
-      "excerpt": "新华社北京6月3日电 国务院总理李强日前签署国务院令，公布《政务数据共享条例》（以下简称《条例》），自2025年8月1日起施行。 《条例》旨在推进政务数据安全有序高效共享利用，提升政府数字化治理能力和政务服务效能，全面建设数字政府。《条例》共8章44条，主要包括以下内容。 一是明确总体要求。规定政务数据共享工作坚持中国共产党的领导，遵循统筹协调、标准统一、依法共享、合理使用、安全可控的原则。细化各级人民政府、政务数据共享主管部门、政府部门及其政务数据共享工作机构的职责。 二是优化目录管理。规定政务数据实行统一目录管理，明确政务数据目录编制、发布以及动态更新等要求。确定政务数据共享属性的分类，禁",
-      "publishedAt": "2025-06-03T00:00:00.000Z",
-      "category": "politics",
-      "source": "人民网时政·产业政策筛选",
-      "subcategory": "china-policy"
+      "sourceId": "cida-research",
+      "title": "《国家治理》2026年第16期 | 推动工业设计高质量发展",
+      "url": "https://www.rmlt.com.cn/2026/0901/755249.shtml",
+      "excerpt": "工业设计政策解读、领导讲话、行业研究与 AI+设计应用案例。",
+      "publishedAt": "2026-09-01T16:00:00.000Z",
+      "category": "finance",
+      "source": "中国工业设计协会·研究交流",
+      "subcategory": "industry"
     },
     {
-      "sourceId": "peoples-daily",
-      "title": "多部门发文加强生态文化建设",
-      "url": "http://politics.people.com.cn/n1/2025/0603/c1001-40493149.html",
-      "excerpt": "新华社北京6月3日电（记者高敬）记者3日从生态环境部获悉，生态环境部、文化和旅游部、中国文联、中国作协近日联合印发《关于进一步加强生态文化建设的指导意见》。 这份指导意见提出，进一步加强生态文化建设，建立健全以生态价值观念为准则的生态文化体系，推进生态文化的研究传承、传播推广和转化利用，厚植生态文明建设的内生动力。 生态环境部宣传教育司有关负责人介绍，意见从加强生态文化研究传承、强化生态文化传播推广、推动生态文化转化利用三个方面明确了生态文化建设的主要任务，提出了加强生态文化理论研究和交流、挖掘中华优秀传统生态文化、繁荣生态文艺创作、打造生态文化阵地、推动生态文化出海、倡导绿色低碳生产生活方式",
-      "publishedAt": "2025-06-03T00:00:00.000Z",
-      "category": "politics",
-      "source": "人民网时政·产业政策筛选",
-      "subcategory": "china-policy"
+      "sourceId": "cida-research",
+      "title": "全球设计聚力 赓续工业文明——写在世界工业设计学会成立之时",
+      "url": "https://mp.weixin.qq.com/s/rGLM4YE0QHPtzgEYwyuI2A",
+      "excerpt": "工业设计政策解读、领导讲话、行业研究与 AI+设计应用案例。",
+      "publishedAt": "2026-04-28T16:00:00.000Z",
+      "category": "finance",
+      "source": "中国工业设计协会·研究交流",
+      "subcategory": "industry"
     },
     {
-      "sourceId": "peoples-daily",
-      "title": "把更多“问题清单”变为“履职清单”（干部感言）",
-      "url": "http://politics.people.com.cn/n1/2025/0603/c458474-40492815.html",
-      "excerpt": "当下，数字化正加快赋能政务服务，银川市顺势而为，在设立线下“办不成事”反映窗口的基础上，创新上线“办不成事”掌上反映窗口。用科技赋能民生服务，推动政务服务从“能办”到“好办”再到“智办”。 从简单事项的答复到疑难问题的化解，再到难办事项的办成，这个窗口以“兜底服务”的担当，将那些不容易办的民生诉求纳入服务框架，背后是政务服务体系兼顾“标准化”与“人性化”的有益探索。 小小窗口，大有乾坤。政务服务改革的深度，不仅体现在技术迭代的速度上，更取决于为民解忧的温度。把“办不成”的诉求变成“办得好”的实践，把群众的“问题清单”变为干部的“履职清单”，才能在解决具体问题中持续提升治理效能。 （作者为银川市",
-      "publishedAt": "2025-06-03T00:00:00.000Z",
-      "category": "politics",
-      "source": "人民网时政·产业政策筛选",
-      "subcategory": "china-policy"
+      "sourceId": "cida-research",
+      "title": "设计赋能 智联未来丨AI+工业设计赋能企业新质生产力主题沙龙圆满举办",
+      "url": "https://mp.weixin.qq.com/s/a-1LmpfeUD12hIXAALb6aQ",
+      "excerpt": "工业设计政策解读、领导讲话、行业研究与 AI+设计应用案例。",
+      "publishedAt": "2025-05-27T16:00:00.000Z",
+      "category": "finance",
+      "source": "中国工业设计协会·研究交流",
+      "subcategory": "industry"
     },
     {
-      "sourceId": "peoples-daily",
-      "title": "把更多“问题清单”变为“履职清单”（干部感言）",
-      "url": "http://politics.people.com.cn/n1/2025/0603/c1001-40492490.html",
-      "excerpt": "当下，数字化正加快赋能政务服务，银川市顺势而为，在设立线下“办不成事”反映窗口的基础上，创新上线“办不成事”掌上反映窗口。用科技赋能民生服务，推动政务服务从“能办”到“好办”再到“智办”。 从简单事项的答复到疑难问题的化解，再到难办事项的办成，这个窗口以“兜底服务”的担当，将那些不容易办的民生诉求纳入服务框架，背后是政务服务体系兼顾“标准化”与“人性化”的有益探索。 小小窗口，大有乾坤。政务服务改革的深度，不仅体现在技术迭代的速度上，更取决于为民解忧的温度。把“办不成”的诉求变成“办得好”的实践，把群众的“问题清单”变为干部的“履职清单”，才能在解决具体问题中持续提升治理效能。 （作者为银川市",
-      "publishedAt": "2025-06-03T00:00:00.000Z",
-      "category": "politics",
-      "source": "人民网时政·产业政策筛选",
-      "subcategory": "china-policy"
+      "sourceId": "cida-research",
+      "title": "何人可教授亮相央视CCTV-2：《对话：创新中国行——工业设计：打开美好生活的密码》",
+      "url": "https://m.chinadesign.cn/24/202502/2887.html",
+      "excerpt": "工业设计政策解读、领导讲话、行业研究与 AI+设计应用案例。",
+      "publishedAt": "2025-02-18T16:00:00.000Z",
+      "category": "finance",
+      "source": "中国工业设计协会·研究交流",
+      "subcategory": "industry"
     },
     {
-      "sourceId": "xinhua-politics",
-      "title": "新时代新征程新伟业｜辽芭：培养艺术人才 用“足尖”讲好中国故事",
-      "url": "http://www.news.cn/politics/2022-12/12/c_1129201885.htm",
-      "excerpt": "辽宁芭蕾舞团排练厅，60名十四五岁的学生正在排练大型原创芭蕾舞组诗《榜样》。",
-      "category": "politics",
-      "source": "新华网时政·产业政策筛选",
-      "subcategory": "china-policy"
+      "sourceId": "cida-research",
+      "title": "全国工业和信息化工作会议在京召开，提出推进服务型制造等新业态新模式发展，提升工业设计水平！",
+      "url": "https://m.chinadesign.cn/16/202412/2871.html",
+      "excerpt": "工业设计政策解读、领导讲话、行业研究与 AI+设计应用案例。",
+      "publishedAt": "2024-12-26T16:00:00.000Z",
+      "category": "finance",
+      "source": "中国工业设计协会·研究交流",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "cida-research",
+      "title": "封昌红：发展新质设计力，催生新质生产力，创造美好生活",
+      "url": "https://mp.weixin.qq.com/s/wWGgs9NRSEsl28BG1r__jQ",
+      "excerpt": "工业设计政策解读、领导讲话、行业研究与 AI+设计应用案例。",
+      "publishedAt": "2024-05-14T16:00:00.000Z",
+      "category": "finance",
+      "source": "中国工业设计协会·研究交流",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "cida-research",
+      "title": "人物 | 张福昌：从设计感悟到学科建设",
+      "url": "https://mp.weixin.qq.com/s/lR9Yaivyyga3Nzjomo9mmA",
+      "excerpt": "工业设计政策解读、领导讲话、行业研究与 AI+设计应用案例。",
+      "publishedAt": "2024-04-30T16:00:00.000Z",
+      "category": "finance",
+      "source": "中国工业设计协会·研究交流",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "cida-research",
+      "title": "观点 | 光明日报专栏：人工智能时代，设计教育如何因时而变",
+      "url": "https://mp.weixin.qq.com/s/7-LQ6IJ1iPrqCAD7_qEbQA",
+      "excerpt": "工业设计政策解读、领导讲话、行业研究与 AI+设计应用案例。",
+      "publishedAt": "2024-04-19T16:00:00.000Z",
+      "category": "finance",
+      "source": "中国工业设计协会·研究交流",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "cida-research",
+      "title": "人物 | 柳冠中谈Sora：从看山是山、看山不是山，到一览众山小",
+      "url": "https://mp.weixin.qq.com/s/K6RxqqYPt9foWfeJjL0jkA",
+      "excerpt": "工业设计政策解读、领导讲话、行业研究与 AI+设计应用案例。",
+      "publishedAt": "2024-03-18T16:00:00.000Z",
+      "category": "finance",
+      "source": "中国工业设计协会·研究交流",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "cida-research",
+      "title": "人物 | 黄奇帆：围绕新制造、新服务、新业态推动新质生产力发展",
+      "url": "https://mp.weixin.qq.com/s/7SWEIyNSrwyErE1-rxFj1A",
+      "excerpt": "工业设计政策解读、领导讲话、行业研究与 AI+设计应用案例。",
+      "publishedAt": "2024-03-05T16:00:00.000Z",
+      "category": "finance",
+      "source": "中国工业设计协会·研究交流",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "cida-research",
+      "title": "人物｜中国之声对话单忠德院士：中国制造业如何活血脉、强筋骨？",
+      "url": "https://mp.weixin.qq.com/s/rJOSWR4wjbE08LEDm_ViGw",
+      "excerpt": "工业设计政策解读、领导讲话、行业研究与 AI+设计应用案例。",
+      "publishedAt": "2024-03-04T16:00:00.000Z",
+      "category": "finance",
+      "source": "中国工业设计协会·研究交流",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "cida-research",
+      "title": "中国文化报：人工智能时代，我们该如何设计？",
+      "url": "https://mp.weixin.qq.com/s/lRXEe8iBe4y-lqKy9i46Cw",
+      "excerpt": "工业设计政策解读、领导讲话、行业研究与 AI+设计应用案例。",
+      "publishedAt": "2024-02-28T16:00:00.000Z",
+      "category": "finance",
+      "source": "中国工业设计协会·研究交流",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "cida-research",
+      "title": "《光明日报》专栏对话 | 新质生产力：点燃创新引擎，汇聚澎湃动能",
+      "url": "https://mp.weixin.qq.com/s/weJdo8ohxR7W5E31tX7nPA",
+      "excerpt": "工业设计政策解读、领导讲话、行业研究与 AI+设计应用案例。",
+      "publishedAt": "2024-02-23T16:00:00.000Z",
+      "category": "finance",
+      "source": "中国工业设计协会·研究交流",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "cida-research",
+      "title": "人物 | 祝帅：​人工智能时代的设计美学变革",
+      "url": "https://mp.weixin.qq.com/s/GF286EQ8bBuXYYsUtcymcw",
+      "excerpt": "工业设计政策解读、领导讲话、行业研究与 AI+设计应用案例。",
+      "publishedAt": "2024-02-20T16:00:00.000Z",
+      "category": "finance",
+      "source": "中国工业设计协会·研究交流",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "cida-research",
+      "title": "人物 | 鲁晓波：多维时空交融下的设计选择",
+      "url": "https://mp.weixin.qq.com/s/Q5jPQMJCeI0XbHteA-bTfg",
+      "excerpt": "工业设计政策解读、领导讲话、行业研究与 AI+设计应用案例。",
+      "publishedAt": "2024-01-22T16:00:00.000Z",
+      "category": "finance",
+      "source": "中国工业设计协会·研究交流",
+      "subcategory": "industry"
+    },
+    {
+      "sourceId": "cida-research",
+      "title": "人物 | 罗仕鉴：智能制造时代下的设计建构论",
+      "url": "https://mp.weixin.qq.com/s/WAVLD00wruse5NYFliNjMg",
+      "excerpt": "工业设计政策解读、领导讲话、行业研究与 AI+设计应用案例。",
+      "publishedAt": "2024-01-09T16:00:00.000Z",
+      "category": "finance",
+      "source": "中国工业设计协会·研究交流",
+      "subcategory": "industry"
     }
   ]
 }
