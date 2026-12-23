@@ -54,6 +54,34 @@ async function fetchAll(): Promise<ArticleInput[]> {
   return articles;
 }
 
+/**
+ * Drop duplicate stories that several Chinese sources republish verbatim
+ * (e.g. 中国工业设计协会 行业新闻 vs 团体标准 both carrying the same
+ * 工信部 item). Keyed on category + normalized leading title so the same
+ * story keeps one slot; the newest copy wins.
+ */
+function dedupeByTitle(articles: ArticleInput[]): ArticleInput[] {
+  const kept = new Map<string, ArticleInput>();
+  let dropped = 0;
+  for (const a of articles) {
+    const key = `${a.category}|${(a.title ?? "")
+      .replace(/[\s\p{P}\p{S}]/gu, "")
+      .toLowerCase()
+      .slice(0, 24)}`;
+    const prev = kept.get(key);
+    if (!prev) {
+      kept.set(key, a);
+      continue;
+    }
+    dropped += 1;
+    if ((a.publishedAt?.getTime() ?? 0) > (prev.publishedAt?.getTime() ?? 0)) {
+      kept.set(key, a);
+    }
+  }
+  if (dropped > 0) console.log(`[daily] dropped ${dropped} duplicate titles`);
+  return [...kept.values()];
+}
+
 async function enrichGhTrending(articles: ArticleInput[]): Promise<void> {
   const gh = articles.filter((a) => a.sourceId === "github-trending");
   if (gh.length === 0) return;
@@ -251,7 +279,7 @@ async function main() {
 
   const date = todayKey();
   console.log(`[daily] ${date} — fetching sources…\n`);
-  const articles = await fetchAll();
+  const articles = dedupeByTitle(await fetchAll());
   console.log(`\n[daily] total articles: ${articles.length}`);
   if (articles.length === 0) {
     throw new Error("no articles fetched — aborting");

@@ -19,7 +19,12 @@ export async function fetchSource(source: SourceDef): Promise<RawArticle[]> {
   if (source.id === "linuxdo") return fetchLinuxDo(source.id);
   if (source.id === "attentionvc-ai") return fetchAttentionVc(source.id);
   if (source.id === "huggingface-papers") return fetchHuggingfacePapers(source.id, source.keywords);
-  if (source.id === "cida-policy" || source.id === "cida-industry") {
+  if (
+    source.id === "cida-policy" ||
+    source.id === "cida-industry" ||
+    source.id === "cida-standards" ||
+    source.id === "cida-research"
+  ) {
     return fetchChinaDesignAssociation(source);
   }
   return fetchRss(source.id, source.url, source.category, {

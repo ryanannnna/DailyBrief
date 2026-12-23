@@ -198,7 +198,7 @@ async function callOnce(userPayloadJson: string): Promise<DailyReport> {
           "  - daily_overview: **180-260 字**，按国内政策、产业市场、设计工具/GitHub 的顺序概括",
           "  - tech_briefs: **3-5 条**，优先 design-tools 与 AI 设计/开源工具",
           "  - finance_briefs: **4-6 条**，优先 industry 产业、市场与企业动态",
-          "  - politics_briefs: **3-5 条**，优先 china-policy 国内政策与权威解读",
+          "  - politics_briefs: **4-5 条**，其中至少 3 条来自 china-policy 国内政策与权威解读（政策原文与解读要分条呈现）",
           "  - editor_note: 40-90 字，给出工业设计师可执行的跟进建议",
           "  - keywords: 6-10 个关键词",
           "",
@@ -251,6 +251,45 @@ async function callOnce(userPayloadJson: string): Promise<DailyReport> {
     editor_note: parsed.editor_note ?? "",
     keywords: parsed.keywords ?? [],
   };
+}
+
+/**
+ * Policy is the first thing the reader wants, but LLMs drift toward
+ * whatever headline looks punchiest and sometimes return a single
+ * politics item on a day with dozens of fresh policy hits. Top the
+ * section back up to `floor` from unused china-policy candidates so the
+ * brief never ships with a hollow policy block.
+ */
+function ensurePoliticsFloor(
+  briefs: BriefItem[],
+  candidates: Array<{
+    title: string;
+    url: string;
+    source: string;
+    subcategory: string;
+    excerpt: string;
+    published: string;
+  }>,
+  floor = 3,
+): BriefItem[] {
+  if (briefs.length >= floor) return briefs;
+  const usedUrls = new Set(briefs.map((b) => b.url));
+  const fillers = candidates
+    .filter((c) => c.subcategory === "china-policy" && !usedUrls.has(c.url))
+    .slice(0, floor - briefs.length)
+    .map<BriefItem>((c) => ({
+      title: c.title,
+      url: c.url,
+      source: c.source,
+      summary: c.excerpt || c.title,
+      importance: 6,
+    }));
+  if (fillers.length > 0) {
+    console.log(
+      `[pipeline] politics_briefs had ${briefs.length}, backfilled ${fillers.length} china-policy item(s)`,
+    );
+  }
+  return [...briefs, ...fillers];
 }
 
 export async function generateDailyReport(
@@ -312,5 +351,6 @@ export async function generateDailyReport(
 
   // Max subscription has no per-call token meter — we expose 0 for schema
   // compatibility; consumers should treat 0 as "metric not available".
+  report.politics_briefs = ensurePoliticsFloor(report.politics_briefs, userPayload);
   return { report, tokensUsed: 0 };
 }

@@ -20,7 +20,9 @@
     "category": "tech",
     "subcategory": "design-tools",
     "enabled": true,
-    "locales": ["zh"]
+    "locales": [
+      "zh"
+    ]
   },
   {
     "id": "openscad-releases",
@@ -30,7 +32,9 @@
     "category": "tech",
     "subcategory": "design-tools",
     "enabled": true,
-    "locales": ["zh"]
+    "locales": [
+      "zh"
+    ]
   },
   {
     "id": "cadquery-releases",
@@ -40,7 +44,9 @@
     "category": "tech",
     "subcategory": "design-tools",
     "enabled": true,
-    "locales": ["zh"]
+    "locales": [
+      "zh"
+    ]
   },
   {
     "id": "build123d-releases",
@@ -50,7 +56,9 @@
     "category": "tech",
     "subcategory": "design-tools",
     "enabled": true,
-    "locales": ["zh"]
+    "locales": [
+      "zh"
+    ]
   },
   {
     "id": "kicad-mcp-releases",
@@ -60,7 +68,9 @@
     "category": "tech",
     "subcategory": "design-tools",
     "enabled": true,
-    "locales": ["zh"],
+    "locales": [
+      "zh"
+    ],
     "notes": "AI agent / MCP bridge for electronics CAD; relevant to hardware-oriented industrial design workflows."
   },
   {
@@ -188,7 +198,13 @@
       "zh",
       "en"
     ],
-    "keywords": ["LLM", "agent", "RAG", "reasoning", "coding"],
+    "keywords": [
+      "LLM",
+      "agent",
+      "RAG",
+      "reasoning",
+      "coding"
+    ],
     "notes": "Daily trending papers from HuggingFace. Set keywords to filter; empty array or omit for all papers."
   },
   {
@@ -406,7 +422,9 @@
     "subcategory": "industry",
     "lang": "zh",
     "enabled": true,
-    "locales": ["zh"],
+    "locales": [
+      "zh"
+    ],
     "notes": "工业设计产业、企业、赛事、展会、AI设计与产业链对接动态。"
   },
   {
@@ -418,9 +436,30 @@
     "subcategory": "industry",
     "lang": "zh",
     "enabled": true,
-    "locales": ["zh"],
+    "locales": [
+      "zh"
+    ],
     "fetchLimit": 100,
-    "keywords": ["工业设计", "制造业", "先进制造", "智能制造", "机器人", "硬件", "消费电子", "家电", "汽车", "新能源", "医疗器械", "家居", "消费品", "供应链", "产业链", "产品发布", "人工智能", "AI"]
+    "keywords": [
+      "工业设计",
+      "制造业",
+      "先进制造",
+      "智能制造",
+      "机器人",
+      "硬件",
+      "消费电子",
+      "家电",
+      "汽车",
+      "新能源",
+      "医疗器械",
+      "家居",
+      "消费品",
+      "供应链",
+      "产业链",
+      "产品发布",
+      "人工智能",
+      "AI"
+    ]
   },
   {
     "id": "jiemian-industry",
@@ -431,9 +470,29 @@
     "subcategory": "industry",
     "lang": "zh",
     "enabled": true,
-    "locales": ["zh"],
+    "locales": [
+      "zh"
+    ],
     "fetchLimit": 100,
-    "keywords": ["工业设计", "制造业", "先进制造", "智能制造", "机器人", "消费电子", "家电", "汽车", "新能源", "医疗器械", "家居", "消费品", "供应链", "产业链", "产品", "人工智能", "AI"]
+    "keywords": [
+      "工业设计",
+      "制造业",
+      "先进制造",
+      "智能制造",
+      "机器人",
+      "消费电子",
+      "家电",
+      "汽车",
+      "新能源",
+      "医疗器械",
+      "家居",
+      "消费品",
+      "供应链",
+      "产业链",
+      "产品",
+      "人工智能",
+      "AI"
+    ]
   },
   {
     "id": "tmtpost-industry",
@@ -444,9 +503,28 @@
     "subcategory": "industry",
     "lang": "zh",
     "enabled": true,
-    "locales": ["zh"],
+    "locales": [
+      "zh"
+    ],
     "fetchLimit": 100,
-    "keywords": ["工业设计", "制造业", "智能制造", "机器人", "消费电子", "硬件", "汽车", "新能源", "医疗器械", "家居", "消费品", "供应链", "产业链", "人工智能", "AI", "产品发布"]
+    "keywords": [
+      "工业设计",
+      "制造业",
+      "智能制造",
+      "机器人",
+      "消费电子",
+      "硬件",
+      "汽车",
+      "新能源",
+      "医疗器械",
+      "家居",
+      "消费品",
+      "供应链",
+      "产业链",
+      "人工智能",
+      "AI",
+      "产品发布"
+    ]
   },
   {
     "id": "bloomberg-markets",
@@ -509,9 +587,27 @@
     "subcategory": "industry",
     "lang": "zh",
     "enabled": true,
-    "locales": ["zh"],
+    "locales": [
+      "zh"
+    ],
     "fetchLimit": 100,
-    "keywords": ["中国制造", "制造业", "工业", "消费", "供应链", "产业链", "汽车", "科技", "人工智能", "机器人", "医疗", "家居", "设计", "出口", "企业"]
+    "keywords": [
+      "中国制造",
+      "制造业",
+      "工业",
+      "消费",
+      "供应链",
+      "产业链",
+      "汽车",
+      "科技",
+      "人工智能",
+      "机器人",
+      "医疗",
+      "家居",
+      "设计",
+      "出口",
+      "企业"
+    ]
   },
   {
     "id": "yahoo-finance",
@@ -627,9 +723,34 @@
     "subcategory": "industry",
     "lang": "zh",
     "enabled": true,
-    "locales": ["zh"],
+    "locales": [
+      "zh"
+    ],
     "fetchLimit": 100,
-    "keywords": ["工业设计", "研发设计", "制造业", "先进制造", "智能制造", "工业互联网", "消费品", "轻工业", "家电", "汽车", "机器人", "医疗器械", "产业链", "供应链", "消费", "企业", "市场", "人工智能", "数字化转型", "服务型制造", "产品质量", "知识产权"]
+    "keywords": [
+      "工业设计",
+      "研发设计",
+      "制造业",
+      "先进制造",
+      "智能制造",
+      "工业互联网",
+      "消费品",
+      "轻工业",
+      "家电",
+      "汽车",
+      "机器人",
+      "医疗器械",
+      "产业链",
+      "供应链",
+      "消费",
+      "企业",
+      "市场",
+      "人工智能",
+      "数字化转型",
+      "服务型制造",
+      "产品质量",
+      "知识产权"
+    ]
   },
   {
     "id": "wallstreetcn",
@@ -652,7 +773,9 @@
     "subcategory": "china-policy",
     "lang": "zh",
     "enabled": true,
-    "locales": ["zh"],
+    "locales": [
+      "zh"
+    ],
     "notes": "国家与地方工业设计、智能制造、消费品升级、标准、人才职称和知识产权政策聚合。"
   },
   {
@@ -753,10 +876,31 @@
     "category": "politics",
     "subcategory": "china-policy",
     "lang": "zh",
-    "enabled": true,
-    "locales": ["zh"],
+    "enabled": false,
+    "locales": [
+      "zh"
+    ],
     "fetchLimit": 100,
-    "keywords": ["工业设计", "研发设计", "制造业", "新型工业化", "智能制造", "人工智能", "消费品", "轻工业", "中小企业", "标准", "知识产权", "专利", "人才", "产业", "数字化", "绿色", "质量"]
+    "keywords": [
+      "工业设计",
+      "研发设计",
+      "制造业",
+      "新型工业化",
+      "智能制造",
+      "人工智能",
+      "消费品",
+      "轻工业",
+      "中小企业",
+      "标准",
+      "知识产权",
+      "专利",
+      "人才",
+      "产业",
+      "数字化",
+      "绿色",
+      "质量"
+    ],
+    "notes": " [已停用：feed 返回陈旧旧稿、命中率低]"
   },
   {
     "id": "people-world",
@@ -777,10 +921,31 @@
     "category": "politics",
     "subcategory": "china-policy",
     "lang": "zh",
-    "enabled": true,
-    "locales": ["zh"],
+    "enabled": false,
+    "locales": [
+      "zh"
+    ],
     "fetchLimit": 100,
-    "keywords": ["工业设计", "研发设计", "制造业", "新型工业化", "智能制造", "人工智能", "消费品", "轻工业", "中小企业", "标准", "知识产权", "专利", "人才", "产业链", "数字化", "绿色转型", "产品质量"]
+    "keywords": [
+      "工业设计",
+      "研发设计",
+      "制造业",
+      "新型工业化",
+      "智能制造",
+      "人工智能",
+      "消费品",
+      "轻工业",
+      "中小企业",
+      "标准",
+      "知识产权",
+      "专利",
+      "人才",
+      "产业链",
+      "数字化",
+      "绿色转型",
+      "产品质量"
+    ],
+    "notes": " [已停用：feed 返回陈旧旧稿、命中率低]"
   },
   {
     "id": "rfa-chinese",
@@ -792,5 +957,33 @@
     "locales": [
       "zh"
     ]
+  },
+  {
+    "id": "cida-standards",
+    "name": "中国工业设计协会·团体标准",
+    "type": "scrape",
+    "url": "https://m.chinadesign.cn/25/index.html",
+    "category": "politics",
+    "subcategory": "china-policy",
+    "lang": "zh",
+    "enabled": true,
+    "locales": [
+      "zh"
+    ],
+    "notes": "工业设计与服务型制造相关标准体系、国常会与部委标准化部署、协会团体标准动态。"
+  },
+  {
+    "id": "cida-research",
+    "name": "中国工业设计协会·研究交流",
+    "type": "scrape",
+    "url": "https://m.chinadesign.cn/24/index.html",
+    "category": "finance",
+    "subcategory": "industry",
+    "lang": "zh",
+    "enabled": true,
+    "locales": [
+      "zh"
+    ],
+    "notes": "工业设计政策解读、领导讲话、行业研究与 AI+设计应用案例。"
   }
 ]
