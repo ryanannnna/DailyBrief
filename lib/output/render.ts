@@ -24,12 +24,15 @@ import {
  * this object so adding a third locale = adding one more table.
  */
 const TEXTS_ZH = {
-  siteTitle: "每日简报",
-  catTech: "技术动态",
-  catFinance: "财经要点",
-  catPolitics: "时政观察",
+  siteTitle: "工业设计师每日简报",
+  catTech: "工具与 GitHub",
+  catFinance: "产业与市场",
+  catPolitics: "政策与解读",
   catTrading: "市场行情",
   catCommunity: "社区讨论",
+  subChinaPolicy: "国内政策与解读",
+  subIndustry: "产业市场与企业",
+  subDesignTools: "设计工具 / GitHub",
   subAiNews: "AI 媒体",
   subTrendingPapers: "热门论文",
   subXViral: "X 推文",
@@ -73,12 +76,15 @@ const TEXTS_ZH = {
 };
 
 const TEXTS_EN: typeof TEXTS_ZH = {
-  siteTitle: "Daily Brief",
-  catTech: "Tech",
-  catFinance: "Finance",
-  catPolitics: "World",
+  siteTitle: "Industrial Design Daily Brief",
+  catTech: "Tools & GitHub",
+  catFinance: "Industry & Market",
+  catPolitics: "Policy & Interpretation",
   catTrading: "Markets",
   catCommunity: "Community",
+  subChinaPolicy: "China Policy",
+  subIndustry: "Industry & Companies",
+  subDesignTools: "Design Tools / GitHub",
   subAiNews: "AI Media",
   subTrendingPapers: "Trending Papers",
   subXViral: "X Viral",
@@ -171,15 +177,24 @@ const SUBCATEGORY_ORDER: Partial<Record<Category, string[]>> = {
   // Locale filtering at registry level decides which actually appears:
   // zh mode keeps cn-community (V2EX / LinuxDo); en mode keeps
   // overseas-community (Hacker News / r/stocks).
-  tech: ["github-trending", "trending-papers", "x-viral", "ai-news", "cn-community", "overseas-community"],
-  finance: ["news"],
-  politics: ["world"],
+  tech: ["design-tools", "github-trending", "trending-papers", "x-viral", "ai-news", "cn-community", "overseas-community"],
+  finance: ["industry", "news"],
+  politics: ["china-policy", "world"],
 };
 
-const TECH_MAIN_SUBS = new Set(["github-trending", "trending-papers", "x-viral", "ai-news"]);
+const TECH_MAIN_SUBS = new Set([
+  "design-tools",
+  "github-trending",
+  "trending-papers",
+  "x-viral",
+  "ai-news",
+]);
 const TECH_COMMUNITY_SUBS = new Set(["cn-community", "overseas-community"]);
 
 const SUBCATEGORY_LABELS: Record<string, string> = {
+  "china-policy": STR.subChinaPolicy,
+  industry: STR.subIndustry,
+  "design-tools": STR.subDesignTools,
   "github-trending": "GitHub Trending",
   "trending-papers": STR.subTrendingPapers,
   "cn-community": STR.subCnCommunity,
@@ -239,9 +254,12 @@ function displayLimitFor(
  * Exported so daily.ts can read the cap to keep enrichment in sync.
  */
 export const MERGED_SUBGROUP_LIMITS: Record<string, number> = {
+  "tech:design-tools": 12,
   "tech:ai-news": 15,
+  "finance:industry": 18,
   "finance:news": 12,
-  "politics:world": 15,
+  "politics:china-policy": 18,
+  "politics:world": 12,
 };
 
 /**

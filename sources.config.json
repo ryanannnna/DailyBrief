@@ -13,6 +13,57 @@
     ]
   },
   {
+    "id": "freecad-releases",
+    "name": "FreeCAD Releases",
+    "type": "rss",
+    "url": "https://github.com/FreeCAD/FreeCAD/releases.atom",
+    "category": "tech",
+    "subcategory": "design-tools",
+    "enabled": true,
+    "locales": ["zh"]
+  },
+  {
+    "id": "openscad-releases",
+    "name": "OpenSCAD Releases",
+    "type": "rss",
+    "url": "https://github.com/openscad/openscad/releases.atom",
+    "category": "tech",
+    "subcategory": "design-tools",
+    "enabled": true,
+    "locales": ["zh"]
+  },
+  {
+    "id": "cadquery-releases",
+    "name": "CadQuery Releases",
+    "type": "rss",
+    "url": "https://github.com/CadQuery/cadquery/releases.atom",
+    "category": "tech",
+    "subcategory": "design-tools",
+    "enabled": true,
+    "locales": ["zh"]
+  },
+  {
+    "id": "build123d-releases",
+    "name": "build123d Releases",
+    "type": "rss",
+    "url": "https://github.com/gumyr/build123d/releases.atom",
+    "category": "tech",
+    "subcategory": "design-tools",
+    "enabled": true,
+    "locales": ["zh"]
+  },
+  {
+    "id": "kicad-mcp-releases",
+    "name": "KiCAD MCP Releases",
+    "type": "rss",
+    "url": "https://github.com/mixelpixx/KiCAD-MCP-Server/releases.atom",
+    "category": "tech",
+    "subcategory": "design-tools",
+    "enabled": true,
+    "locales": ["zh"],
+    "notes": "AI agent / MCP bridge for electronics CAD; relevant to hardware-oriented industrial design workflows."
+  },
+  {
     "id": "v2ex-hot",
     "name": "V2EX",
     "type": "api",
@@ -347,6 +398,57 @@
     ]
   },
   {
+    "id": "cida-industry",
+    "name": "中国工业设计协会·产业动态",
+    "type": "scrape",
+    "url": "https://m.chinadesign.cn/16/index.html",
+    "category": "finance",
+    "subcategory": "industry",
+    "lang": "zh",
+    "enabled": true,
+    "locales": ["zh"],
+    "notes": "工业设计产业、企业、赛事、展会、AI设计与产业链对接动态。"
+  },
+  {
+    "id": "huxiu-industry",
+    "name": "虎嗅·制造与消费筛选",
+    "type": "rss",
+    "url": "https://www.huxiu.com/rss/0.xml",
+    "category": "finance",
+    "subcategory": "industry",
+    "lang": "zh",
+    "enabled": true,
+    "locales": ["zh"],
+    "fetchLimit": 100,
+    "keywords": ["工业设计", "制造业", "先进制造", "智能制造", "机器人", "硬件", "消费电子", "家电", "汽车", "新能源", "医疗器械", "家居", "消费品", "供应链", "产业链", "产品发布", "人工智能", "AI"]
+  },
+  {
+    "id": "jiemian-industry",
+    "name": "界面新闻·产业与消费筛选",
+    "type": "rss",
+    "url": "https://a.jiemian.com/index.php?m=article&a=rss",
+    "category": "finance",
+    "subcategory": "industry",
+    "lang": "zh",
+    "enabled": true,
+    "locales": ["zh"],
+    "fetchLimit": 100,
+    "keywords": ["工业设计", "制造业", "先进制造", "智能制造", "机器人", "消费电子", "家电", "汽车", "新能源", "医疗器械", "家居", "消费品", "供应链", "产业链", "产品", "人工智能", "AI"]
+  },
+  {
+    "id": "tmtpost-industry",
+    "name": "钛媒体·科技产业筛选",
+    "type": "rss",
+    "url": "https://www.tmtpost.com/rss.xml",
+    "category": "finance",
+    "subcategory": "industry",
+    "lang": "zh",
+    "enabled": true,
+    "locales": ["zh"],
+    "fetchLimit": 100,
+    "keywords": ["工业设计", "制造业", "智能制造", "机器人", "消费电子", "硬件", "汽车", "新能源", "医疗器械", "家居", "消费品", "供应链", "产业链", "人工智能", "AI", "产品发布"]
+  },
+  {
     "id": "bloomberg-markets",
     "name": "Bloomberg Markets",
     "type": "rss",
@@ -400,15 +502,16 @@
   },
   {
     "id": "ftchinese-news",
-    "name": "FT中文网",
+    "name": "FT中文网·产业企业筛选",
     "type": "rss",
     "url": "https://www.ftchinese.com/rss/news",
     "category": "finance",
-    "subcategory": "news",
-    "enabled": false,
-    "locales": [
-      "zh"
-    ]
+    "subcategory": "industry",
+    "lang": "zh",
+    "enabled": true,
+    "locales": ["zh"],
+    "fetchLimit": 100,
+    "keywords": ["中国制造", "制造业", "工业", "消费", "供应链", "产业链", "汽车", "科技", "人工智能", "机器人", "医疗", "家居", "设计", "出口", "企业"]
   },
   {
     "id": "yahoo-finance",
@@ -517,15 +620,16 @@
   },
   {
     "id": "people-finance",
-    "name": "人民网财经",
+    "name": "人民网财经·制造消费筛选",
     "type": "rss",
     "url": "http://www.people.com.cn/rss/finance.xml",
     "category": "finance",
-    "subcategory": "news",
-    "enabled": false,
-    "locales": [
-      "zh"
-    ]
+    "subcategory": "industry",
+    "lang": "zh",
+    "enabled": true,
+    "locales": ["zh"],
+    "fetchLimit": 100,
+    "keywords": ["工业设计", "研发设计", "制造业", "先进制造", "智能制造", "工业互联网", "消费品", "轻工业", "家电", "汽车", "机器人", "医疗器械", "产业链", "供应链", "消费", "企业", "市场", "人工智能", "数字化转型", "服务型制造", "产品质量", "知识产权"]
   },
   {
     "id": "wallstreetcn",
@@ -538,6 +642,18 @@
     "locales": [
       "zh"
     ]
+  },
+  {
+    "id": "cida-policy",
+    "name": "中国工业设计协会·政策解读",
+    "type": "scrape",
+    "url": "https://m.chinadesign.cn/23/index.html",
+    "category": "politics",
+    "subcategory": "china-policy",
+    "lang": "zh",
+    "enabled": true,
+    "locales": ["zh"],
+    "notes": "国家与地方工业设计、智能制造、消费品升级、标准、人才职称和知识产权政策聚合。"
   },
   {
     "id": "bbc-world",
@@ -631,14 +747,16 @@
   },
   {
     "id": "peoples-daily",
-    "name": "人民网时政",
+    "name": "人民网时政·产业政策筛选",
     "type": "rss",
     "url": "http://www.people.com.cn/rss/politics.xml",
     "category": "politics",
-    "enabled": false,
-    "locales": [
-      "zh"
-    ]
+    "subcategory": "china-policy",
+    "lang": "zh",
+    "enabled": true,
+    "locales": ["zh"],
+    "fetchLimit": 100,
+    "keywords": ["工业设计", "研发设计", "制造业", "新型工业化", "智能制造", "人工智能", "消费品", "轻工业", "中小企业", "标准", "知识产权", "专利", "人才", "产业", "数字化", "绿色", "质量"]
   },
   {
     "id": "people-world",
@@ -653,14 +771,16 @@
   },
   {
     "id": "xinhua-politics",
-    "name": "新华网时政",
+    "name": "新华网时政·产业政策筛选",
     "type": "rss",
     "url": "http://www.xinhuanet.com/politics/news_politics.xml",
     "category": "politics",
-    "enabled": false,
-    "locales": [
-      "zh"
-    ]
+    "subcategory": "china-policy",
+    "lang": "zh",
+    "enabled": true,
+    "locales": ["zh"],
+    "fetchLimit": 100,
+    "keywords": ["工业设计", "研发设计", "制造业", "新型工业化", "智能制造", "人工智能", "消费品", "轻工业", "中小企业", "标准", "知识产权", "专利", "人才", "产业链", "数字化", "绿色转型", "产品质量"]
   },
   {
     "id": "rfa-chinese",

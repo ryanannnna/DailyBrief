@@ -46,6 +46,11 @@ export interface SourceDef {
    * Omit or leave empty to return all items unfiltered.
    */
   keywords?: string[];
+  /**
+   * Maximum number of feed entries to inspect before keyword filtering.
+   * Defaults to 30 for ordinary feeds and 100 when keywords are configured.
+   */
+  fetchLimit?: number;
 }
 
 export interface RawArticle {
@@ -55,6 +60,8 @@ export interface RawArticle {
   excerpt?: string;
   publishedAt?: Date;
   category: Category;
+  /** Registry subcategory, attached after fetching for AI payload selection. */
+  subcategory?: string;
   /**
    * LLM-generated summary in the active REPORT_LOCALE language. For zh
    * reports this is the Chinese translation/summary of an English source;

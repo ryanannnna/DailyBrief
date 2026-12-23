@@ -46,9 +46,9 @@ export interface ArticleInput extends RawArticle {
 }
 
 const PER_CATEGORY_LIMIT: Record<Category, number> = {
-  tech: 25,
-  finance: 20,
-  politics: 15,
+  tech: 30,
+  finance: 28,
+  politics: 22,
 };
 
 const MAX_AGE_DAYS = 14;
@@ -194,15 +194,16 @@ async function callOnce(userPayloadJson: string): Promise<DailyReport> {
           "你的任务：根据下方候选新闻，生成一份当日简报，**响应必须是一个合法 JSON 对象**——以 `{` 开头，以 `}` 结尾，不要 markdown / 不要代码围栏 / 不要任何解释。",
           "",
           "JSON 必须包含全部字段且不能为空（briefs 数组按 system prompt 规定的条数填充）：",
-          "  - hero_headline: 10-25 字的当日一句话头条",
-          "  - daily_overview: **150-220 字** 的当日总览段落，一段话覆盖技术 / 财经 / 时政 的核心信号，让读者一眼抓住全貌",
-          "  - tech_briefs: **3-5 条** 科技 BriefItem",
-          "  - finance_briefs: **3-5 条** 财经 BriefItem",
-          "  - politics_briefs: **2-3 条** 时政 BriefItem",
-          "  - editor_note: 30-60 字的编辑短评",
-          "  - keywords: 5-8 个关键词",
+          "  - hero_headline: 12-28 字，突出工业设计行业最重要变化",
+          "  - daily_overview: **180-260 字**，按国内政策、产业市场、设计工具/GitHub 的顺序概括",
+          "  - tech_briefs: **3-5 条**，优先 design-tools 与 AI 设计/开源工具",
+          "  - finance_briefs: **4-6 条**，优先 industry 产业、市场与企业动态",
+          "  - politics_briefs: **3-5 条**，优先 china-policy 国内政策与权威解读",
+          "  - editor_note: 40-90 字，给出工业设计师可执行的跟进建议",
+          "  - keywords: 6-10 个关键词",
           "",
-          "BriefItem 字段：title、url（必须从候选条目原样选取）、source、summary、importance(1-10)。",
+          "候选条目的 subcategory 用于判断栏目优先级；url 必须从候选条目原样选取。",
+          "BriefItem 字段：title、url、source、summary、importance(1-10)。",
           "**引号规则（重要！）**：JSON 字符串内的中文引用请使用**中文全角引号**「」或者 “”，**绝对不要**用英文双引号 \" —— 那会导致 JSON 解析失败。例：写 商务部回应「内卷」 而不是 商务部回应\"内卷\"。",
           "不要使用单引号、不要末尾多余逗号。",
           "",
@@ -273,6 +274,7 @@ export async function generateDailyReport(
     url: a.url,
     source: a.source,
     category: a.category,
+    subcategory: a.subcategory ?? "",
     excerpt: (a.excerpt ?? "").slice(0, 200),
     published: a.publishedAt?.toISOString() ?? "",
   }));

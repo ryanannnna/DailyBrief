@@ -25,9 +25,17 @@ export async function fetchRss(
   sourceId: string,
   url: string,
   category: Category,
-  options: { limit?: number; useCurl?: boolean } = {},
+  options: {
+    limit?: number;
+    useCurl?: boolean;
+    keywords?: string[];
+  } = {},
 ): Promise<RawArticle[]> {
-  const limit = options.limit ?? 30;
+  const keywords = options.keywords
+    ?.map((k) => k.trim().toLowerCase())
+    .filter(Boolean);
+  const limit =
+    options.limit ?? (keywords && keywords.length > 0 ? 100 : 30);
   const proxyConfigured = Boolean(
     process.env.HTTPS_PROXY?.trim() ||
       process.env.https_proxy?.trim() ||
@@ -45,7 +53,7 @@ export async function fetchRss(
     feed = await parser.parseURL(url);
   }
 
-  return (feed.items ?? [])
+  const articles = (feed.items ?? [])
     .slice(0, limit)
     .map((item) => ({
       sourceId,
@@ -59,4 +67,11 @@ export async function fetchRss(
       category,
     }))
     .filter((a) => a.title && a.url);
+
+  if (!keywords || keywords.length === 0) return articles;
+
+  return articles.filter((a) => {
+    const haystack = `${a.title}\n${a.excerpt ?? ""}`.toLowerCase();
+    return keywords.some((keyword) => haystack.includes(keyword));
+  });
 }
