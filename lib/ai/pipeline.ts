@@ -260,6 +260,33 @@ async function callOnce(userPayloadJson: string): Promise<DailyReport> {
  * section back up to `floor` from unused china-policy candidates so the
  * brief never ships with a hollow policy block.
  */
+const DESIGN_RELEVANCE = [
+  "工业设计",
+  "研发设计",
+  "设计",
+  "制造业",
+  "新型工业化",
+  "智能制造",
+  "人工智能",
+  "消费品",
+  "轻工业",
+  "装备",
+  "标准",
+  "知识产权",
+  "专利",
+  "职称",
+  "人才",
+  "质量",
+  "产业链",
+  "中小企业",
+  "数字化转型",
+  "绿色",
+];
+
+function designRelevance(title: string): number {
+  return DESIGN_RELEVANCE.reduce((n, kw) => (title.includes(kw) ? n + 1 : n), 0);
+}
+
 function ensurePoliticsFloor(
   briefs: BriefItem[],
   candidates: Array<{
@@ -276,8 +303,12 @@ function ensurePoliticsFloor(
   const usedUrls = new Set(briefs.map((b) => b.url));
   const fillers = candidates
     .filter((c) => c.subcategory === "china-policy" && !usedUrls.has(c.url))
+    .map((c) => ({ c, score: designRelevance(c.title) }))
+    // Relevance first, then the candidate's existing (recency-ordered) position.
+    .sort((a, b) => b.score - a.score)
+    .filter(({ score }) => score > 0)
     .slice(0, floor - briefs.length)
-    .map<BriefItem>((c) => ({
+    .map<BriefItem>(({ c }) => ({
       title: c.title,
       url: c.url,
       source: c.source,
