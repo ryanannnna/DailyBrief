@@ -1,0 +1,73 @@
+name: AI Service
+
+# 队列式 AI 小接口：
+#   仓储 app-queue 分支的 app/queue/<id>.json 是任务；
+#   处理完把结果写到 gh-pages 分支的 app/results/<id>.json，供网页端读取。
+on:
+  push:
+    branches: [app-queue]
+    paths:
+      - "app/queue/**.json"
+  workflow_dispatch:
+  schedule:
+    - cron: "*/20 * * * *"
+
+concurrency:
+  group: ai-service
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    if: ${{ !contains(github.event.head_commit.message, '[skip ai]') }}
+    steps:
+      - name: Checkout queue branch
+        uses: actions/checkout@v4
+        with:
+          ref: app-queue
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Process queue with DeepSeek
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DEEPSEEK_MODEL: ${{ vars.DEEPSEEK_MODEL || 'deepseek-chat' }}
+          QUEUE_DIR: app/queue
+          OUT_DIR: out/app/results
+          MAX_ITEMS: "12"
+        run: node scripts/ai-worker.mjs
+
+      - name: Publish results to gh-pages
+        run: |
+          set -e
+          if [ -z "$(ls -A out/app/results 2>/dev/null)" ]; then
+            echo "没有新结果，跳过发布"
+            exit 0
+          fi
+          git config user.name "ai-service"
+          git config user.email "ai-service@users.noreply.github.com"
+          git worktree add ../pages gh-pages
+          mkdir -p ../pages/app/results
+          cp out/app/results/*.json ../pages/app/results/
+          cd ../pages
+          git add app/results
+          git commit -m "ai: results $(date -u +%FT%TZ)"
+          git pull --rebase origin gh-pages || true
+          git push origin HEAD:gh-pages
+
+      - name: Clear processed queue
+        run: |
+          set -e
+          if [ -z "$(git status --porcelain app/queue)" ]; then
+            echo "队列没有变化"
+            exit 0
+          fi
+          git add -A app/queue
+          git commit -m "ai: clear processed queue [skip ai]"
+          git push origin app-queue
