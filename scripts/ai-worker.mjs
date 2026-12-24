@@ -3,7 +3,7 @@
  * 调用 DeepSeek（key 只存在仓库 Secrets），把结果写到 out/app/results/<id>.json。
  *
  * 任务格式（app/queue/<id>.json）：
- *   { "id": "xxx", "task": "classify|summarize|extract", "payload": { title, content, url, kind } }
+ *   { "id": "xxx", "task": "classify|summarize|extract|ocr|weekly", "payload": { title, content, url, kind } }
  * 结果格式：
  *   { "id": "xxx", "task": "...", "ok": true, "data": {...}, "ts": "ISO" }
  */
@@ -37,6 +37,11 @@ const TASK_PROMPTS = {
 输出 JSON：
 {"cards":[{"q":"问题或前半句提示","a":"答案或需要补全的后半句"}]}
 要求：3-6 张；每张只考一个点；问题要能独立看懂；答案 15-80 字，必须来自原文信息，不要臆造。`,
+
+  weekly: `任务：基于用户一周的新知、反思、收录和复习记录，生成周报洞察。只使用输入中的事实，不编造政策、数据、书名或经历；证据不足时明确说“记录不足”。
+输出 JSON：
+{"summary":"120 字内整体脉络，指出本周关注重心和未闭环之处","themes":[{"name":"主题名","takeaway":"结合多条记录得到的判断，80 字内","evidence":"对应的标题或关键词"}],"actions":["2-4 个下周可执行动作，具体到作品、调研、整理或验证"],"questions":["2-3 个值得继续验证的问题"]}
+要求：用户是工业设计师，优先联系设计方法、结构工艺、行业政策、市场观察、AI 工具和作品集/项目表达；不要空泛鸡汤。`,
 };
 
 function bad(msg) {
@@ -58,7 +63,9 @@ function extractJson(text) {
 }
 
 async function callDeepSeek(task, payload) {
-  const user = `笔记类型：${payload.kind || "note"}
+  const user = task === "weekly"
+    ? `周报周期：${payload.range || "(未指定)"}\n以下是本周结构化记录：\n${(payload.digest || "").slice(0, 14000)}\n\n${TASK_PROMPTS[task]}`
+    : `笔记类型：${payload.kind || "note"}
 标题：${payload.title || "(无)"}
 原文链接：${payload.url || "(无)"}
 正文：
@@ -74,8 +81,8 @@ ${TASK_PROMPTS[task]}`;
     },
     body: JSON.stringify({
       model: MODEL,
-      temperature: 0.3,
-      max_tokens: 1200,
+      temperature: task === "weekly" ? 0.4 : 0.3,
+      max_tokens: task === "weekly" ? 2200 : 1200,
       response_format: { type: "json_object" },
       messages: [
         { role: "system", content: SYSTEM },
@@ -215,6 +222,21 @@ function normalize(task, data) {
         .map((c) => ({ q: String(c.q).slice(0, 200), a: String(c.a).slice(0, 400) })),
     };
   }
+  if (task === "weekly") {
+    const themes = Array.isArray(data.themes) ? data.themes : [];
+    return {
+      summary: typeof data.summary === "string" ? data.summary.slice(0, 500) : "",
+      themes: themes.slice(0, 4).map((t) => typeof t === "string"
+        ? { name: "主题", takeaway: t.slice(0, 400), evidence: "" }
+        : {
+            name: String(t?.name || "主题").slice(0, 60),
+            takeaway: String(t?.takeaway || t?.point || "").slice(0, 500),
+            evidence: String(t?.evidence || "").slice(0, 200),
+          }).filter((t) => t.takeaway),
+      actions: Array.isArray(data.actions) ? data.actions.slice(0, 5).map(String).map((x) => x.slice(0, 240)) : [],
+      questions: Array.isArray(data.questions) ? data.questions.slice(0, 4).map(String).map((x) => x.slice(0, 240)) : [],
+    };
+  }
   return data;
 }
 
@@ -232,7 +254,7 @@ async function readQueue() {
       const raw = JSON.parse(await fs.readFile(full, "utf8"));
       const id = String(raw.id || name.replace(/\.json$/, ""));
       if (!/^[A-Za-z0-9_-]{4,48}$/.test(id)) throw new Error("bad id");
-      if (!["classify", "summarize", "cards", "extract", "ocr"].includes(raw.task)) throw new Error("bad task");
+      if (!["classify", "summarize", "cards", "extract", "ocr", "weekly"].includes(raw.task)) throw new Error("bad task");
       items.push({ id, task: raw.task, payload: raw.payload || {}, file: full });
     } catch (e) {
       console.warn(`[skip] ${name}: ${e.message}`);
