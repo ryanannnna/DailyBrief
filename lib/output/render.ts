@@ -410,10 +410,18 @@ export function groupRaw(
           if (subcatOf.get(id) === subId) flat.push(...b.items);
         }
         if (flat.length === 0) continue;
-        flat.sort(
-          (a, b) =>
-            (b.publishedAt?.getTime() ?? 0) - (a.publishedAt?.getTime() ?? 0),
-        );
+        // 国内时政：部委级一手政策源（工信部 / 中国政府网 / 行业协会）优先，
+        // 其余按时效排序，避免通讯社快讯把政策原文挤下去。
+        const POLICY_FIRST = /^(miit|govcn|cida)/;
+        const isPolicy = (x: ArticleInput) => POLICY_FIRST.test(x.sourceId ?? "");
+        flat.sort((a, b) => {
+          if (subId === "china") {
+            const pa = isPolicy(a) ? 0 : 1;
+            const pb = isPolicy(b) ? 0 : 1;
+            if (pa !== pb) return pa - pb;
+          }
+          return (b.publishedAt?.getTime() ?? 0) - (a.publishedAt?.getTime() ?? 0);
+        });
         subs.push({
           id: subId,
           name: SUBCATEGORY_LABELS[subId] ?? subId,
@@ -1618,7 +1626,10 @@ function renderTradingPanel(
           (a) => `<li>
         <a class="news-title" href="${escapeHtml(a.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.title)}</a>
         <span class="news-meta">${escapeHtml(a.source)}${a.publishedAt ? ` · ${formatDate(a.publishedAt)}` : ""}</span>
-        ${a.summary ? `<span class="news-sum">${escapeHtml(a.summary.length > 96 ? a.summary.slice(0, 96) + "…" : a.summary)}</span>` : ""}
+        ${(() => {
+          const brief = a.summary ?? a.excerpt ?? "";
+          return brief ? `<span class="news-sum">${escapeHtml(brief.length > 96 ? brief.slice(0, 96) + "…" : brief)}</span>` : "";
+        })()}
       </li>`,
         )
         .join("")}
