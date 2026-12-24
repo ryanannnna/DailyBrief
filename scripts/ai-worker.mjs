@@ -3,12 +3,13 @@
  * 调用 DeepSeek（key 只存在仓库 Secrets），把结果写到 out/app/results/<id>.json。
  *
  * 任务格式（app/queue/<id>.json）：
- *   { "id": "xxx", "task": "classify|summarize|cards", "payload": { title, content, url, kind } }
+ *   { "id": "xxx", "task": "classify|summarize|extract", "payload": { title, content, url, kind } }
  * 结果格式：
  *   { "id": "xxx", "task": "...", "ok": true, "data": {...}, "ts": "ISO" }
  */
 import fs from "node:fs/promises";
 import path from "node:path";
+import * as cheerio from "cheerio";
 
 const API_URL = process.env.DEEPSEEK_API_URL || "https://api.deepseek.com/chat/completions";
 const API_KEY = process.env.DEEPSEEK_API_KEY || "";
@@ -93,6 +94,59 @@ ${TASK_PROMPTS[task]}`;
   return parsed;
 }
 
+async function extractArticle(payload) {
+  const url = String(payload.url || "").trim();
+  if (!/^https?:\/\//.test(url)) throw new Error("缺少合法 url");
+  const res = await fetch(url, {
+    redirect: "follow",
+    headers: {
+      "user-agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      accept: "text/html,application/xhtml+xml",
+      "accept-language": "zh-CN,zh;q=0.9,en;q=0.8",
+    },
+  });
+  if (!res.ok) throw new Error("抓取失败 HTTP " + res.status);
+  const html = await res.text();
+  const $ = cheerio.load(html);
+  const title = (
+    $('meta[property="og:title"]').attr("content") ||
+    $("title").text() ||
+    ""
+  ).trim();
+  $('script,style,noscript,iframe,svg,nav,footer,header,form,aside').remove();
+  const selectors = [
+    "#js_content",
+    "article",
+    ".article-content",
+    ".article__content",
+    ".post-content",
+    ".entry-content",
+    ".rich_media_content",
+    "main",
+    ".content",
+    "body",
+  ];
+  let best = "";
+  for (const sel of selectors) {
+    const text = $(sel)
+      .text()
+      .replace(/[ \t\f\v]+/g, " ")
+      .replace(/\n\s+/g, "\n")
+      .replace(/\n{3,}/g, "\n\n")
+      .trim();
+    if (text.length > best.length) best = text;
+    if (best.length > 2000) break;
+  }
+  if (best.length < 200) {
+    throw new Error("正文过短，可能需要登录或被平台反爬，请手动粘贴正文");
+  }
+  return {
+    title: title.slice(0, 200),
+    content: best.slice(0, 8000),
+    url,
+  };
+}
+
 function normalize(task, data) {
   if (task === "classify") {
     return {
@@ -136,7 +190,7 @@ async function readQueue() {
       const raw = JSON.parse(await fs.readFile(full, "utf8"));
       const id = String(raw.id || name.replace(/\.json$/, ""));
       if (!/^[A-Za-z0-9_-]{4,48}$/.test(id)) throw new Error("bad id");
-      if (!["classify", "summarize", "cards"].includes(raw.task)) throw new Error("bad task");
+      if (!["classify", "summarize", "cards", "extract"].includes(raw.task)) throw new Error("bad task");
       items.push({ id, task: raw.task, payload: raw.payload || {}, file: full });
     } catch (e) {
       console.warn(`[skip] ${name}: ${e.message}`);
@@ -146,19 +200,23 @@ async function readQueue() {
 }
 
 async function main() {
-  if (!DRY_RUN && !API_KEY) {
-    console.error("DEEPSEEK_API_KEY 未配置，退出");
-    process.exit(1);
-  }
   await fs.mkdir(OUT_DIR, { recursive: true });
 
   const items = await readQueue();
   console.log(`待处理任务 ${items.length} 个`);
+  const needLlm = items.some((x) => x.task !== "extract");
+  if (!DRY_RUN && needLlm && !API_KEY) {
+    console.error("DEEPSEEK_API_KEY 未配置，退出");
+    process.exit(1);
+  }
 
   for (const item of items) {
     let result;
     try {
-      if (DRY_RUN) {
+      if (item.task === "extract") {
+        const data = await extractArticle(item.payload);
+        result = { ok: true, data, error: null };
+      } else if (DRY_RUN) {
         result = { ok: true, data: { dry_run: true }, error: null };
       } else {
         const raw = await callDeepSeek(item.task, item.payload);
