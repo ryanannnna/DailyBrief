@@ -14,6 +14,7 @@ import * as cheerio from "cheerio";
 const API_URL = process.env.DEEPSEEK_API_URL || "https://api.deepseek.com/chat/completions";
 const API_KEY = process.env.DEEPSEEK_API_KEY || "";
 const MODEL = process.env.DEEPSEEK_MODEL || "deepseek-chat";
+const VISION_MODEL = process.env.DEEPSEEK_VISION_MODEL || "deepseek-flash";
 const QUEUE_DIR = process.env.QUEUE_DIR || "app/queue";
 const OUT_DIR = process.env.OUT_DIR || "out/app/results";
 const MAX_ITEMS = Number(process.env.MAX_ITEMS || 12);
@@ -92,6 +93,47 @@ ${TASK_PROMPTS[task]}`;
   const parsed = extractJson(text);
   if (!parsed) throw new Error("模型返回不是合法 JSON");
   return parsed;
+}
+
+async function visionOcr(payload) {
+  const image = String(payload.image || "");
+  if (!/^data:image\/(png|jpe?g|webp|gif);base64,/.test(image)) {
+    throw new Error("缺少合法图片 dataURL");
+  }
+  if (image.length > 6_000_000) throw new Error("图片过大，请压缩后再识别");
+  const res = await fetch(API_URL, {
+    method: "POST",
+    headers: {
+      "content-type": "application/json",
+      authorization: `Bearer ${API_KEY}`,
+    },
+    body: JSON.stringify({
+      model: VISION_MODEL,
+      temperature: 0,
+      max_tokens: 2500,
+      messages: [
+        {
+          role: "user",
+          content: [
+            {
+              type: "text",
+              text: "识别这张截图/照片中的文字，按原有阅读顺序输出。保留换行、列表和关键数字；不要解释、不要总结。若没有文字，返回空字符串。只输出 JSON：{\"text\":\"识别到的全文\"}",
+            },
+            { type: "image_url", image_url: { url: image } },
+          ],
+        },
+      ],
+    }),
+  });
+  if (!res.ok) {
+    const body = await res.text();
+    throw new Error(`vision ${res.status}: ${body.slice(0, 300)}`);
+  }
+  const json = await res.json();
+  const content = json?.choices?.[0]?.message?.content || "";
+  const parsed = extractJson(content);
+  const text = parsed && typeof parsed.text === "string" ? parsed.text : String(content);
+  return { text: text.replace(/```json|```/g, "").trim().slice(0, 8000) };
 }
 
 async function extractArticle(payload) {
@@ -190,7 +232,7 @@ async function readQueue() {
       const raw = JSON.parse(await fs.readFile(full, "utf8"));
       const id = String(raw.id || name.replace(/\.json$/, ""));
       if (!/^[A-Za-z0-9_-]{4,48}$/.test(id)) throw new Error("bad id");
-      if (!["classify", "summarize", "cards", "extract"].includes(raw.task)) throw new Error("bad task");
+      if (!["classify", "summarize", "cards", "extract", "ocr"].includes(raw.task)) throw new Error("bad task");
       items.push({ id, task: raw.task, payload: raw.payload || {}, file: full });
     } catch (e) {
       console.warn(`[skip] ${name}: ${e.message}`);
@@ -215,6 +257,9 @@ async function main() {
     try {
       if (item.task === "extract") {
         const data = await extractArticle(item.payload);
+        result = { ok: true, data, error: null };
+      } else if (item.task === "ocr") {
+        const data = await visionOcr(item.payload);
         result = { ok: true, data, error: null };
       } else if (DRY_RUN) {
         result = { ok: true, data: { dry_run: true }, error: null };
